@@ -1,0 +1,37 @@
+encoder,word,neighbours
+nolbert_calls_2023,Tariff,Margin | Thrift | Siri | Pearland | Fairlife (3+ times) | Fairlife | Marimo | Falcon | Cortex Cloud | Ally
+nolbert_calls_2023,AI / Artificial Intelligence,AI / Artificial Intelligence (3+ times) | Artificial Intelligence / AI | Artificial Intelligence (3+ times) | AI compute / AI Computing | AI | AI chip | OpenAI / Open AI | AI platform | AI Infrastructure | Physical AI
+nolbert_calls_2023,Inflation,Inflation / Inflationary | Wage Inflation | Inflation Reduction Act | Deflation | Price elasticity | Inflation Reduction Act / IRA | Price Change | Growth | Labor | Volatility
+nolbert_calls_2023,China,China (3+ times) | China (5+ times) | China / Chinese | Yum China | Taiwan | Thailand | Asia | Singapore | Korean | Indonesia
+nolbert_calls_2023,Recession,Recall / Recalled | Recall | Recycle / Recyclable | Retirement | Retirement (3+ times) | Reconditioning (3+ times) | Election | Securitize / Securitized | Augmented Reality | Resign
+nolbert_calls_2023,Headwind,Headless 360 | Tailwind | Blackwell | Railbird | Chipset | Epic Friend | Epic | Hypersail | Powerwall | EPYC
+nolbert_calls_2023,Tailwind,Ticket | T-Mobile | Ticker | TikTok | Token | Trainium | Tatum | Tesla | Tutor | Totino
+nolbert_calls_2023,Shutdown / Shut Down,Shutdown | Powerwall | Closeout | Open the House | Rate Cut / Cut Rate | Glowzone | Stargate | Breakfast | Open Source | OpenAI / ChatGPT
+nolbert_calls_2023,Nvidia,Nvidia (3+ times) | Nvidia (5+ times) | Nano Banana | Nissan | Nike | Satya/Nadella | Lavazza | Nebius | Tecvayli | Mafia
+chronobert_calls_2023,Tariff,Trade | Tier | Global trade | Tax Refund | Tajín | Ticket price | Maille | Ticker | Rate Cut | Freight
+chronobert_calls_2023,AI / Artificial Intelligence,AI / Artificial Intelligence (3+ times) | Artificial Intelligence / AI | Artificial Intelligence (3+ times) | AI | AI compute / AI Computing | AI Platform | AI Factory | AI platform | AI Agent | AI chip
+chronobert_calls_2023,Inflation,Inflation / Inflationary | Wage Inflation | Inflation Reduction Act | Inflation Reduction Act / IRA | Deflation | Interest Rate | Price elasticity | Input Cost | Premium (3+ times) | Tariff
+chronobert_calls_2023,China,China (3+ times) | China (5+ times) | China / Chinese | Yum China | Japan | Asia | Taiwan | Indonesia | Germany | Brazil
+chronobert_calls_2023,Recession,Economic recovery | Reconditioning (3+ times) | Retirement (3+ times) | Retirement | Reels (3+ times) | Reels | Reusable | Reimbursement | Rebrand | Box office recovery
+chronobert_calls_2023,Headwind,Headcount | Tailwind | Headless 360 | Upgrade | Hedge | Hermes | Hummer | Web3 | Hollywood | Quantum
+chronobert_calls_2023,Tailwind,Tally | Tolkien | Tender | Tenna | Tatum | T-Mobile | Taco Bell | Headwind | TITAN | Tavneos
+chronobert_calls_2023,Shutdown / Shut Down,Shutdown | Unlock / Lock Up | Depletion / Depletions | Nonstop / Non-Stop | Layoff / Laid Off / Job Cuts | Layoff / Job Cuts | DriveTime | Layoff | Closure | Closeout
+chronobert_calls_2023,Nvidia,Nvidia (5+ times) | Nvidia (3+ times) | N2 | NIO | NVIDIA | NVLink | Nissan | Nebius | Neoscaler | NBC
+finbert_calls_2023,Tariff,Hike | Commission | FCC | Hike / Hiked | Pricing | Inflation | Subsidy | Price | CHIPS Act | Regulation
+finbert_calls_2023,AI / Artificial Intelligence,AI / Artificial Intelligence (3+ times) | Artificial Intelligence / AI | AI Detection | AI | AI Platform | AI platform | Artificial Intelligence (3+ times) | AI Companion | Enterprise AI | AI Connect
+finbert_calls_2023,Inflation,Inflation / Inflationary | Deflation | Wage Inflation | Input Cost | Inflation Reduction Act | Cost | Inflation Reduction Act / IRA | Headwind | Labor costs | Hike
+finbert_calls_2023,China,China (3+ times) | China (5+ times) | China / Chinese | Yum China | Taiwan | Asia | Japan | Vietnam / India | Singapore | India
+finbert_calls_2023,Recession,Economy | Economic recovery | Basic Economy | Pandemic | Circular Economy | Uncertainty | Geopolitical | Catastrophe | Storm | Tornado
+finbert_calls_2023,Headwind,Tailwind | Deflation | Moderation | Inflation | Cannibalization | Uncertainty | Inflation / Inflationary | Squeeze / Squeezed | Margin pressure | Volatility
+finbert_calls_2023,Tailwind,Headwind | Moderation | Acceleration | Stimulus | Delta | Trump | Cannibalization | Propel | Inflation | Deflation
+finbert_calls_2023,Shutdown / Shut Down,Shutdown | Outage | Hurricane | Closure | Recall / Recalled | Storm | Tornado | Recall | Bankruptcy | Repair
+finbert_calls_2023,Nvidia,NVIDIA | Nvidia (5+ times) | Nvidia (3+ times) | AMD | Intel | Broadcom | GPU | AMD/Intel | AMD / Advanced Micro Devices | Microsoft
+deberta_calls_2023,Tariff,EPA | Antitrust | ICE | Subsidy | Regulation | Inflation Reduction Act | Pro Tax | CFTC | Basel | Volatility
+deberta_calls_2023,AI / Artificial Intelligence,AI / Artificial Intelligence (3+ times) | Artificial Intelligence / AI | AI | Artificial Intelligence (3+ times) | OpenAI / Open AI | OpenAI (3+ times) | OpenAI | AI compute / AI Computing | Blockchain | AI Growth
+deberta_calls_2023,Inflation,Inflation / Inflationary | Inflation Reduction Act | Deflation | Wage Inflation | Interest Rate | Tariff | Inflation Reduction Act / IRA | Volatility | Currency | Antitrust
+deberta_calls_2023,China,China (5+ times) | China (3+ times) | China / Chinese | Japan | India (2+ times) | India | Taiwan | Asia | Thailand | Brazil
+deberta_calls_2023,Recession,Economic recovery | Economy | Deflation | Shutdown | California | Detroit | Weather | Ohio | Pennsylvania | Canada
+deberta_calls_2023,Headwind,Starshield | Hadrian | MiCAR | Zeus | Clawback | BlackSky | Spacex | Alphafly | Wingstop | Alphawave
+deberta_calls_2023,Tailwind,Woke | Essential | Lens | Beyond Yoga | Creator Studio | FreshAI | Maven | Reality | Snowflake | Byte
+deberta_calls_2023,Shutdown / Shut Down,Shutdown | Catastrophe | Storm | LaGuardia | Hurricane | Protest | Doomsday | DOGE / Department of Government Efficiency | ICE / Border | Department of War / DoW
+deberta_calls_2023,Nvidia,Nvidia (3+ times) | Nvidia (5+ times) | NVIDIA | AMD | Broadcom | Intel | Xilinx | Chrome | Fortinet | Apple silicon

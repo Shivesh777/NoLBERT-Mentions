@@ -1,0 +1,127 @@
+% ---------------------------------------------------------------------
+\section{Results}
+\label{sec:results}
+
+\subsection{Text, word history and the four encoders}
+\label{sec:results:main}
+
+Table~\ref{tab:main} reports the main comparison. Word history alone is a strong forecaster: a logistic regression on the nine features has a Brier score of \V{briLexSyn} on the synthetic test (AUC \V{aucLexSyn}), against \V{briRuleSyn} for the rule ``said on the last call'' and \V{briBaseSyn} for the base rate. Text alone falls short of history (\V{briTextNolSyn} with NoLBERT-Calls-2023), since two earlier transcripts say more about which topics a firm discusses than about how often its managers use a given word. Combined, they beat history. NoLBERT-Mentions brings the Brier score down to \V{briNolSyn} (AUC \V{aucNolSyn}), a difference of \V{dNolLexSyn} \V{dNolLexSynCI}, or \V{pctNolLexSyn}. The result carries over to Kalshi's contracts, whose words Kalshi chose for a particular call: \V{briNolK} for NoLBERT-Mentions against \V{briLexK} for history, a difference of \V{dNolLexK} \V{dNolLexKCI}. Every encoder improves on history on both tests, with intervals that exclude zero.
+
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\caption{Forecasting mentions on calls that no encoder has read. Brier score (lower is better) with a 95\% interval from resampling calls, and AUC. Each head reads the firm's two previous calls through a frozen encoder adapted to calls up to 2023; the full model adds the nine word-history features. NoLBERT-Mentions is the full model with NoLBERT-Calls-2023.}
+\label{tab:main}
+\begin{adjustbox}{max width=\linewidth}
+\tabin{tables/tab_main.tex}
+\end{adjustbox}
+\tablenotes{\shadekey{} among the four full models. The synthetic test has \V{synthTest} contracts on \V{synthTestCalls} calls from 2025--26, labelled from the transcripts; the Kalshi test has \V{kTest} contracts on \V{kTestCalls} calls from April to November 2026, labelled by Kalshi's settlement. Every Kalshi column is scored on the \V{kTestPriced1} test contracts (\V{cov1}) that have a price an hour before the call; the price row is the raw mid-quote at that time.}
+\end{table}
+
+NoLBERT-Calls holds its own against encoders pretrained on modern text (Table~\ref{tab:encoders}). With ten seeds each, the four Brier scores lie within \V{briEncRangeSyn} on the synthetic test and \V{briEncRangeK} on the Kalshi test. FinBERT-Calls is nominally ahead on the synthetic test ($\Delta = \V{eFinSyn}$), but the interval that accounts for both calls and seeds, \V{eFinSynCI}, contains zero, and no difference on Kalshi's contracts is significant. Seed noise is large in this comparison. Resampling calls alone would declare FinBERT-Calls ahead (\V{eFinSynCIcalls}) and ChronoBERT-Calls behind (\V{eChrSynCIcalls}), and single seeds vary around their mean with a standard deviation of \V{seedSdSynLo}--\V{seedSdSynHi}, as much as the gaps between encoders (Appendix Figure~\ref{fig:seeds}); a ranking of these encoders from one seed would be noise. Once the price is an input (Panel C), FinBERT-, DeBERTa- and ChronoBERT-Calls come within \V{eFinPlusMaxAbs}, \V{eDebPlusMaxAbs} and \V{eChrPlusMaxAbs} of NoLBERT-Calls at every horizon.
+
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{The four encoders, full models with ten seeds each. $\Delta$ is the row's Brier score minus that of NoLBERT-Calls-2023 (negative favours the row). Its first interval resamples calls and, for each encoder, its ten seeds; the second resamples calls alone. ``Seed pairs'' is the share of the hundred pairs of single seeds in which the row has the lower Brier score.}
+\label{tab:encoders}
+\begin{adjustbox}{max width=\linewidth}
+\tabin{tables/tab_encoders.tex}
+\end{adjustbox}
+\tablenotes{The Brier score is that of the ten-seed average forecast; seed SD is the standard deviation of the ten single-seed scores. In Panel C each encoder's forecast is combined with the Kalshi price 168 hours before the call (Section~\ref{sec:results:market}); the reference row there is NoLBERT-Mentions + price.}
+\end{table}
+
+\subsection{Against the market, and with it}
+\label{sec:results:market}
+
+On the day of the call, the market is the better forecaster. An hour before the call the Kalshi price has a Brier score of \V{briPriceK} on the test contracts (AUC \V{aucPriceK}), against \V{briNolK} for NoLBERT-Mentions (Table~\ref{tab:main}), and the price sharpens as the call approaches, from \V{rawPrice168} on the contracts priced a week before to \V{rawPrice1} an hour before (Figure~\ref{fig:data}c). Traders can see what two earlier transcripts cannot show, such as news since the last call and the questions analysts are likely to ask.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_horizon.pdf}
+\caption{The text and the price by hours before the call, Kalshi test. (a) Brier score of the recalibrated price, of NoLBERT-Mentions alone, of the two combined, and of word history alone, each on the test contracts priced at that horizon. (b) Improvement of each model combined with the price over the price alone, with 95\% intervals from resampling calls; positive values favour the combination.}
+\label{fig:horizon}
+\end{figure}
+
+A week before the call, however, the price misses information that is in the text (Figure~\ref{fig:horizon}). Combined with NoLBERT-Mentions, the price's Brier score falls from \V{price168} to \V{nolPlus168}, a gain of \V{gainNol168} \V{gainNol168CI}, or \V{gainPctNol168}. The gain shrinks as the call approaches, to \V{gainNol96} at 96 hours and \V{gainNol72} at 72 hours, and an hour before the call it is \V{gainNol1} \V{gainNol1CI}. All four encoders share this profile: FinBERT-, DeBERTa- and ChronoBERT-Calls add \V{gainFin168}, \V{gainDeb168} and \V{gainChr168} a week before the call, with intervals that exclude zero through 72 hours for each of them. Word history adds \V{gainLex168} a week before and nothing significant from 96 hours on; the text adds more, and for longer.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_discovery.pdf}
+\caption{Where the price goes, Kalshi test. (a) Slope of the outcome's surprise, $y - p_e$, and (b) of the price's later move, $p_1 - p_e$, on the model's disagreement with the early price, $q - p_e$, by early horizon $e$, with 95\% intervals clustered by call. (c) Out-of-sample $R^2$ of a ridge regression of the logit price on each encoder's head representation, or on the nine word-history features.}
+\label{fig:discovery}
+\end{figure}
+
+The gain fades because the market learns what the text knew (Figure~\ref{fig:discovery}). Where NoLBERT-Mentions disagrees with the price a week before the call, the price has moved \V{slopeMoveNol168} (SE \V{seMoveNol168}) of the gap toward the model by the hour of the call (panel b). The outcomes justify a move of the same size: regressing the outcome's surprise on the same gap gives \V{slopeOutNol168} (SE \V{seOutNol168}; panel a). The market ends up where the model pointed, by as much as the model was right. Both slopes fall as the early horizon approaches the call, to \V{slopeMoveNol12} and \V{slopeOutNol12} twelve hours out. FinBERT-Calls gives the same picture; word history gives slightly flatter slopes (\V{slopeMoveLex168} and \V{slopeOutLex168} a week out).
+
+Panel (c) turns the question around and asks how much of the price the model can reproduce without seeing it. A ridge regression on the head's hidden layer explains, out of sample, \V{rsqNol168} of the variance of the logit price a week before the call with NoLBERT-Calls, against \V{rsqLex168} for the nine word-history features; the encoders differ little. Closer to the call the history features catch up (\V{rsqLex1} against \V{rsqNol1} an hour before). The week-ahead price is largely the market's own reading of the same history and text, and what it misses, it learns before the call.
+
+\subsection{Which words}
+\label{sec:results:words}
+
+The text's contribution differs across words. We assign each of the \V{nWords} words to one of eight categories from its Kalshi title and the companies that list it (Appendix Table~\ref{tab:categories}) and repeat the comparison within each (Figure~\ref{fig:words}). A week before the call, NoLBERT-Mentions alone is a better forecaster than the price for places, that is countries, regions and cities (Brier \V{catPlace168Model} against \V{catPlace168Price}), and adding it to the price helps most there, by \V{catPlace168Gain} \V{catPlace168GainCI}; for places the model alone even beats the combination, whose weights are fitted on all words. Technology (\V{catTech168Gain}), business and finance (\V{catBus168Gain}) and macro and policy (\V{catMacro168Gain}) follow, all with intervals that exclude zero. For the firm's own products and units and for other companies, the price is far better than the model (\V{catOwn168Price} against \V{catOwn168Model} for own products) and the text adds nothing (\V{catOwn168Gain} and \V{catOtherCo168Gain}). A natural reading is that whether executives mention a country or a technology depends on what the firm has been discussing, which is in its previous calls, while whether they mention a new product or a rival depends on events since the last call, which traders follow and the model cannot see. An hour before the call only business and finance keeps a gain (\V{catBus1Gain} \V{catBus1GainCI}).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_words.pdf}
+\caption{Which words the text helps with, Kalshi test. (a) Brier skill over each category's base rate (higher is better) of the price, of NoLBERT-Mentions alone and of the two combined, a week before the call; the number of contracts is in parentheses. (b) Improvement of NoLBERT-Mentions + price over the price alone, a week and an hour before the call, with 95\% intervals from resampling calls. People (\V{nCatPerson} words) have too few contracts to show.}
+\label{fig:words}
+\end{figure}
+
+\subsection{What a backtest would have shown}
+\label{sec:results:hindsight}
+
+Kalshi's test is free of hindsight for all four encoders, since every test call postdates their text. A backtest on the long record of calls is not: the 2023 encoders read the calls of 2013--23 during adaptation, and FinBERT's pretraining read calls from 2004--19. To measure how much this flatters each encoder, we train heads on calls before 2012, tune them on 2012 and score them on calls from 2013--23 and from 2025--26 (Table~\ref{tab:lookahead} and Figure~\ref{fig:lookahead}).
+
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\caption{Heads trained before 2012. Brier score on synthetic contracts from calls of 2013--23, which the 2023 encoders read during adaptation, and of 2025--26, which no encoder read, and on the Kalshi test. The premium (Equation~\ref{eq:premium}) is the encoder's lead over NoLBERT-Calls-2012 on 2013--23 minus its lead on 2025--26, with a 95\% interval; a positive premium means a backtest flatters the encoder.}
+\label{tab:lookahead}
+\begin{adjustbox}{max width=\linewidth}
+\tabin{tables/tab_lookahead.tex}
+\end{adjustbox}
+\tablenotes{\shadekey. Full models, three seeds each. $^{\dagger}$DeBERTa's pretraining text has no date control. $^{\ddagger}$FinBERT's pretraining corpus includes earnings calls from 2004--19. Adaptation: NoLBERT-Calls-2012, 480 minutes on calls from all countries; ChronoBERT-Calls-2012, 150 minutes on US calls. Word history is trained on the same calls before 2012.}
+\end{table}
+
+NoLBERT-Calls-2012, which has read nothing written after 2012, is the best or tied encoder in every test year, including the years the 2023 encoders read; in no year does another head's Brier score fall below it by as much as 0.0001. It also leads ChronoBERT-Calls-2012, the other encoder that stops in 2012, on every test set: by \V{chrTwVsNolTwSeen} \V{chrTwVsNolTwSeenCI} on 2013--23, \V{chrTwVsNolTwUnseen} on 2025--26 and \V{chrTwVsNolTwK} \V{chrTwVsNolTwKCI} on the Kalshi test. The look-ahead premium is small for NoLBERT-Calls-2023 (\V{premNol} \V{premNolCI}), ChronoBERT-Calls-2023 (\V{premChr}) and DeBERTa-Calls-2023 (\V{premDeb}). For FinBERT-Calls-2023 it is \V{premFin} \V{premFinCI}, \V{premRatioFin} times NoLBERT-Calls'. Figure~\ref{fig:lookahead}a shows the pattern behind it: the FinBERT-Calls head falls further behind the 2012 reference almost every year, from \V{finGap2013} in 2013 to \V{finGap2023} in 2023, and then to \V{finGap2025} and \V{finGap2026} in the years no encoder has read. A backtest on 2013--23 would place FinBERT-Calls far closer to the other encoders than it is on new calls.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_lookahead.pdf}
+\caption{How much backtests flatter each encoder. Heads are trained on calls before 2012. (a) Lead of each head over NoLBERT-Calls-2012 by call year (Brier score of NoLBERT-Calls-2012 minus the head's; positive favours the head). The shaded areas are the years the 2023 encoders read during adaptation and the years no encoder has read. (b) The look-ahead premium of Equation~\eqref{eq:premium}, with 95\% intervals.}
+\label{fig:lookahead}
+\end{figure}
+
+The pre-2012 heads also show why a mention model has to be retrained. By 2025--26, word history trained on the same calls from 2006--11 beats every one of them (by \V{lexBeatsNolTwUnseen} against NoLBERT-Calls-2012), although the text heads lead on 2013--23; the main protocol's heads, trained through 2023, keep a clear lead over history (Section~\ref{sec:results:main}).
+
+\subsection{A trading rule}
+\label{sec:results:trading}
+
+The week-ahead information is worth money after Kalshi's fees. The first-signal rule of Section~\ref{sec:methods} buys one contract on the side the combined forecast favours the first time, between a week and a day before the call, that its expected profit after the fee exceeds a margin chosen on the training calls. Table~\ref{tab:trading} and Figure~\ref{fig:trading} report the result on the test calls.
+
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{The first-signal trading rule, after Kalshi's fees. The rule buys one contract on the favoured side the first time, from 168 to 24 hours before the call, that the expected profit exceeds the margin, and holds it to settlement. The margin is chosen on Kalshi train by the $t$-statistic of out-of-fold profits.}
+\label{tab:trading}
+\begin{adjustbox}{max width=\linewidth}
+\tabin{tables/tab_trading.tex}
+\end{adjustbox}
+\tablenotes{Profit per contract in cents with standard errors clustered by call. Return is total profit over the total cost of the contracts bought, fees included; hit is the share of profitable trades. The price-alone and market rows are placebos: the market-only forecast also uses the quotes, the spread and the price's last move, but no text.}
+\end{table}
+
+With NoLBERT-Mentions + price, the rule trades \V{trNolN} contracts on \V{trNolEvents} of the \V{kTestCalls} test calls and earns \V{trNolCents} cents per contract after fees (SE \V{trNolSe}, $t = \V{trNolT}$): \V{trNolDollars} on \V{trNolCapital} spent, a return of \V{trNolRoc}, with \V{trNolHit} of trades profitable. The four-encoder average, at a lower margin, trades twice as often and earns \V{trAvgCents} cents ($t = \V{trAvgT}$). Without text the rule earns nothing: \V{trPriceCents} cents on the recalibrated price ($t = \V{trPriceT}$) and \V{trMktCents} on the market-only forecast ($t = \V{trMktT}$), although both looked profitable on the training calls (\V{trPriceTrainCents} and \V{trMktTrainCents} cents out of fold).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_trading.pdf}
+\caption{The first-signal rule. (a) Cumulative profit on the Kalshi test calls, one contract per signal, after fees. (b) Profit per contract after fees on Kalshi train (out-of-fold forecasts, open markers) and on Kalshi test (filled markers), with 95\% intervals clustered by call.}
+\label{fig:trading}
+\end{figure}
+
+The profit is broad (Appendix~\ref{app:trading}). It is positive in every quarter of the test period (\V{trNolQtwoCents}, \V{trNolQthreeCents} and \V{trNolQfourCents} cents) and on both sides (\V{trNolNoCents} cents on the \V{trNolNoN} purchases of No, \V{trNolYesCents} on the \V{trNolYesN} purchases of Yes), and it is unchanged when fees are rounded up to the cent, as Kalshi charges them (\V{trNolRoundCents}). We chose the rule's settings on the training calls within each of three families of rules, and the first-signal family also had the highest training $t$-statistic (\V{trNolFirstTrainT}, against \V{trNolSettleTrainT} and \V{trNolExitTrainT}); on the test calls, holding from a single horizon earns \V{trNolSettleTestCents} cents ($t = \V{trNolSettleTestT}$) and selling at the quote an hour before the call \V{trNolExitTestCents} ($t = \V{trNolExitTestT}$). Every rule trades one contract per signal at the quoted price.

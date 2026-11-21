@@ -1,0 +1,23 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& & Seed & $\Delta$ vs & \multicolumn{2}{c}{95\% interval of $\Delta$, resampling} & Seed \\
+\cmidrule(lr){5-6}
+Encoder & Brier & SD & NoLBERT & calls and seeds & calls only & pairs (\%) \\
+\midrule
+\multicolumn{7}{l}{\textit{Panel A. Synthetic test, 2025--26 calls}} \\
+\quad NoLBERT-Calls-2023 (reference) & 0.1221 & 0.0007 & --- &  &  & --- \\
+\quad FinBERT-Calls-2023 & 0.1215 & 0.0008 & \textminus{}0.0006 & \footnotesize{[\textminus{}0.0013, 0.0001]} & \footnotesize{[\textminus{}0.0009, \textminus{}0.0004]} & 75 \\
+\quad DeBERTa-Calls-2023 & 0.1220 & 0.0007 & \textminus{}0.0001 & \footnotesize{[\textminus{}0.0008, 0.0005]} & \footnotesize{[\textminus{}0.0003, 0.0001]} & 52 \\
+\quad ChronoBERT-Calls-2023 & 0.1226 & 0.0008 & +0.0005 & \footnotesize{[\textminus{}0.0002, 0.0011]} & \footnotesize{[0.0003, 0.0007]} & 42 \\
+\addlinespace\multicolumn{7}{l}{\textit{Panel B. Kalshi test, contracts priced an hour before the call}} \\
+\quad NoLBERT-Calls-2023 (reference) & 0.1893 & 0.0008 & --- &  &  & --- \\
+\quad FinBERT-Calls-2023 & 0.1888 & 0.0012 & \textminus{}0.0006 & \footnotesize{[\textminus{}0.0022, 0.0011]} & \footnotesize{[\textminus{}0.0019, 0.0007]} & 66 \\
+\quad DeBERTa-Calls-2023 & 0.1899 & 0.0011 & +0.0005 & \footnotesize{[\textminus{}0.0008, 0.0018]} & \footnotesize{[\textminus{}0.0004, 0.0015]} & 36 \\
+\quad ChronoBERT-Calls-2023 & 0.1904 & 0.0009 & +0.0010 & \footnotesize{[\textminus{}0.0003, 0.0024]} & \footnotesize{[\textminus{}0.0002, 0.0022]} & 28 \\
+\addlinespace\multicolumn{7}{l}{\textit{Panel C. Kalshi test, each encoder combined with the price a week before the call}} \\
+\quad NoLBERT-Calls-2023 (reference) & 0.1715 & 0.0004 & --- &  &  & --- \\
+\quad FinBERT-Calls-2023 & 0.1714 & 0.0003 & \textminus{}0.0002 & \footnotesize{[\textminus{}0.0007, 0.0004]} & \footnotesize{[\textminus{}0.0006, 0.0003]} & 64 \\
+\quad DeBERTa-Calls-2023 & 0.1719 & 0.0002 & +0.0004 & \footnotesize{[\textminus{}0.0001, 0.0009]} & \footnotesize{[0.0000, 0.0008]} & 18 \\
+\quad ChronoBERT-Calls-2023 & 0.1718 & 0.0002 & +0.0003 & \footnotesize{[\textminus{}0.0002, 0.0008]} & \footnotesize{[\textminus{}0.0002, 0.0007]} & 28 \\
+\bottomrule
+\end{tabular}

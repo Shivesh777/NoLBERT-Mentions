@@ -1,0 +1,14 @@
+# Python 3.10+. The results were produced with torch 2.7 and 2.11 and transformers 5.1 and 5.20, on Tesla T4 and
+# RTX 4060 GPUs; the kit also runs on a CPU (slowly for the full data).
+torch>=2.1
+transformers>=4.48     # the encoders are loaded from tokenizer.json, so tokenisation is the same on 4.x and 5.x
+tokenizers>=0.20
+safetensors>=0.4
+numpy>=1.26
+pandas>=2.0
+pyarrow>=14
+matplotlib>=3.8
+scikit-learn>=1.3      # kit/price_plus.py only
+lightgbm>=4.0          # kit/price_plus.py only
+# build/wrds/1_download_ciq_transcripts.py only (needs a WRDS account with Capital IQ):
+# wrds

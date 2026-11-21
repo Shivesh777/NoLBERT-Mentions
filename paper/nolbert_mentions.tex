@@ -1,0 +1,260 @@
+% =====================================================================
+%  NoLBERT Calls It: What Managers Will Say, and When the Market Knows It
+%  (NoLBERT-Mentions; fourth paper of the NoLBERT line, 21 Nov 2026)
+%
+%  Layout:    nolbert_mentions.tex is the main file; sections/*.tex hold the
+%             text; tables/*.tex are complete tabulars written by
+%             figures/src/make_tables.py; figures/*.pdf are drawn by
+%             figures/src/make_figures.py and fig_setup.tex is TikZ;
+%             numbers.tex holds the number macros (\V{name}) written by
+%             figures/src/make_numbers.py, so that no number is typed by hand.
+%             Every script reads only the aggregate files in figures/src/agg/
+%             (counts, scores and public Kalshi words; no transcript text).
+%  Rebuild:   cd figures/src && python make_figures.py agg .. &&
+%             python make_tables.py agg ../../tables &&
+%             python make_numbers.py agg ../../numbers.tex
+%  Build:     pdflatex nolbert_mentions; bibtex nolbert_mentions;
+%             pdflatex nolbert_mentions; pdflatex nolbert_mentions
+%  The bibliography lives in references.bib only.
+% =====================================================================
+
+
+\documentclass[11pt]{article}
+
+% ---------- Typography and page design (as in the companion papers) ----------
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage[letterpaper,top=0.88in,bottom=0.90in,
+            left=1in,right=1in,headheight=22pt]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{colortbl}
+\usepackage{array}
+\usepackage{makecell}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{setspace}
+\usepackage{abstract}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xurl}
+\usepackage{etoolbox}
+\usepackage[section]{placeins}
+\definecolor{papergray}{HTML}{555555}
+\usepackage[authoryear,round]{natbib}
+\setcitestyle{aysep={,},yysep={;},notesep={; }}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,decorations.pathreplacing,fit,backgrounds}
+
+\hypersetup{
+  pdftitle={NoLBERT Calls It: What Managers Will Say, and When the Market Knows It},
+  pdfauthor={Kevin Foley, Jonathan Hartadi, Shivesh Prakash, Hino Wirachapong Suwanphibun, Swapnil Vatsal},
+  pdfsubject={Hindsight-free text forecasts for prediction markets on earnings-call words},
+  pdfkeywords={prediction markets, Kalshi, earnings calls, NoLBERT, look-ahead bias, forecasting, price discovery}
+}
+
+% ---------- Text, headings, captions, running heads ----------
+\setstretch{1.035}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+\frenchspacing
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\setlist{nosep,leftmargin=1.5em}
+
+\titleformat{\section}[hang]
+  {\Large\bfseries\color{black}}{\thesection}{0.7em}{}
+\titleformat{\subsection}[hang]
+  {\large\bfseries\color{black}}{\thesubsection}{0.65em}{}
+\titleformat{\subsubsection}[hang]
+  {\normalsize\bfseries\color{black}}{\thesubsubsection}{0.6em}{}
+\titleformat{\paragraph}[runin]
+  {\normalsize\bfseries\color{black}}{}{0pt}{}[.]
+\titlespacing*{\section}{0pt}{2.2ex plus 0.6ex minus 0.2ex}{1.0ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus 0.4ex minus 0.2ex}{0.7ex}
+\titlespacing*{\paragraph}{0pt}{1.0ex plus 0.3ex minus 0.2ex}{0.6em}
+
+\captionsetup{
+  font=small,
+  labelfont=bf,
+  textfont={color=black},
+  justification=justified,
+  singlelinecheck=false,
+  skip=7pt
+}
+\captionsetup[table]{position=top}
+
+% ---------- Palette shared by the TikZ and matplotlib figures ----------
+\definecolor{navyblue}{RGB}{20, 55, 90}
+\definecolor{midblue}{RGB}{40, 90, 135}
+\definecolor{softblue}{RGB}{236, 243, 250}
+\definecolor{accentteal}{RGB}{30, 120, 130}
+\definecolor{softteal}{RGB}{235, 246, 247}
+\definecolor{accentorange}{RGB}{190, 80, 25}
+\definecolor{softorange}{RGB}{253, 244, 238}
+\definecolor{darkgray}{RGB}{40, 45, 50}
+\definecolor{midgray}{RGB}{100, 110, 120}
+\definecolor{lightgray}{RGB}{246, 248, 250}
+\definecolor{cardbg}{RGB}{255, 255, 255}
+\definecolor{bordergray}{RGB}{205, 205, 205}
+% the four encoders' colours in the matplotlib figures (figures/src/make_figures.py)
+\definecolor{nolorange}{HTML}{D35A22}
+\definecolor{finblue}{HTML}{2B6CC4}
+\definecolor{chronoteal}{HTML}{1A9B7E}
+\definecolor{debviolet}{HTML}{7558C6}
+\definecolor{inkgray}{HTML}{2A2F35}
+
+\fancypagestyle{paperstyle}{%
+  \fancyhf{}
+  \fancyhead[L]{\footnotesize\color{papergray}\textsc{NoLBERT Calls It}}
+  \fancyhead[R]{\footnotesize\color{papergray}\thepage}
+  \renewcommand{\headrulewidth}{0.35pt}
+  \renewcommand{\headrule}{\hbox to\headwidth{\color{bordergray}\leaders\hrule height \headrulewidth\hfill}}
+  \renewcommand{\footrulewidth}{0pt}
+}
+\pagestyle{paperstyle}
+
+\renewcommand{\abstractnamefont}{\normalfont\large\bfseries\color{black}}
+\renewcommand{\abstracttextfont}{\normalfont\small}
+\setlength{\absleftindent}{0.55in}
+\setlength{\absrightindent}{0.55in}
+\setlength{\absparindent}{0pt}
+\setlength{\abstitleskip}{-0.3em}
+\AtBeginEnvironment{thebibliography}{\small\setlength{\bibsep}{0.45em}}
+
+% ---------- Floats ----------
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+
+% ---------- Tables: shading of the three best cells of a column ----------
+\newcommand{\topA}[1]{\cellcolor{accentteal!42}\textbf{#1}}
+\newcommand{\topB}[1]{\cellcolor{accentteal!24}#1}
+\newcommand{\topC}[1]{\cellcolor{accentteal!10}#1}
+\newcommand{\shadekey}{\setlength{\fboxsep}{1.2pt}%
+  Shading marks the best (\colorbox{accentteal!42}{\strut\textbf{darkest}}),
+  second (\colorbox{accentteal!24}{\strut second}) and third
+  (\colorbox{accentteal!10}{\strut third}) value of each column}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\tablenotes}[1]{%
+  \par\vspace{0.45em}
+  \begin{minipage}{\linewidth}\footnotesize\textit{Notes:} #1\end{minipage}}
+
+% Primitive \input, expandable inside tabular (row bodies end before \bottomrule)
+\makeatletter\newcommand{\tabin}[1]{\@@input #1 }\makeatother
+
+% ---------- Outline placeholders (delete once the paper is written) ----------
+% \todo{...}            inline note
+% outline               bulleted list of what a section should contain
+% \tabtodo{n}{...}      one placeholder row spanning n columns of a table shell
+% \figplaceholder{...}  empty frame standing in for a figure
+\newcommand{\todo}[1]{\textcolor{gray}{\textit{[#1]}}}
+\newlist{outline}{itemize}{1}
+\setlist[outline]{label=\textbullet,leftmargin=1.5em,itemsep=0.2em,topsep=0.4em,
+                  before=\color{midgray}\small}
+\newcommand{\tabtodo}[2]{\multicolumn{#1}{c}{\todo{#2}} \\}
+\newcommand{\figplaceholder}[1]{%
+  \begingroup\setlength{\fboxsep}{0pt}\color{bordergray}%
+  \fbox{\parbox[c][1.7in][c]{\dimexpr\linewidth-2\fboxrule\relax}{%
+    \centering\color{midgray}\small\itshape
+    \begin{minipage}{0.86\linewidth}\centering #1\end{minipage}}}%
+  \endgroup}
+
+% ---------- Numbers: \V{name} prints a value set in numbers.tex ----------
+\input{numbers}
+
+% ---------- Title block ----------
+\newcommand{\orcidicon}{%
+  \href{https://orcid.org/0009-0007-4120-0921}{%
+    \raisebox{-0.8pt}{\includegraphics[height=9pt]{figures/ORCID.png}}}}
+
+\renewcommand{\maketitle}{%
+  \thispagestyle{empty}
+  \vspace*{0.42in}
+  \begin{center}
+    {\fontsize{24}{29}\selectfont\bfseries
+      NoLBERT Calls It:\\[0.12em]
+      {\fontsize{19}{24}\selectfont What Managers Will Say, and When the Market Knows It}\par}
+    \vspace{1.35em}
+    {\large
+      Kevin Foley\textsuperscript{*}\quad
+      Jonathan Hartadi\textsuperscript{*}\\[0.35em]
+      Shivesh Prakash\textsuperscript{*,\(\dagger\)}\,\orcidicon\quad
+      Hino Wirachapong Suwanphibun\textsuperscript{*}\quad
+      Swapnil Vatsal\textsuperscript{*}\par}
+    \vspace{0.75em}
+    {\normalsize University of California, Berkeley\par}
+    {\small Berkeley, California, USA\par}
+    \vspace{0.85em}
+    {\small
+      \href{mailto:kevinfoley3@berkeley.edu}{kevinfoley3@berkeley.edu}
+      \enspace\textperiodcentered\enspace
+      \href{mailto:johartadi23@berkeley.edu}{johartadi23@berkeley.edu}\\[0.25em]
+      \href{mailto:shivesh_prakash@berkeley.edu}{shivesh\_prakash@berkeley.edu}
+      \enspace\textperiodcentered\enspace
+      \href{mailto:wirachapong.suw@berkeley.edu}{wirachapong.suw@berkeley.edu}
+      \enspace\textperiodcentered\enspace
+      \href{mailto:swapnil_vatsal@berkeley.edu}{swapnil\_vatsal@berkeley.edu}\par}
+  \end{center}
+  \vspace{1.45em}
+  \begingroup
+    \renewcommand{\thefootnote}{\fnsymbol{footnote}}%
+    \footnotetext[1]{Equal contribution; authors listed alphabetically by last name. }%
+    \footnotetext[2]{Corresponding author.}%
+  \endgroup
+}
+
+% =====================================================================
+\input{preamble_assets}
+% textcomp's \textminus falls back to another font under newtx: use the math minus instead
+\renewcommand{\textminus}{\ensuremath{-}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+\input{sections/abstract}
+\end{abstract}
+
+\vspace{0.8em}
+\begin{center}
+\small
+\textbf{Keywords:}
+prediction markets; Kalshi; earnings calls; NoLBERT; look-ahead bias; forecast combination; price discovery
+\par\smallskip
+\textbf{JEL:} G14, G17, C53, D84
+\par\smallskip
+\textbf{Code and model:} \url{https://github.com/Shivesh777/NoLBERT-Mentions}
+\end{center}
+\vfill
+\clearpage
+\pagestyle{paperstyle}
+
+\input{sections/introduction}
+\input{sections/related}
+\input{sections/data}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+
+% References start on their own page.
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+% The appendix starts on a new page.
+\clearpage
+\appendix
+\input{sections/appendix}
+
+\end{document}

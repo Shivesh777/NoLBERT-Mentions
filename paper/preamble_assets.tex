@@ -1,0 +1,12 @@
+% Add \input{preamble_assets} before \begin{document} in an existing project.
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{makecell}
+\usepackage{adjustbox}
+\usepackage{textcomp}
+\makeatletter
+\@ifundefined{NC@find@L}{\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}}{}
+\makeatother
+\providecommand{\tabin}[1]{\input{#1}}
+\providecommand{\tablenotes}[1]{\par\smallskip\noindent\parbox{\linewidth}{\footnotesize #1}}

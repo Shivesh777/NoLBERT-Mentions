@@ -1,0 +1,83 @@
+% ---------------------------------------------------------------------
+\setcounter{table}{0}
+\renewcommand{\thetable}{A\arabic{table}}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{A\arabic{figure}}
+
+\section{Implementation details}
+\label{app:details}
+
+Table~\ref{tab:hyper} lists the settings of the head and its training. The head's settings were fixed before any test set was scored; the only choice made on data is the learning rate, chosen from two values by the validation loss of seed 0 and then used for every seed.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Settings of NoLBERT-Mentions and of the rival heads.}
+\label{tab:hyper}
+\tabin{tables/tab_hyper.tex}
+\end{table}
+
+Table~\ref{tab:categories} defines the word categories of Section~\ref{sec:results:words}. Each word is assigned from its Kalshi title and the companies that list it, by keyword rules, by a default that treats a word listed for one company as one of its own products or units unless a rule applies, and by reading the remaining titles; the assignment is part of the replication files.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Word categories. ``Words'' counts the distinct words Kalshi has listed; the last column counts the Kalshi test contracts priced an hour before the call.}
+\label{tab:categories}
+\tabin{tables/tab_categories.tex}
+\end{table}
+
+\section{Seeds}
+\label{app:seeds}
+
+The four 2023 encoders' full models are trained with ten seeds each. Figure~\ref{fig:seeds} shows the Brier score of every single seed. The seeds of one encoder spread over a range as wide as the gaps between encoders: on the synthetic test, NoLBERT-Calls' single seeds range from \V{nolSeedMin} to \V{nolSeedMax} and FinBERT-Calls' from \V{finSeedMin} to \V{finSeedMax}. The ten-seed average forecast, which Tables~\ref{tab:main} and~\ref{tab:encoders} report, scores better than the typical single seed and about as well as the best one. The intervals of Table~\ref{tab:encoders} resample calls and seeds together: each draw resamples the calls and, for each encoder, ten seeds with replacement, and recomputes both ten-seed averages.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_seeds.pdf}
+\caption{Brier scores of single seeds, full models of the four 2023 encoders. The bar marks the mean of the ten single-seed scores; the ten-seed average forecast scores lower (Table~\ref{tab:encoders}).}
+\label{fig:seeds}
+\end{figure}
+
+\section{Richer ways to combine text and price}
+\label{app:combiners}
+
+The two-input logistic regression of Section~\ref{sec:methods} is deliberately simple. Table~\ref{tab:combiners} compares it with richer combiners that add the mid-quote and the spread at each horizon, whether the contract is quoted, the price's move since the previous horizon, the word-history features and the word-history model's forecast, the four encoders' forecasts separately or as an average, and boosted trees with monotone constraints. Each is chosen by blocked five-fold cross-validation on the Kalshi train contracts, with folds of consecutive calls, and the out-of-fold Brier score is averaged over the horizons. The selected combiner is the average of the four encoders' forecasts plus the price (\V{cvSelectedScore}), tied with NoLBERT-Mentions plus the price (\V{cvNolScore}); the price alone scores \V{cvPriceScore}. Every richer combiner does worse in cross-validation, and on the test calls the market-only combiners add nothing to the price. The selected combiner gains \V{cmbAvg168} over the price a week before the call, the same as NoLBERT-Mentions + price (\V{cmbNol168}). Because each combiner here is fitted to the ten-seed average forecast, with its regularisation chosen by cross-validation, its gains differ in the fourth decimal from those of Figure~\ref{fig:horizon}, which combine each seed with the price and average the results.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Combiners of text and market information, ordered by cross-validated Brier score on Kalshi train. Columns 3 to 8 give the improvement over the recalibrated price on the Kalshi test (the price row gives its Brier score).}
+\label{tab:combiners}
+\begin{adjustbox}{max width=\linewidth}
+\tabin{tables/tab_combiners.tex}
+\end{adjustbox}
+\tablenotes{$\star$ marks the combiner selected by cross-validation; $^{*}$ marks a test improvement whose 95\% interval from resampling calls excludes zero. ``Market'' combiners use the price, the mid-quote, the spread, whether the contract is quoted and the price's last move; ``history'' adds the nine word-history features and the word-history model's forecast; ``average'' is the average of the four encoders' forecasts; boosted trees are LightGBM with monotone constraints on the probabilities.}
+\end{table}
+
+\section{Trading}
+\label{app:trading}
+
+Table~\ref{tab:trading-slices} splits the test trades of the first-signal rule with NoLBERT-Mentions + price. Table~\ref{tab:trading-families} reports all three families of rules we considered, each with its horizon and margin chosen on the Kalshi train calls by the $t$-statistic of out-of-fold profits: the first-signal rule; buying at a single horizon and holding to settlement; and buying at a single horizon and selling at the quote an hour before the call. For the price alone and the market-only forecast, the family with the best training $t$-statistic is the single-horizon rule, which earns \V{trPriceBestCents} and \V{trMktBestCents} cents on the test calls ($t = \V{trPriceBestT}$ and \V{trMktBestT}). Selling before the call loses money for both forecasts without text, because the round trip pays the spread and the fee twice; with text it roughly breaks even.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{The first-signal rule with NoLBERT-Mentions + price on the Kalshi test calls, by slice.}
+\label{tab:trading-slices}
+\tabin{tables/tab_trading_slices.tex}
+\tablenotes{Profit per contract in cents after fees, with standard errors clustered by call. The quarters are those of the call. The last row charges each contract's fee rounded up to the next cent.}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Three families of trading rules, with the horizon and margin of each chosen on Kalshi train.}
+\label{tab:trading-families}
+\begin{adjustbox}{max width=\linewidth}
+\tabin{tables/tab_trading_families.tex}
+\end{adjustbox}
+\tablenotes{Profit per contract in cents after fees. Train profits use out-of-fold forecasts from blocked cross-validation; the $t$-statistic in parentheses is the selection criterion (at least 100 trades). ``Sized by edge'' buys one contract per two cents of expected profit, up to ten.}
+\end{table}

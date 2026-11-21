@@ -1,0 +1,100 @@
+{
+ "model": "NoLBERT-Mentions + price",
+ "formula": "P(said) = 1 / (1 + exp(-(intercept + w_price * logit(price) + w_model * logit(q)))), with logit(x) = log(x / (1 - x)) and x clipped to [0.01, 0.99]",
+ "price": "Kalshi mid-quote h hours before the call (last trade if the spread is above 25 cents)",
+ "q": "average of the ten full-model heads in heads/nolbert_mentions/main_full",
+ "fit_on": "Kalshi train contracts (calls from Feb 2025 to 31 Mar 2026), logistic regression as in kit/common.py fit_logistic",
+ "scored_on": "Kalshi test contracts (calls from 1 Apr to Nov 2026)",
+ "horizons": {
+  "168": {
+   "intercept": -0.209087,
+   "w_price": 0.810987,
+   "w_model": 0.336338,
+   "train_contracts": 1234,
+   "test_contracts": 3203,
+   "test_brier": 0.17154,
+   "test_brier_price_recalibrated": 0.17549
+  },
+  "96": {
+   "intercept": -0.204301,
+   "w_price": 0.848705,
+   "w_model": 0.297198,
+   "train_contracts": 1754,
+   "test_contracts": 3902,
+   "test_brier": 0.17202,
+   "test_brier_price_recalibrated": 0.17423
+  },
+  "72": {
+   "intercept": -0.250506,
+   "w_price": 0.884464,
+   "w_model": 0.271899,
+   "train_contracts": 1866,
+   "test_contracts": 3989,
+   "test_brier": 0.17166,
+   "test_brier_price_recalibrated": 0.17349
+  },
+  "48": {
+   "intercept": -0.26095,
+   "w_price": 0.881406,
+   "w_model": 0.261898,
+   "train_contracts": 2086,
+   "test_contracts": 4184,
+   "test_brier": 0.16955,
+   "test_brier_price_recalibrated": 0.17083
+  },
+  "24": {
+   "intercept": -0.233923,
+   "w_price": 0.87324,
+   "w_model": 0.239501,
+   "train_contracts": 2264,
+   "test_contracts": 4428,
+   "test_brier": 0.16837,
+   "test_brier_price_recalibrated": 0.16955
+  },
+  "12": {
+   "intercept": -0.232792,
+   "w_price": 0.982154,
+   "w_model": 0.140497,
+   "train_contracts": 2413,
+   "test_contracts": 4506,
+   "test_brier": 0.16533,
+   "test_brier_price_recalibrated": 0.16577
+  },
+  "6": {
+   "intercept": -0.222559,
+   "w_price": 0.942006,
+   "w_model": 0.174704,
+   "train_contracts": 2495,
+   "test_contracts": 4571,
+   "test_brier": 0.16379,
+   "test_brier_price_recalibrated": 0.16368
+  },
+  "3": {
+   "intercept": -0.218582,
+   "w_price": 0.931288,
+   "w_model": 0.170885,
+   "train_contracts": 2531,
+   "test_contracts": 4552,
+   "test_brier": 0.16319,
+   "test_brier_price_recalibrated": 0.16296
+  },
+  "2": {
+   "intercept": -0.215164,
+   "w_price": 0.927662,
+   "w_model": 0.173332,
+   "train_contracts": 2536,
+   "test_contracts": 4576,
+   "test_brier": 0.16366,
+   "test_brier_price_recalibrated": 0.16349
+  },
+  "1": {
+   "intercept": -0.206944,
+   "w_price": 0.917134,
+   "w_model": 0.176983,
+   "train_contracts": 2539,
+   "test_contracts": 4581,
+   "test_brier": 0.16332,
+   "test_brier_price_recalibrated": 0.16297
+  }
+ }
+}

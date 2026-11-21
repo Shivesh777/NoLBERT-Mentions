@@ -1,0 +1,33 @@
+% ---------------------------------------------------------------------
+\section{Data}
+\label{sec:data}
+
+\subsection{Kalshi's mention markets}
+Each of Kalshi's earnings-mention series covers one company (``What will Apple say during their next earnings call?''). Before each call Kalshi lists a set of words, a median of \V{wordsPerCallMedian} per call, and each word is a binary contract that pays \$1 if someone speaking for the company says the word, or a form that Kalshi's rules accept, during the call. Most contracts require one mention; some require two, three or five (``Tariff (3+ times)''). The rules count everyone speaking for the company, including the operator, but not the analysts. We pulled every earnings-mention market from Kalshi's public API on 18 November 2026: \V{invMarkets} markets on \V{invEvents} calls of \V{invSeries} companies, of which \V{invSettled} had settled. Over all calls Kalshi has listed \V{nWords} distinct words: \V{wordsOne} for a single company, \V{wordsSome} for two to nine companies, and \V{wordsShared} for ten or more; we call these shared words, and the most widely listed are Tariff, Headwind, Tailwind and AI.
+
+For every contract and each horizon $h \in \{168, 96, 72, 48, 24, 12, 6, 3, 2, 1\}$ hours before the call starts, the price $p_h$ is the mid-quote of the last hourly candle that ended at least $h$ hours before the call, or the last trade if the quoted spread is wider than 25 cents. We also keep the bid and the ask at $h$. Not every contract is quoted a week ahead: on the test calls, \V{cov168} of contracts have a price at 168 hours and \V{cov1} at one hour.
+
+\subsection{Transcripts and labels}
+Transcripts come from S\&P Capital IQ through WRDS \citep{ciqtranscripts}: \V{callsAll} calls from 2006 to November 2026, nearly all of US companies, of which \V{callsKalshiFirms} belong to the \V{kalshiFirms} Kalshi companies that have transcripts. We match \V{matchCompanies} of the \V{nCompanies} Kalshi companies to Capital IQ and \V{matchedCalls} of the \V{settledCalls} settled calls to their transcripts. A contract is labelled from the transcript by counting, under Kalshi's rules, how often the company's speakers, including the operator, say the word or an accepted form. These labels agree with Kalshi's settlements on \V{agreeRule} of the contracts (Cohen's $\kappa = \V{kappaRule}$); counting the analysts as well would lower the agreement to \V{agreeEveryone}. Every model is scored against Kalshi's own settlements.
+
+\subsection{Synthetic contracts}
+Kalshi's markets began too recently to train a model on, so we build synthetic contracts from history. Every call of a Kalshi company from 2006 on is paired with each word Kalshi has listed for that company and with the \V{wordsShared} shared words, and labelled as above: \V{synthTotal} contracts in all. Each contract carries nine features of the word's history at the firm, computed from earlier calls only: whether it was said on the last call and how often, the shares of the last four and the last eight calls that said it, whether any of the last eight did, whether analysts said it on the last call, the share of all firms' calls in the previous 30 days that said it, the contract's threshold, and the length of the firm's history. The share of synthetic contracts that would have settled Yes rises from \V{said2006} for 2006 calls to \V{said2026} for 2026 calls (Figure~\ref{fig:data}a), consistent with Kalshi listing words about current topics, which executives used less often in earlier years.
+
+\begin{table}[tbp]
+\centering
+\small
+\caption{Samples. A contract is one word on one call. Synthetic contracts pair every call of a Kalshi company with the words Kalshi has listed for that company and the shared words, and are labelled from the transcript; Kalshi contracts are the settled markets, labelled by Kalshi's settlement. ``Said'' is the share that settle Yes.}
+\label{tab:samples}
+\tabin{tables/tab_samples.tex}
+\tablenotes{The 2023 encoders were adapted on calls up to 2023, so they have read the calls of the pre-2012 protocol's 2013--2023 test (Section~\ref{sec:results:hindsight}). No encoder has read a call from 2025--26. The Kalshi train contracts are used only to fit the combination of model and price and to choose the trading rule's margin; no model is trained on them.}
+\end{table}
+
+\subsection{Samples}
+Table~\ref{tab:samples} lists the samples. In the main protocol, models are trained on calls up to 2023, tuned on calls from 2024, and tested on calls from 2025--26, which no encoder has read. In the pre-2012 protocol, models are trained on calls up to 2011, tuned on calls from 2012, and tested both on calls from 2013--23, which the 2023 encoders read during adaptation, and on calls from 2025--26. The Kalshi contracts are split by date at 1 April 2026. The \V{kTrain} contracts on \V{kTrainCalls} calls before that date form the Kalshi train set, used only to fit the combination with the price and to choose the trading rule's margin; the \V{kTest} contracts on \V{kTestCalls} calls of \V{kTestFirms} companies from April to November 2026 form the test set (Figure~\ref{fig:data}b). About half of the Kalshi test contracts settle Yes (\V{kTestSaid}), against a third of the synthetic ones (\V{synthTestSaid}), because a synthetic contract pairs every call with every word ever listed for the company, while Kalshi chooses words for a particular call.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_data.pdf}
+\caption{The data. (a) Synthetic contracts per call year, with the train, validation and test years of the two protocols. (b) Kalshi contracts by month of the call; the dashed line is the split between Kalshi train and test. (c) Brier score of the Kalshi price by hours before the call, on the test contracts priced at each horizon; the labels give the score and the share of test contracts priced at 168 and 1 hours.}
+\label{fig:data}
+\end{figure}

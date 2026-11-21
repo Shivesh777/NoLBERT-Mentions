@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+& Train CV & \multicolumn{6}{c}{Kalshi test: gain over the price, by hours before the call} \\
+\cmidrule(lr){2-2}\cmidrule(l){3-8}
+Combiner & Brier & 168 & 96 & 72 & 48 & 24 & 1 \\
+\midrule
+four-encoder average + price $\star$ & 0.14705 & +0.0042$^{*}$ & +0.0024$^{*}$ & +0.0018$^{*}$ & +0.0012 & +0.0011 & \textminus{}0.0004 \\
+NoLBERT-Mentions + price & 0.14706 & +0.0043$^{*}$ & +0.0024$^{*}$ & +0.0018$^{*}$ & +0.0012 & +0.0011 & \textminus{}0.0004 \\
+FinBERT-Calls + price & 0.14710 & +0.0044$^{*}$ & +0.0027$^{*}$ & +0.0020$^{*}$ & +0.0015$^{*}$ & +0.0014$^{*}$ & \textminus{}0.0002 \\
+four encoders + price & 0.14728 & +0.0037$^{*}$ & +0.0022$^{*}$ & +0.0020$^{*}$ & +0.0015 & +0.0014$^{*}$ & \textminus{}0.0002 \\
+average + market & 0.14739 & +0.0029$^{*}$ & \textminus{}0.0013 & +0.0018 & +0.0013 & +0.0005 & \textminus{}0.0002 \\
+price & 0.14819 & 0.1754 & 0.1741 & 0.1734 & 0.1708 & 0.1695 & 0.1629 \\
+market & 0.14849 & \textminus{}0.0008 & \textminus{}0.0027$^{*}$ & +0.0006 & +0.0000 & \textminus{}0.0004 & \textminus{}0.0001 \\
+average + market + history & 0.14853 & +0.0017 & \textminus{}0.0009 & +0.0018 & +0.0006 & +0.0004 & +0.0002 \\
+boosted trees: market + history & 0.14859 & \textminus{}0.0014 & \textminus{}0.0064$^{*}$ & +0.0012 & \textminus{}0.0007 & \textminus{}0.0020$^{*}$ & \textminus{}0.0022$^{*}$ \\
+market + history & 0.14864 & +0.0006 & \textminus{}0.0011 & +0.0019 & +0.0003 & +0.0002 & \textminus{}0.0001 \\
+boosted trees: average + market + history & 0.14881 & +0.0002 & \textminus{}0.0056$^{*}$ & +0.0015 & \textminus{}0.0006 & \textminus{}0.0015 & \textminus{}0.0022$^{*}$ \\
+\bottomrule
+\end{tabular}

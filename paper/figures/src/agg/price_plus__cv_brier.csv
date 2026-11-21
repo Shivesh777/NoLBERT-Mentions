@@ -1,0 +1,204 @@
+horizon,candidate,variant,text,n_train,cv_brier
+168,price,C=1,False,1234,0.14538297275476153
+168,market,C=0.01,False,1234,0.15032139355745283
+168,market,C=0.1,False,1234,0.1456792008095312
+168,market,C=1,False,1234,0.1457337480687626
+168,market+history,C=0.01,False,1234,0.14738611346919306
+168,market+history,C=0.1,False,1234,0.1462508814906341
+168,market+history,C=1,False,1234,0.14734275509238848
+168,gbm: market+history,leaves4,False,1234,0.14631574886321458
+168,gbm: market+history,leaves8,False,1234,0.14685056955775402
+168,NoLBERT + price,C=0.01,True,1234,0.14899834114656765
+168,NoLBERT + price,C=0.1,True,1234,0.14334108702548223
+168,NoLBERT + price,C=1,True,1234,0.14344386143269952
+168,FinBERT + price,C=0.01,True,1234,0.1490982748307532
+168,FinBERT + price,C=0.1,True,1234,0.14349982608067263
+168,FinBERT + price,C=1,True,1234,0.1435735096009717
+168,4-encoder average + price,C=0.01,True,1234,0.14880880999635154
+168,4-encoder average + price,C=0.1,True,1234,0.14323189538127754
+168,4-encoder average + price,C=1,True,1234,0.143342227475803
+168,4 encoders + price,C=0.01,True,1234,0.14724858628034013
+168,4 encoders + price,C=0.1,True,1234,0.14372458232560018
+168,4 encoders + price,C=1,True,1234,0.14352123367194186
+168,average + market,C=0.01,True,1234,0.14585466320850984
+168,average + market,C=0.1,True,1234,0.14348900035085924
+168,average + market,C=1,True,1234,0.14366464362052553
+168,average + market + history,C=0.01,True,1234,0.1470880603942701
+168,average + market + history,C=0.1,True,1234,0.14568903951991774
+168,average + market + history,C=1,True,1234,0.14638788578380724
+168,gbm: average + market + history,leaves4,True,1234,0.14623896178706147
+168,gbm: average + market + history,leaves8,True,1234,0.14650587625096673
+96,price,C=1,False,1754,0.14745796377119846
+96,market,C=0.01,False,1754,0.1498026041364544
+96,market,C=0.1,False,1754,0.14759313229925594
+96,market,C=1,False,1754,0.14769508183220537
+96,market+history,C=0.01,False,1754,0.14973598406772137
+96,market+history,C=0.1,False,1754,0.14814527527277402
+96,market+history,C=1,False,1754,0.14849477224759314
+96,gbm: market+history,leaves4,False,1754,0.14739812189629312
+96,gbm: market+history,leaves8,False,1754,0.1465107445635494
+96,NoLBERT + price,C=0.01,True,1754,0.14907880699121387
+96,NoLBERT + price,C=0.1,True,1754,0.14588690283776945
+96,NoLBERT + price,C=1,True,1754,0.1459055815762263
+96,FinBERT + price,C=0.01,True,1754,0.14907746938430336
+96,FinBERT + price,C=0.1,True,1754,0.14596738186382965
+96,FinBERT + price,C=1,True,1754,0.1459798409061037
+96,4-encoder average + price,C=0.01,True,1754,0.14899216423587375
+96,4-encoder average + price,C=0.1,True,1754,0.1458831799737146
+96,4-encoder average + price,C=1,True,1754,0.14590847233220006
+96,4 encoders + price,C=0.01,True,1754,0.1495067056821575
+96,4 encoders + price,C=0.1,True,1754,0.14628604735058387
+96,4 encoders + price,C=1,True,1754,0.146247204500033
+96,average + market,C=0.01,True,1754,0.14684422524149254
+96,average + market,C=0.1,True,1754,0.14576585381775278
+96,average + market,C=1,True,1754,0.1460266882134675
+96,average + market + history,C=0.01,True,1754,0.149260396300403
+96,average + market + history,C=0.1,True,1754,0.14823841758592657
+96,average + market + history,C=1,True,1754,0.1485913587737599
+96,gbm: average + market + history,leaves4,True,1754,0.14783838131670304
+96,gbm: average + market + history,leaves8,True,1754,0.14638416399599524
+72,price,C=1,False,1866,0.1472195879256948
+72,market,C=0.01,False,1866,0.1496233461090881
+72,market,C=0.1,False,1866,0.14762766535641525
+72,market,C=1,False,1866,0.14774817399597534
+72,market+history,C=0.01,False,1866,0.15029391054529329
+72,market+history,C=0.1,False,1866,0.1486408176889766
+72,market+history,C=1,False,1866,0.14901080686129836
+72,gbm: market+history,leaves4,False,1866,0.14798035835623813
+72,gbm: market+history,leaves8,False,1866,0.14922357592406182
+72,NoLBERT + price,C=0.01,True,1866,0.14921773728372822
+72,NoLBERT + price,C=0.1,True,1866,0.14604130159181333
+72,NoLBERT + price,C=1,True,1866,0.1459841222240217
+72,FinBERT + price,C=0.01,True,1866,0.14913358587577458
+72,FinBERT + price,C=0.1,True,1866,0.14604702592998262
+72,FinBERT + price,C=1,True,1866,0.1459914219037394
+72,4-encoder average + price,C=0.01,True,1866,0.14914361805593557
+72,4-encoder average + price,C=0.1,True,1866,0.1460424093651257
+72,4-encoder average + price,C=1,True,1866,0.14598764738960107
+72,4 encoders + price,C=0.01,True,1866,0.15000753267600297
+72,4 encoders + price,C=0.1,True,1866,0.14642172925263483
+72,4 encoders + price,C=1,True,1866,0.14641914119460672
+72,average + market,C=0.01,True,1866,0.14741987634871964
+72,average + market,C=0.1,True,1866,0.14633728576184474
+72,average + market,C=1,True,1866,0.1464364654241368
+72,average + market + history,C=0.01,True,1866,0.14977168484978762
+72,average + market + history,C=0.1,True,1866,0.14846729896352684
+72,average + market + history,C=1,True,1866,0.14878588304921
+72,gbm: average + market + history,leaves4,True,1866,0.14874118182116963
+72,gbm: average + market + history,leaves8,True,1866,0.15004724312447987
+48,price,C=1,False,2086,0.14975615656763044
+48,market,C=0.01,False,2086,0.15187823278488635
+48,market,C=0.1,False,2086,0.15058304087427013
+48,market,C=1,False,2086,0.15073157092070413
+48,market+history,C=0.01,False,2086,0.15266306709173427
+48,market+history,C=0.1,False,2086,0.15113676863130812
+48,market+history,C=1,False,2086,0.15142403070302637
+48,gbm: market+history,leaves4,False,2086,0.1507760219243677
+48,gbm: market+history,leaves8,False,2086,0.15309892409364667
+48,NoLBERT + price,C=0.01,True,2086,0.15122188913431675
+48,NoLBERT + price,C=0.1,True,2086,0.14857727641875787
+48,NoLBERT + price,C=1,True,2086,0.14853093637180137
+48,FinBERT + price,C=0.01,True,2086,0.15123158517151444
+48,FinBERT + price,C=0.1,True,2086,0.14863678946548053
+48,FinBERT + price,C=1,True,2086,0.1485949647649258
+48,4-encoder average + price,C=0.01,True,2086,0.15120454545825113
+48,4-encoder average + price,C=0.1,True,2086,0.14861125680708606
+48,4-encoder average + price,C=1,True,2086,0.14856686964131452
+48,4 encoders + price,C=0.01,True,2086,0.15231161040545965
+48,4 encoders + price,C=0.1,True,2086,0.14887773736537588
+48,4 encoders + price,C=1,True,2086,0.1488033859422073
+48,average + market,C=0.01,True,2086,0.15000408078009766
+48,average + market,C=0.1,True,2086,0.14944265757785477
+48,average + market,C=1,True,2086,0.14961431363807423
+48,average + market + history,C=0.01,True,2086,0.15209917845001217
+48,average + market + history,C=0.1,True,2086,0.15102243886305117
+48,average + market + history,C=1,True,2086,0.15126358107494445
+48,gbm: average + market + history,leaves4,True,2086,0.15110761824484067
+48,gbm: average + market + history,leaves8,True,2086,0.15319878868412137
+24,price,C=1,False,2264,0.1508828670439285
+24,market,C=0.01,False,2264,0.15238180773022672
+24,market,C=0.1,False,2264,0.1510846095277836
+24,market,C=1,False,2264,0.1511852402219043
+24,market+history,C=0.01,False,2264,0.15222020732068955
+24,market+history,C=0.1,False,2264,0.15033776528610926
+24,market+history,C=1,False,2264,0.1504714546041716
+24,gbm: market+history,leaves4,False,2264,0.15178902236982028
+24,gbm: market+history,leaves8,False,2264,0.1533600659778021
+24,NoLBERT + price,C=0.01,True,2264,0.15251117069343845
+24,NoLBERT + price,C=0.1,True,2264,0.14998497561738658
+24,NoLBERT + price,C=1,True,2264,0.14990626270420232
+24,FinBERT + price,C=0.01,True,2264,0.15246012289723684
+24,FinBERT + price,C=0.1,True,2264,0.14997350258232514
+24,FinBERT + price,C=1,True,2264,0.14989574457818924
+24,4-encoder average + price,C=0.01,True,2264,0.15245790406110754
+24,4-encoder average + price,C=0.1,True,2264,0.14997695790304974
+24,4-encoder average + price,C=1,True,2264,0.14990058819637167
+24,4 encoders + price,C=0.01,True,2264,0.15362407821591353
+24,4 encoders + price,C=0.1,True,2264,0.15016113709381781
+24,4 encoders + price,C=1,True,2264,0.14997104626434596
+24,average + market,C=0.01,True,2264,0.15078203743556273
+24,average + market,C=0.1,True,2264,0.1501992632276604
+24,average + market,C=1,True,2264,0.15060665484741367
+24,average + market + history,C=0.01,True,2264,0.15159006133008693
+24,average + market + history,C=0.1,True,2264,0.15016799986685245
+24,average + market + history,C=1,True,2264,0.1505101255083339
+24,gbm: average + market + history,leaves4,True,2264,0.15205546660402633
+24,gbm: average + market + history,leaves8,True,2264,0.1538956778298387
+12,price,C=1,False,2413,0.1488203886573941
+12,market,C=0.01,False,2413,0.15005168479067213
+12,market,C=0.1,False,2413,0.14877858069887862
+12,market,C=1,False,2413,0.14884829297609933
+12,market+history,C=0.01,False,2413,0.1506822084158652
+12,market+history,C=0.1,False,2413,0.14827813061273631
+12,market+history,C=1,False,2413,0.14834908941891797
+12,gbm: market+history,leaves4,False,2413,0.1504429821751308
+12,gbm: market+history,leaves8,False,2413,0.15253425474126928
+12,NoLBERT + price,C=0.01,True,2413,0.15195739359887894
+12,NoLBERT + price,C=0.1,True,2413,0.14868457303916746
+12,NoLBERT + price,C=1,True,2413,0.1485619362757951
+12,FinBERT + price,C=0.01,True,2413,0.15186009549279164
+12,FinBERT + price,C=0.1,True,2413,0.14865908560986318
+12,FinBERT + price,C=1,True,2413,0.14854464758641758
+12,4-encoder average + price,C=0.01,True,2413,0.15192778139723181
+12,4-encoder average + price,C=0.1,True,2413,0.14867973997710462
+12,4-encoder average + price,C=1,True,2413,0.14855843314261943
+12,4 encoders + price,C=0.01,True,2413,0.1534790420459841
+12,4 encoders + price,C=0.1,True,2413,0.14877613928971467
+12,4 encoders + price,C=1,True,2413,0.148582465105731
+12,average + market,C=0.01,True,2413,0.1492328887453668
+12,average + market,C=0.1,True,2413,0.14856333671117397
+12,average + market,C=1,True,2413,0.14868807090340747
+12,average + market + history,C=0.01,True,2413,0.1500717987404211
+12,average + market + history,C=0.1,True,2413,0.1482931734061469
+12,average + market + history,C=1,True,2413,0.14834903958626977
+12,gbm: average + market + history,leaves4,True,2413,0.15061368171799722
+12,gbm: average + market + history,leaves8,True,2413,0.1531182121514564
+1,price,C=1,False,2539,0.14782307420933433
+1,market,C=0.01,False,2539,0.14944528944326593
+1,market,C=0.1,False,2539,0.1481043614865031
+1,market,C=1,False,2539,0.14822757914723264
+1,market+history,C=0.01,False,2539,0.14992032858156498
+1,market+history,C=0.1,False,2539,0.14768935067120703
+1,market+history,C=1,False,2539,0.1478522583629827
+1,gbm: market+history,leaves4,False,2539,0.14633604230310832
+1,gbm: market+history,leaves8,False,2539,0.14888042657078115
+1,NoLBERT + price,C=0.01,True,2539,0.15035225133855673
+1,NoLBERT + price,C=0.1,True,2539,0.14730007372532158
+1,NoLBERT + price,C=1,True,2539,0.1472035859324249
+1,FinBERT + price,C=0.01,True,2539,0.1503092455269155
+1,FinBERT + price,C=0.1,True,2539,0.14729890653966213
+1,FinBERT + price,C=1,True,2539,0.14720612071385866
+1,4-encoder average + price,C=0.01,True,2539,0.15031157117993607
+1,4-encoder average + price,C=0.1,True,2539,0.14729495096255685
+1,4-encoder average + price,C=1,True,2539,0.14719907486474937
+1,4 encoders + price,C=0.01,True,2539,0.15171414347675155
+1,4 encoders + price,C=0.1,True,2539,0.1474407343719853
+1,4 encoders + price,C=1,True,2539,0.14738091952855645
+1,average + market,C=0.01,True,2539,0.14851313230983337
+1,average + market,C=0.1,True,2539,0.14796273288972944
+1,average + market,C=1,True,2539,0.1481006642812879
+1,average + market + history,C=0.01,True,2539,0.14899072906849314
+1,average + market + history,C=0.1,True,2539,0.14782441716565092
+1,average + market + history,C=1,True,2539,0.14799147200184917
+1,gbm: average + market + history,leaves4,True,2539,0.14653424293104303
+1,gbm: average + market + history,leaves8,True,2539,0.14948996367101428

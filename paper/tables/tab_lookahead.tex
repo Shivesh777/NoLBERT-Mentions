@@ -1,0 +1,13 @@
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+& Text up to & 2013--23 & 2025--26 & Kalshi test & Premium vs NoLBERT-Calls-2012 \\
+\midrule
+NoLBERT-Calls-2012 (reference) & 2012 & \topA{0.0876} & \topB{0.1279} & \topA{0.1971} & --- \\
+ChronoBERT-Calls-2012 & 2012 & 0.0882 & 0.1293 & 0.2001 & --- \\
+NoLBERT-Calls-2023 & 2023 & \topC{0.0879} & 0.1292 & \topC{0.1992} & +0.0010 \footnotesize{[0.0008, 0.0011]} \\
+ChronoBERT-Calls-2023 & 2023 & \topB{0.0879} & \topC{0.1288} & \topB{0.1984} & +0.0006 \footnotesize{[0.0003, 0.0009]} \\
+DeBERTa-Calls-2023 & 2023$^{\dagger}$ & 0.0881 & 0.1296 & 0.2000 & +0.0012 \footnotesize{[0.0009, 0.0015]} \\
+FinBERT-Calls-2023 & 2023$^{\ddagger}$ & 0.0894 & 0.1350 & 0.2137 & +0.0053 \footnotesize{[0.0046, 0.0059]} \\
+Word history (9 features) & 2011 & 0.0883 & \topA{0.1266} & --- & --- \\
+\bottomrule
+\end{tabular}

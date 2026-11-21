@@ -1,0 +1,24 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Synthetic test, 2025--26} & \multicolumn{3}{c}{Kalshi test, Apr--Nov 2026} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Model & Brier & 95\% interval & AUC & Brier & 95\% interval & AUC \\
+\midrule
+\multicolumn{7}{l}{\textit{No text}} \\
+\quad Base rate & 0.2324 & \footnotesize{[0.2299, 0.2351]} & 0.500 & 0.3232 & \footnotesize{[0.3135, 0.3329]} & 0.500 \\
+\quad Said on the last call & 0.1529 & \footnotesize{[0.1507, 0.1553]} & 0.783 & 0.2289 & \footnotesize{[0.2203, 0.2381]} & 0.694 \\
+\quad Word history (9 features) & 0.1255 & \footnotesize{[0.1234, 0.1274]} & 0.875 & 0.1938 & \footnotesize{[0.1863, 0.2008]} & 0.783 \\
+\addlinespace\multicolumn{7}{l}{\textit{Text only: the head reads the two previous calls, 3 seeds}} \\
+\quad NoLBERT-Calls-2023 & 0.1702 & \footnotesize{[0.1678, 0.1724]} & 0.795 & 0.2873 & \footnotesize{[0.2759, 0.2984]} & 0.641 \\
+\quad FinBERT-Calls-2023 & 0.1703 & \footnotesize{[0.1679, 0.1725]} & 0.796 & 0.2851 & \footnotesize{[0.2750, 0.2954]} & 0.628 \\
+\quad DeBERTa-Calls-2023 & 0.1735 & \footnotesize{[0.1711, 0.1758]} & 0.790 & 0.2905 & \footnotesize{[0.2803, 0.3012]} & 0.630 \\
+\quad ChronoBERT-Calls-2023 & 0.1730 & \footnotesize{[0.1708, 0.1751]} & 0.783 & 0.2790 & \footnotesize{[0.2687, 0.2891]} & 0.636 \\
+\addlinespace\multicolumn{7}{l}{\textit{Text and word history (NoLBERT-Mentions and its rivals), 10 seeds}} \\
+\quad NoLBERT-Calls-2023 & \topC{0.1221} & \footnotesize{[0.1202, 0.1240]} & \topB{0.887} & \topB{0.1893} & \footnotesize{[0.1821, 0.1960]} & \topB{0.789} \\
+\quad FinBERT-Calls-2023 & \topA{0.1215} & \footnotesize{[0.1196, 0.1233]} & \topA{0.889} & \topA{0.1888} & \footnotesize{[0.1819, 0.1950]} & \topA{0.790} \\
+\quad DeBERTa-Calls-2023 & \topB{0.1220} & \footnotesize{[0.1202, 0.1238]} & \topC{0.887} & \topC{0.1899} & \footnotesize{[0.1829, 0.1962]} & 0.787 \\
+\quad ChronoBERT-Calls-2023 & 0.1226 & \footnotesize{[0.1207, 0.1244]} & 0.885 & 0.1904 & \footnotesize{[0.1829, 0.1970]} & \topC{0.788} \\
+\addlinespace\multicolumn{7}{l}{\textit{The market}} \\
+\quad Kalshi price, 1 h before & --- &  & --- & 0.1626 & \footnotesize{[0.1562, 0.1691]} & 0.842 \\
+\bottomrule
+\end{tabular}

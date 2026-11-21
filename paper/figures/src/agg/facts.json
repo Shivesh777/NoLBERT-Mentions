@@ -1,0 +1,219 @@
+{
+ "data_card": {
+  "built": "2026-11-19 00:33",
+  "calls_all": 235980,
+  "calls_kalshi_firms": 10044,
+  "kalshi_firms_with_calls": 172,
+  "words": 2641,
+  "word_types": {
+   "one_company": 2142,
+   "some": 462,
+   "shared": 37
+  },
+  "synthetic": {
+   "test": {
+    "contracts": 70231,
+    "calls": 1298,
+    "said_share": 0.3339266136036793
+   },
+   "train": {
+    "contracts": 435233,
+    "calls": 7938,
+    "said_share": 0.2338195862905616
+   },
+   "val": {
+    "contracts": 34577,
+    "calls": 636,
+    "said_share": 0.2847268415420655
+   }
+  },
+  "synthetic_hindsight": {
+   "test": {
+    "contracts": 308744,
+    "said_share": 0.24921617909983676
+   },
+   "train": {
+    "contracts": 103401,
+    "said_share": 0.1949207454473361
+   },
+   "val": {
+    "contracts": 23088,
+    "said_share": 0.20213963963963963
+   }
+  },
+  "synthetic_said_share_by_year": {
+   "2006": 0.1786,
+   "2007": 0.1841,
+   "2008": 0.184,
+   "2009": 0.1925,
+   "2010": 0.203,
+   "2011": 0.209,
+   "2012": 0.2021,
+   "2013": 0.2059,
+   "2014": 0.2171,
+   "2015": 0.2282,
+   "2016": 0.2359,
+   "2017": 0.2415,
+   "2018": 0.2549,
+   "2019": 0.2582,
+   "2020": 0.2574,
+   "2021": 0.2585,
+   "2022": 0.2753,
+   "2023": 0.2792,
+   "2024": 0.2847,
+   "2025": 0.3245,
+   "2026": 0.3438
+  },
+  "kalshi": {
+   "test": {
+    "contracts": 4645,
+    "events": 330,
+    "said_share": 0.5054897739504844,
+    "price_coverage": {
+     "168": 0.6895586652314316,
+     "96": 0.840043057050592,
+     "72": 0.858772874058127,
+     "48": 0.9007534983853606,
+     "24": 0.9532831001076426,
+     "12": 0.970075349838536,
+     "6": 0.9840688912809472,
+     "3": 0.979978471474704,
+     "2": 0.9851453175457481,
+     "1": 0.986221743810549
+    }
+   },
+   "train": {
+    "contracts": 2642,
+    "events": 203,
+    "said_share": 0.5692657077971234,
+    "price_coverage": {
+     "168": 0.46707040121120363,
+     "96": 0.663890991672975,
+     "72": 0.7062831188493566,
+     "48": 0.789553368660106,
+     "24": 0.8569265707797123,
+     "12": 0.9133232399697199,
+     "6": 0.9443603330809992,
+     "3": 0.9579863739591219,
+     "2": 0.9598788796366389,
+     "1": 0.9610143830431491
+    }
+   }
+  },
+  "kalshi_label_agreement": 0.9961575408261287,
+  "passages": 410919
+ },
+ "match_summary": {
+  "companies": {
+   "exact": 219,
+   "fuzzy": 5,
+   "none": 1
+  },
+  "n_companies": 225,
+  "events_settled": 548,
+  "events_matched": 534,
+  "contracts_matched": 7386,
+  "by_quarter": {
+   "2025Q1": {
+    "events": 8,
+    "matched": 7,
+    "in_bundle": 6,
+    "no_company": 1
+   },
+   "2025Q2": {
+    "events": 17,
+    "matched": 17,
+    "in_bundle": 16
+   },
+   "2025Q3": {
+    "events": 21,
+    "matched": 21,
+    "in_bundle": 21
+   },
+   "2025Q4": {
+    "events": 64,
+    "matched": 59,
+    "in_bundle": 56,
+    "no_call": 5
+   },
+   "2026Q1": {
+    "events": 100,
+    "matched": 98,
+    "in_bundle": 92,
+    "no_call": 2
+   },
+   "2026Q2": {
+    "events": 94,
+    "matched": 94,
+    "in_bundle": 86
+   },
+   "2026Q3": {
+    "events": 126,
+    "matched": 126,
+    "in_bundle": 112
+   },
+   "2026Q4": {
+    "events": 118,
+    "matched": 112,
+    "in_bundle": 53,
+    "no_call": 6
+   }
+  },
+  "gap_h": {
+   "median": 3.17,
+   "p10": 1.67,
+   "p90": 17.66
+  }
+ },
+ "agreement": {
+  "events_matched": 534,
+  "contracts": 7386,
+  "definitions": [
+   {
+    "definition": "company speakers incl. operator (Kalshi's rule)",
+    "agreement": 0.9953966964527484,
+    "kappa": 0.9907626667011945,
+    "ours_yes_kalshi_no": 19,
+    "ours_no_kalshi_yes": 15
+   },
+   {
+    "definition": "executives only",
+    "agreement": 0.9951259138911455,
+    "kappa": 0.9902199014133578,
+    "ours_yes_kalshi_no": 18,
+    "ours_no_kalshi_yes": 18
+   },
+   {
+    "definition": "company speakers + unidentified attendees",
+    "agreement": 0.9952613051719469,
+    "kappa": 0.9904908328185339,
+    "ours_yes_kalshi_no": 20,
+    "ours_no_kalshi_yes": 15
+   },
+   {
+    "definition": "everyone incl. analysts",
+    "agreement": 0.974817221770918,
+    "kappa": 0.9493436857668102,
+    "ours_yes_kalshi_no": 173,
+    "ours_no_kalshi_yes": 13
+   }
+  ],
+  "events_agreement": {
+   "median": 1.0,
+   "share_events_all_agree": 0.947565543071161,
+   "events_below_70pct": 1,
+   "n_events": 534
+  }
+ },
+ "inventory": {
+  "markets": 9570,
+  "settled": 7593,
+  "yes": 3990,
+  "no": 3603,
+  "events": 691,
+  "series": 225,
+  "volume": 75199322.90000017,
+  "first_close": null
+ },
+ "pulled": "2026-11-18"
+}

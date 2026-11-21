@@ -1,0 +1,2078 @@
+word_id,x,y,word,word_type
+0,-0.17927961,0.15394345,100 Million,one_company
+1,-0.101594225,0.1037499,250,some
+4,-0.15710087,0.06358979,4680,one_company
+5,-0.10786162,-0.0973277,4680 battery cell,one_company
+7,-0.102499224,0.032500688,5G,one_company
+10,-0.124497876,0.042121824,8000 / 8k,one_company
+11,-0.13755548,0.036622457,A100,one_company
+12,0.0073166406,-0.046752766,A16,one_company
+13,-0.10972286,-0.043876056,A321XLR,one_company
+14,-0.044849645,0.010189084,A350,one_company
+15,-0.1451767,0.1912606,ACI Edge,one_company
+17,-0.057638597,0.15657985,ADESA,one_company
+18,-0.1107945,0.17680079,AES,one_company
+19,-0.07649259,-0.0142229255,AI,some
+20,-0.2412761,-0.08791518,AI / Artificial Intelligence,shared
+21,-0.2412761,-0.08791518,AI / Artificial Intelligence (3+ times),some
+22,0.010231579,-0.206043,AI Agent,some
+24,0.14328474,-0.098346606,AI Chip,one_company
+25,-0.14949477,-0.18574037,AI Companion,one_company
+26,-0.054957744,-0.29185563,AI Connect,one_company
+28,-0.14966504,-0.05779521,AI Detection,one_company
+29,-0.08706024,-0.16666839,AI Factory,one_company
+30,-0.17308669,0.13700193,AI Growth,one_company
+31,-0.12627591,-0.079899386,AI Infrastructure,one_company
+32,-0.05539947,-0.13261853,AI Mode,one_company
+33,-0.14384477,-0.2145867,AI Platform,one_company
+34,-0.02958022,0.03148,AI Safety,one_company
+35,-0.09966594,-0.14519554,AI chip,one_company
+36,-0.21939954,-0.070384085,AI compute / AI Computing,one_company
+37,-0.1364442,0.13444787,AI forecast,one_company
+38,-0.13592704,0.16231629,AI growth,one_company
+39,-0.17518812,-0.15976182,AI platform,one_company
+40,-0.15901092,0.033725407,AI recommendation,one_company
+41,-0.26246488,-0.12843587,AIP / AI Infrastructure Partnership,one_company
+42,-0.1761749,0.06431347,AIPC,one_company
+43,-0.094448164,-0.009276433,AIPCon,one_company
+45,-0.044543117,0.075657174,AMD,some
+46,-0.21066174,-0.15596068,AMD / Advanced Micro Devices,one_company
+47,-0.11462317,-0.15364833,AMD/Intel,one_company
+48,-0.11044012,0.017956812,AMEX / American Express,one_company
+51,-0.16896763,0.12852105,APE,one_company
+52,-0.25286794,-0.046225753,AR / Augmented Reality,one_company
+53,-0.0027300771,0.018158859,ARGOS,one_company
+55,-0.112589344,0.037413307,ARPU,one_company
+56,-0.33146697,0.12628323,ARPU / Average Revenue Per User,one_company
+57,-0.16112098,-0.0005421173,AT&T,some
+58,-0.10403946,0.023213252,ATC,some
+59,-0.1499065,0.043229792,ATC / Air Traffic Control,one_company
+60,-0.033126306,0.009422238,AUV,one_company
+61,0.1414462,0.021136705,AV Halo,one_company
+62,-0.07358271,0.074925005,AWS,some
+63,-0.021205321,0.019611103,AWS / Amazon,some
+64,-0.12887031,-0.0957261,AWS / Amazon Web Services,some
+65,0.2400757,-0.099191114,Abbott,one_company
+68,0.31147534,0.0020768454,Abu Dhabi,one_company
+70,-0.27302384,-0.032175303,Acceleration,some
+71,-0.13095751,-0.07402167,Accenture,one_company
+72,-0.22662294,-0.049786996,Acquire / Acquired / Acquisition,some
+73,-0.25207105,-0.039994568,Acquired / Acquisition,some
+74,-0.14822817,-0.074488685,Acquisition,shared
+76,-0.20212409,-0.027437298,Acquisition Marketing,one_company
+77,-0.009064121,-0.044204988,Activision,one_company
+78,-0.061637517,-0.087267295,Activision / Blizzard,one_company
+79,-0.144877,-0.06655642,Activision-Blizzard / Activision Blizzard,one_company
+80,-0.059775863,-0.16505925,ActivityPub,one_company
+81,-0.15695155,-0.092821814,Ad Supported,one_company
+82,-0.22433528,-0.021027409,Ad targeting / Ad-targeting,one_company
+83,-0.20988257,-0.16142614,Ad-Supported,one_company
+84,-0.21140221,-0.117158085,Ad-supported,one_company
+85,0.307216,0.108104676,Adidas,some
+86,-0.104917064,0.26318064,Administration,some
+88,-0.091659516,-0.11787913,Ads ID,one_company
+89,-0.15961635,-0.0866392,Ads ID / Ad ID,one_company
+90,-0.2317999,-0.09714338,Advance Reward,one_company
+92,-0.23837003,-0.18089677,Advertising,some
+93,-0.019344365,0.02469198,Advisor,one_company
+94,-0.04161932,-0.041124202,Advisor Gateway,one_company
+95,0.1695146,-0.009501966,Aether,some
+96,-0.31501493,-0.07332287,Afford / Affordable,one_company
+97,-0.33765692,-0.057665244,Afford / Affordable / Affordability,some
+98,-0.2360382,-0.09139675,Affordability,some
+99,-0.1825541,-0.2476591,Affordable,one_company
+104,-0.23033744,-0.025130358,Age Verification,one_company
+106,-0.047475595,-0.15340438,Agent / Agentic,some
+107,0.06911622,-0.066896826,Agent Pay,one_company
+109,-0.018305255,-0.15847303,AgentForce / Agent Force,one_company
+111,0.08212143,-0.19600844,Agentic,some
+112,0.08212143,-0.19600844,Agentic (3+ times),some
+113,0.01139165,-0.18438043,Agentic AI,some
+116,0.040226698,0.019261222,Agentic Commerce,some
+118,-0.022435429,-0.2798533,Agentic Enterprise,one_company
+120,-0.073888384,0.12734653,Air Force,one_company
+121,0.07829602,0.239992,Air New Zealand,one_company
+123,-0.024871066,0.017287126,Airbus,some
+124,-0.15176529,-0.08575343,Aircraft Reconfig,one_company
+127,0.26482695,-0.00086017884,Al Pastor,one_company
+128,0.436046,0.055855438,Aladdin,some
+130,0.25243074,0.26811245,Alberta,one_company
+131,0.14367856,-0.04451371,Albertsons,one_company
+132,0.0179154,0.17661636,Alcohol,one_company
+133,-0.046692353,0.13128844,Alcohol / Alcoholic,one_company
+134,0.35790947,0.12629525,Aldi,one_company
+135,0.39590442,0.120242074,Alexa,one_company
+136,0.093066745,0.03766559,Alexa+ / Alexa Plus,one_company
+137,-0.017467648,0.060864836,Algorithm,some
+139,0.380498,0.0997345,Alletra,one_company
+140,0.03566861,-0.05897844,Alloy Kore,one_company
+141,0.3162011,0.14975458,Ally,one_company
+143,0.16567288,-0.10808091,Alphafly,one_company
+144,0.057007004,-0.17529461,Alphawave,one_company
+145,0.06882248,-0.07722019,Aluminum,one_company
+146,0.15099981,0.162918,Alzheimer,one_company
+147,0.23649177,-0.022089234,Amalfi,one_company
+148,0.11138283,-0.0042502265,Amazon,shared
+149,0.1705313,-0.06575904,Amazon Bedrock,one_company
+150,0.12258144,-0.03985093,Amazon Leo / Project Kuiper,one_company
+151,0.30584246,0.13025317,Ambassador,some
+152,-0.07024552,0.12129111,American Airlines,one_company
+153,-0.12205051,0.075306915,American Manufacturing,one_company
+155,0.079984255,-0.040394723,Amex,some
+159,-0.1822891,-0.04100259,Analyst upgrade,one_company
+160,0.31079233,0.14622188,Andrew Gregory,one_company
+161,0.029776966,-0.19238088,Android,one_company
+163,0.09675824,-0.067286454,Anna's Archive,one_company
+164,-0.17982438,0.023801923,Ant Group Restructuring,one_company
+165,0.04468292,-0.027190646,Anthropic,shared
+166,0.070553735,0.0046880245,Anthropic / Claude,some
+167,-0.16426468,0.014096415,Anthropic / OpenAI,one_company
+168,-0.0046676886,-0.12193907,Antigravity,one_company
+169,-0.083974816,-0.016724482,Antitrust,some
+170,-0.25047418,0.14060737,Antitrust / FTC / DOJ,one_company
+171,0.057078212,0.031990055,Apartment,one_company
+175,0.09312604,-0.22079705,Apollo,one_company
+176,0.021994192,0.026928568,App,some
+177,-0.1463016,0.12763135,App Store margin,one_company
+178,0.10181713,0.020471096,Apple,some
+179,-0.1173207,-0.16132712,Apple Intelligence,one_company
+180,-0.048215806,0.04244041,Apple Pay,some
+181,-0.10195559,-0.16392396,Apple TV,one_company
+182,0.06554045,-0.14076823,Apple silicon,one_company
+184,0.32615936,-0.007060296,Archer,one_company
+187,0.29936013,0.034707848,Arduino,one_company
+190,0.10459322,0.32275555,Arizona,some
+193,0.2096022,-0.070360124,Artemis,some
+194,0.05628577,-0.14292574,Artemis III,one_company
+195,0.049182404,-0.15267122,Artemis IV,one_company
+196,-0.08269403,-0.079123914,Artificial Color,one_company
+197,-0.21526667,-0.15850896,Artificial Intelligence (3+ times),one_company
+198,-0.24067324,-0.07423906,Artificial Intelligence / AI,one_company
+199,0.36880642,0.10338296,Aruba,one_company
+200,0.059415683,0.34439084,Asia,one_company
+201,-0.08968227,0.24296434,Asia-Pacific / Asia Pacific / APAC,one_company
+202,0.20372066,-0.051402725,Ask Bev,one_company
+204,-0.16376525,0.0076560043,Asset Sale,one_company
+205,0.22961728,-0.052726075,Aston Martin,one_company
+206,0.0918221,0.12374517,Athens / Zurich,one_company
+207,-0.029824225,0.033063784,Athleisure,one_company
+208,-0.05410014,-0.052189842,Athletic,one_company
+209,0.06827183,0.31089875,Atlanta,one_company
+210,0.20327973,-0.06887627,Atmos,one_company
+211,-0.11060607,-0.10164403,Attendance,one_company
+212,-0.07380651,0.02947583,Auction,one_company
+213,-0.2448042,-0.08333193,Augmented Reality,one_company
+214,-0.3206346,-0.030883972,Augmented Reality /AR,one_company
+215,0.1311152,0.3078625,Australia,some
+217,-0.031950194,-0.05622186,Authentic Brands,one_company
+218,0.0512312,-0.17310196,Autocado,one_company
+220,-0.28281036,-0.101423785,Automated / Automation,some
+221,-0.16444576,-0.244692,Automation,shared
+222,-0.073967785,-0.2131436,Automotive,some
+224,-0.1831294,-0.13249084,Automotive / Automobile,some
+225,-0.053681113,-0.0716905,Autonomous,shared
+227,-0.17019765,-0.038586844,Autonomous / Automation,some
+229,-0.08180485,-0.0778698,Autonomy,one_company
+230,-0.10117929,0.016017025,Autonomy / Autonomous,some
+231,0.073549025,-0.16455969,Autopilot,some
+232,0.2639132,-0.09842962,Avatar,one_company
+234,0.02352181,0.087049015,Avian Influenza / HPAI,one_company
+235,0.24433903,-0.0014504455,Avride,one_company
+236,-0.20579174,-0.02321498,Award,one_company
+237,-0.058055155,0.013918662,Away from Home,one_company
+238,0.20066449,0.04069815,Azure,some
+239,-0.10829432,0.07533108,BDC,one_company
+240,-0.09093538,-0.044815622,BMW,one_company
+241,-0.06378332,-0.15341115,BWRX-300,one_company
+242,0.02573668,0.12057662,BYD,one_company
+243,0.25402325,-0.039713584,Baby / Toddler,one_company
+245,-0.14509627,0.1585438,Back to School,some
+246,-0.16205347,0.11071167,Back-to-school,one_company
+247,-0.100914374,-0.020545265,Backlog,some
+249,-0.17217767,-0.2853753,Backpackable,one_company
+250,-0.08164744,-0.06855542,Backstage,some
+251,0.020166714,-0.33376664,Baconator,one_company
+252,0.34992003,0.07273345,Baidu,one_company
+253,0.054818697,-0.170344,Baja Blast,one_company
+256,0.2280923,-0.027047802,Banamex,one_company
+257,0.20793441,0.0650286,Banco Azteca,one_company
+258,0.025689151,0.14460444,Bank,one_company
+259,-0.21379513,0.077112764,Banking License,one_company
+260,-0.095931515,0.0890134,Bankruptcy,some
+261,0.34505415,0.058789413,Barbie,one_company
+262,0.08061895,-0.06645184,Barbour,one_company
+264,0.32312644,-0.034377385,Bard,one_company
+266,0.27074432,0.07176961,Basel,some
+267,0.10687418,-0.06684375,Basel 3,some
+268,-0.20807512,0.18398891,Basic Economy,some
+270,0.13568619,-0.15576494,Battery,some
+271,0.028693702,-0.032997698,Battery day,one_company
+272,0.082880616,-0.091145694,Battery life,one_company
+273,0.061738282,-0.0077973297,Battery production,one_company
+274,0.039106887,-0.09072024,Battery swap,one_company
+275,-0.10063179,-0.15717387,Battery-as-a-Service,one_company
+276,0.15568441,-0.058658283,Beauty,some
+278,0.3515798,0.029012043,Beaverton,one_company
+280,0.3016818,-0.029088773,Bedrock,one_company
+281,0.074023746,-0.12803137,Beef,one_company
+283,0.13243571,-0.18857026,Behemoth,one_company
+284,0.024480496,-0.07839929,Behind the Meter,one_company
+285,0.06125143,0.14964806,Bell Canada,one_company
+286,0.22268778,0.12770092,Bentonville,one_company
+287,0.10136832,0.26892906,Berlin,one_company
+288,-0.13235003,-0.01908033,Best Deal Ever,one_company
+289,0.37297332,0.01225094,Beyoncé,one_company
+290,-0.0080945585,-0.0074618836,Beyond Yoga,one_company
+293,0.26940987,-0.0518601,Big Arch,one_company
+294,0.14468116,-0.066376954,Big Beautiful Bill,one_company
+295,0.38950938,0.061616994,Biggie,one_company
+296,0.278692,-0.15853235,Biggie Bundle,one_company
+300,-0.105338916,-0.07874462,Biometric,one_company
+305,0.24733132,-0.1786435,Bitcoin,some
+307,-0.019606413,0.14236768,Black Friday,some
+308,0.06632293,-0.10184066,BlackRock,one_company
+309,-3.678765e-05,-0.038043864,BlackSky,one_company
+311,0.031186327,0.0065922826,Blackwell,some
+312,0.113336876,-0.1648457,Blade,one_company
+314,-0.08579683,-0.16935213,Blockbuster,one_company
+315,-0.085926704,-0.13596788,Blockchain,some
+316,0.1917775,0.08214146,Blue Buffalo,some
+317,0.103134245,0.00088325236,Blue Owl,one_company
+318,0.03487321,-0.13617754,BlueBird (3+ times),one_company
+319,-0.011085022,-0.10190721,BlueCruise,one_company
+321,0.05574268,-0.15468253,BlueOval,one_company
+322,0.08493075,-0.102671266,Boat,one_company
+323,0.1225587,-0.16437683,Boeing,some
+325,-0.09510453,0.018347368,Booking,one_company
+326,-0.11334458,-0.11594547,Bookshop / Bookshop.org,one_company
+327,0.26428992,-0.051219422,Boorito,one_company
+328,0.09942186,0.06539727,Borderlands,one_company
+329,0.12331492,0.29607046,Boston,one_company
+331,0.14873464,-0.057535253,Boutique,one_company
+332,-0.004442833,0.009144753,Box Office,one_company
+333,0.03540843,0.059236016,Box office,some
+334,-0.11897473,0.2709513,Box office recovery,one_company
+335,0.2781735,0.01902083,Boyu,one_company
+336,0.25751495,-0.13504994,Braintree,one_company
+339,0.08389882,0.2947563,Brazil,some
+340,-0.0040550176,-0.05131677,Breach,one_company
+341,-0.06973739,-0.08870861,Breakfast,one_company
+343,0.2628278,-0.082692266,Brick and Mortar,one_company
+344,0.08799173,-0.033858653,Brick-and-mortar,one_company
+345,0.08844173,-0.07782672,Bridgecrest,one_company
+347,-0.033216465,-0.15509409,Broadcom,some
+349,0.35451603,-0.02577689,Bubly,one_company
+350,0.381859,0.12284728,Buddy,one_company
+351,0.37002563,-0.018198382,Buddy Brew,one_company
+352,0.26323545,0.12765163,Buffalo,one_company
+353,0.086357445,0.32971615,Buffington / Arkansas,one_company
+355,0.037797518,-0.11815512,Bullion,one_company
+356,0.18461265,-0.16391328,Bundle (3+ times),some
+357,-0.017181002,-0.14235376,Bundle / Bundling,one_company
+361,-0.03796258,-0.05819664,Buyback,shared
+362,-0.12537451,-0.050872423,Buyback / Buy Back,shared
+364,-0.12537451,-0.050872423,Buyback / Buy Back (3+ times),some
+366,-0.3034159,0.08280803,Buyback / Repurchase,one_company
+367,-0.31390947,0.022372259,Buyback / Repurchased,one_company
+368,-0.31103092,0.043459557,Buyback / Share Repurchase,some
+369,0.19056898,0.06736602,Byte,one_company
+370,-0.11537419,-0.13357195,C-Band,one_company
+371,0.17456065,0.11815657,CARLI,one_company
+373,-0.16705477,0.02788938,CCI,one_company
+375,-0.11149341,0.13321614,CFTC,some
+376,-0.17786288,0.13329892,CHIPS Act,one_company
+378,-0.00858766,-0.06500199,CNN,one_company
+380,-0.1994698,-0.1849877,CPO / Co-Packaged Optics,one_company
+382,-0.020955896,-0.04638791,CRJ450,one_company
+383,-0.1725004,0.17593107,CUDA,one_company
+385,0.04750745,-0.14890034,Cadillac,one_company
+386,0.20163175,-0.15952897,Caesar,one_company
+387,-0.17430034,-0.18046755,Cage-Free,one_company
+389,0.29446033,0.08858888,Caitlin / Clark,one_company
+390,0.0828632,0.33925924,California,some
+391,-0.12864953,0.0044405684,Campfire,one_company
+392,0.06960585,0.36446565,Canada,some
+393,-0.027287798,0.32994777,Canada / Canadian,some
+395,-0.020863986,0.11632511,Cancer,some
+396,0.0057759914,-0.105634525,Cane Sugar,one_company
+397,0.30374306,0.077964164,Canelo,one_company
+398,0.2380335,-0.063542314,Cannabis,one_company
+399,-0.03373638,-0.17649247,Cannes Lions,one_company
+400,-0.04745645,-0.10322386,Cannibalization,one_company
+401,-0.11822316,0.16150351,CapEx,some
+402,-0.27578843,0.06817665,Capacity Auction,one_company
+403,0.011317364,-0.16715816,Capex,some
+404,-0.14250243,0.18634303,Capital,one_company
+405,-0.24551623,0.16491964,Capital Allocation,one_company
+407,-0.15263326,0.14650518,Capital Gain,one_company
+409,-0.2244753,0.05731129,Capital Solutions,one_company
+410,-0.25568134,0.31117582,Capital expenditure,one_company
+411,0.31404734,0.020941751,Caplyta,one_company
+416,0.32355988,0.070533015,Cargo,some
+418,0.4024399,0.088741906,Carne Asada,one_company
+420,0.33249587,-0.0081143165,Carvykti,one_company
+421,0.05587655,-0.10670018,Cash,one_company
+422,-0.12778513,-0.10765169,Cash Back,one_company
+423,-0.25353396,-0.106562495,Cash Back / Cashback,one_company
+424,-0.20194204,-0.10551419,Cash Buyer / All Cash,one_company
+425,-0.07966871,-0.23336184,CashPro,one_company
+426,0.23117237,-0.13583994,Cashmere,one_company
+428,0.12230489,0.009748237,Catastrophe,one_company
+429,-0.15045597,-0.2020436,Catering,one_company
+430,0.054797366,-0.029164262,Catfish,one_company
+431,-0.02468809,-0.18676502,CavaCore,one_company
+432,0.10262802,-0.18515337,Caviar,one_company
+433,-0.097249225,-0.11719133,Celebration Key,some
+434,0.012037755,-0.15352622,Celestial,one_company
+436,0.06522447,-0.11083241,Celsius,one_company
+437,-0.20005053,0.17016722,Centennial,one_company
+439,-0.028550271,-0.15416202,Ceramic,one_company
+440,0.11199964,0.01049543,Cerebras,one_company
+441,-0.106903195,-0.13344012,Certified Color,one_company
+442,0.029350935,0.0128942765,Channel,one_company
+443,-0.26223668,-0.0078639835,Charge Off / Charge-Off,some
+444,-0.25974265,0.108827755,Charging,one_company
+445,-0.20763344,-0.025597475,Charging infrastructure,one_company
+446,-0.1576612,-0.10236615,Charging network,one_company
+448,0.36399555,0.10355018,Charmin,one_company
+449,0.32942635,0.0025888202,Chase,one_company
+450,0.17777318,-0.16016215,ChatGPT,some
+452,0.14235123,-0.100603595,Cheerios,some
+454,-0.15187666,-0.2729142,Chess,one_company
+456,0.09215373,0.23747388,Chicago / O’Hare,one_company
+457,0.11147772,-0.019969942,Chicken,one_company
+458,0.08183524,0.35438728,Chile,one_company
+459,0.3345219,0.02547908,Chill,one_company
+460,0.122835174,0.25736916,China,shared
+461,0.122835174,0.25736916,China (3+ times),some
+462,0.122835174,0.25736916,China (5+ times),some
+463,0.040270682,0.23045608,China / Chinese,shared
+464,0.32757547,0.030446962,Chip,one_company
+466,0.098238185,-0.20308858,Chiplet,some
+467,0.11747191,-0.19792393,Chipotle Kitchen,one_company
+468,0.13975127,-0.12373429,Chipotle Lane / Chipotlane,one_company
+469,0.18551938,-0.16648659,Chipset,one_company
+470,0.35997176,0.034206297,Cholula,one_company
+471,0.12249869,-0.16002227,Chrome,one_company
+472,0.27314243,0.01829625,Churn,some
+473,0.039985873,-0.0963317,Churn / Churned,some
+474,0.36579207,-0.006009047,Churro,one_company
+475,0.12740968,-0.09634417,Cilantro Lime,one_company
+476,-0.07554313,0.03946817,Circle 360,one_company
+477,-0.12398869,-0.051735196,Circle to Search,one_company
+478,-0.17537192,0.10705665,Circular Economy,one_company
+479,0.18660377,-0.05856362,Citi,one_company
+480,0.081152014,-0.050111122,Citrus Mojo,one_company
+481,-0.16210964,0.26369765,Civil liberties,one_company
+482,-0.11958203,-0.017807126,Clarity Act,some
+483,-0.21515632,0.06926606,Class Action,one_company
+484,-0.17728858,-0.015146677,Classified,one_company
+485,0.29892498,0.07276784,Claude,some
+486,0.12591662,-0.025591183,Claude / Anthropic,some
+487,-0.05954734,-0.1792281,Clawback,one_company
+488,0.045798816,0.12546885,Clearwater Forest,one_company
+489,-0.046288297,-0.14359142,ClickHouse / Click House,one_company
+491,-0.26496333,-0.23841742,Client Computing,one_company
+493,0.083412796,-0.116166815,Closeout,one_company
+494,-0.134165,-0.02896664,Closure,some
+495,0.1445984,0.043769754,Cloud,some
+496,0.0836356,0.014291562,Cloud Migration,one_company
+497,-0.16297707,0.011185287,Cloud backlog,one_company
+498,-0.2226718,-0.090563335,Cloud compute / Cloud Computing,one_company
+499,-0.028359117,0.0872577,Cloud consumption,one_company
+500,-0.06933966,0.08250971,Cloud guidance,one_company
+501,-0.07862137,-0.07845349,Cloud infrastructure,one_company
+503,0.04254021,0.038403757,Club Wingstop (3+ times),one_company
+504,0.1622907,-0.021336325,Cluster,one_company
+505,-0.015760677,0.008633235,Co-Location,one_company
+507,0.22947279,-0.04294064,Coachella,one_company
+508,-0.034118414,-0.2581268,Coastliner,one_company
+509,0.12674022,-0.18418619,Cobalt,some
+510,-0.2106371,-0.022972781,Code / Coding,one_company
+511,-0.03389349,-0.16351518,Code Connect,one_company
+512,0.05325959,-0.13140394,CodeMender,one_company
+513,-0.06144283,-0.09409468,Coding,one_company
+514,-0.013891687,-0.045402758,Coffee (2+ times),one_company
+515,0.0514583,-0.29498497,Cogentrix,one_company
+517,0.11560215,-0.1683538,Coinbase,some
+518,-0.061227955,-0.05169666,Collaboration,one_company
+520,-0.06468026,0.21111453,College,some
+522,-0.029844288,-0.0028054751,Colors,one_company
+523,0.106056854,-0.03323018,Colossus,one_company
+524,0.04947032,0.08486442,Comanche Peak,one_company
+525,-0.12499247,-0.12012219,Combine / Combining,one_company
+526,0.1558843,-0.061828233,Combo,one_company
+528,0.07431728,0.27839208,Commerce,one_company
+530,-0.19095045,0.2374002,Commercial Growth,one_company
+531,-0.065715306,0.06495783,Commercial Real Estate,one_company
+532,-0.19712806,0.21039331,Commercial growth,one_company
+533,-0.084704965,0.22891271,Commission,one_company
+535,-0.2453422,-0.01950942,Comparable Sales,one_company
+537,-0.20480527,0.033591576,Competition,shared
+538,-0.23936145,0.023969902,Competition / Competitor,some
+539,-0.036908396,-0.043393735,Competitor,one_company
+540,-0.2454326,0.005258143,Competitor / Competition,one_company
+541,-0.14534877,-0.18579489,Compute,one_company
+542,0.011489928,-0.052486427,Concert,one_company
+543,0.15014637,-0.07684043,Concierge,one_company
+544,0.11823604,-0.09706762,Condiment Bar,one_company
+545,-0.027826864,0.07963665,Confidence,one_company
+546,-0.100237474,-0.2960347,Connected TV,one_company
+548,0.2861336,-0.0045921607,Connector,one_company
+549,-0.09871517,-0.15550736,Consecutive,some
+551,-0.104953475,0.017628973,Consolidation,one_company
+552,-0.07774328,-0.08562742,Consumer,some
+553,-0.19453461,0.033214647,Consumer Confidence,one_company
+554,-0.2165203,0.09920934,Consumer Demand,some
+555,-0.19072618,-0.03610777,Consumer Sentiment,one_company
+556,-0.30610284,0.09674056,Consumer Spending,one_company
+557,-0.15837972,0.098893285,Consumer demand,one_company
+558,-0.14166248,0.10694265,Consumption,one_company
+559,-0.10249169,0.027730022,Contact Center,one_company
+560,-0.03741678,0.060612403,Content,one_company
+561,-0.21899357,0.14914659,Content investment,one_company
+562,-0.11549547,-0.084557995,Continuous Identity,one_company
+563,-0.060436938,0.09002955,Continuum,one_company
+565,0.021312097,-0.13851821,Converse,one_company
+566,-0.1764053,-0.026907437,Conversion,some
+567,-0.16898617,-0.17678744,Convertible,some
+568,-0.04671892,-0.003807433,Cooking,one_company
+569,0.17377327,-0.094497755,Copilot,one_company
+571,0.03572057,-0.2573606,CopyTrader,one_company
+574,0.024917813,0.020478532,Cortex Cloud,one_company
+576,-0.038066834,-0.10212149,Cosmos,one_company
+578,-0.15635371,0.27205977,Cost,one_company
+581,-0.0991669,0.26878536,Cost discipline,one_company
+582,-0.2342502,0.26777408,Cost structure,one_company
+583,-0.009329117,0.11600578,Country Fried Steak,one_company
+584,0.2853901,-0.11147885,Coworker,one_company
+585,0.1632087,0.09579207,Cox,one_company
+586,-0.055965208,-0.25197652,Cracker Barrel 400,one_company
+587,0.32057765,0.034578085,Craveable,one_company
+588,-0.03222734,-0.08212055,Creative Cloud,one_company
+589,0.0041449303,-0.17063124,Creator,one_company
+590,-0.16869488,-0.2822569,Creator Studio,one_company
+591,-0.2080767,-0.09113057,Credit Card,some
+592,-0.22541615,0.028586658,Credit Quality,one_company
+594,0.3597091,-0.005053606,Creighton,one_company
+595,0.20585175,-0.06901494,Crepini,one_company
+596,0.10365853,-0.10607029,Crispy Chicken,one_company
+597,-0.057484277,-0.1662994,Crossplay,one_company
+598,0.2281429,-0.14556262,CrowdStrike,some
+599,-0.071171224,-0.20367777,CrowdStrike / Crowd Strike,some
+600,0.09527977,-0.030942498,Cruise,one_company
+601,-0.04966696,-0.034724522,Cruise line,one_company
+602,0.032675713,-0.13227497,Crunchy Data,one_company
+603,-0.06986189,-0.14430976,Cryogenic,one_company
+604,0.07947774,-0.13946472,Crypto,one_company
+605,0.08976692,-0.20749462,Crypto / Bitcoin,some
+606,-0.11577615,-0.12466487,Crypto / Cryptocurrency,some
+608,-0.049529765,-0.17547172,Crypto / Cryptocurrency / Bitcoin,one_company
+609,0.0351615,0.04842741,Crypto Winter,one_company
+610,0.061955683,0.12520926,Crypto winter,one_company
+611,0.0829347,0.2616343,Cuba / Cuban,one_company
+612,0.09456495,-0.019868962,Curbside,one_company
+613,-0.18488249,0.036964122,Currency,some
+614,-0.053662922,-0.26715466,Cursor,one_company
+615,-0.0996056,-0.10982987,Custodial / Custody,one_company
+616,-0.016312663,-0.18771075,Custody,one_company
+617,-0.08808587,-0.288013,Custom silicon,one_company
+618,-0.27432927,-0.07521083,Customer Concentration,one_company
+620,-0.18477787,-0.23640424,Customer Zero,one_company
+621,-0.30339998,-0.17101043,Customize / Customization,one_company
+622,0.06278153,-0.3170151,Cybercab,one_company
+623,-0.17625782,-0.21220279,Cybersecurity,some
+624,0.23948151,-0.13642994,Cybertruck,one_company
+625,-0.0025922004,0.068262435,Cyclospora / Cyclosporiasis,some
+627,0.124127865,0.06442833,DARPA,one_company
+631,-0.35751283,0.15506114,"DEI / Diversity, Equity, and Inclusion",one_company
+633,-0.04063297,-0.00025933934,DGX Cloud,one_company
+634,0.06366933,0.08976592,DIY,one_company
+635,-0.20911518,-0.0032907687,DOCSIS 4.0 / DOCSIS 4,one_company
+636,-0.25149703,0.34319574,DOGE / Department of Government Efficiency,one_company
+637,0.105825424,0.12174968,DOJ,one_company
+642,0.17829259,-0.13210396,Da Vinci 5 (3+ times),one_company
+644,0.1279598,-0.14027284,Darzalex Faspro,one_company
+645,0.141117,-0.17240152,DashMart,one_company
+646,-0.08581955,-0.20005661,Dashboard,one_company
+647,-0.044700075,-0.072947726,Data 360,one_company
+648,-0.052694723,-0.013843163,Data Center,shared
+649,-0.052694723,-0.013843163,Data Center (3+ times),some
+650,-0.030736577,-0.04620582,Data center,some
+651,-0.07722487,-0.0033978762,Data centers,one_company
+652,0.118637845,0.09194015,Data sovereignty,one_company
+653,-0.0025064321,-0.22924425,Databricks,some
+654,0.06779348,-0.24456355,Datacenter,one_company
+656,0.1218493,-0.17787796,Dazodalibep,one_company
+657,0.1936938,0.15372416,De Minimis,some
+658,0.22811021,0.10089255,De Santa,one_company
+661,0.29575953,0.015020491,Dealer,one_company
+662,-0.11145873,0.16506189,Debt,some
+663,-0.19034201,0.26726836,Debt level,one_company
+664,-0.32295322,0.19207737,Decentralized Exchange / DEX,one_company
+665,-0.12014813,-0.06016128,DeepMind / Deep Mind,one_company
+666,-0.09383738,-0.11555555,DeepSeek,some
+668,-0.15788229,0.21371543,Deflation,some
+670,-0.09965637,0.15180084,Delinquency,some
+671,-0.13107774,-0.15811887,Delivery,shared
+672,0.013769312,-0.17948031,Delivery Hero,some
+673,0.21654855,-0.16190726,Dell Pro Max,one_company
+674,0.07145869,0.12043099,Delta,some
+676,-0.1240069,0.14729603,Demand,some
+679,-0.11317709,0.24442247,Department of Defense,one_company
+680,-0.050857894,0.26002628,Department of Energy,one_company
+681,-0.13590887,0.24089234,Department of War / DoW,one_company
+683,-0.23439693,0.15764514,Depletion / Depletions,one_company
+684,0.22070214,-0.023557652,Depop,one_company
+686,-0.039927952,-0.16568798,Desktop,some
+687,0.15026401,0.25965685,Detroit,one_company
+688,-0.03129175,0.13157378,Developer,one_company
+691,0.26376492,-0.014853653,Diamond,one_company
+692,0.20902875,-0.20305899,Diesel,one_company
+693,-0.10739176,-0.069935836,Digital,some
+694,-0.2034963,-0.05525788,Digital Asset,one_company
+695,-0.07117478,0.049999144,Digital Bank,one_company
+696,-0.12547332,-0.100432426,Digital Centerpiece,one_company
+697,-0.04748772,-0.21654609,Digital Chassis,one_company
+698,-0.12719756,-0.1917286,Digital Core,one_company
+699,0.0067661293,-0.023895351,Digital Gold,one_company
+701,-0.15114158,-0.040653154,Digital Sales,some
+702,-0.14169735,0.02372653,Digital Sovereignty,one_company
+703,-0.10847144,0.12842312,Digital asset,one_company
+704,-0.0446028,-0.11870672,Digital cockpit,one_company
+705,-0.107620314,0.068343945,Digital sales,one_company
+706,-0.08890173,-0.07250896,Dilution,one_company
+707,0.115994215,0.0127006825,Dining,some
+708,-0.31831414,0.06141559,Direct to Consumer / DTC,some
+709,-0.28157112,0.09531717,Direct-to-consumer / Direct to consumer / DTC / D2C,one_company
+710,-0.057003193,-0.030620717,Disaggregated,one_company
+711,0.033240754,-0.15060923,Disney,some
+712,-0.0032117148,-0.16604967,Disney+,one_company
+715,-0.0142154945,0.11919928,Distribution Center,one_company
+716,-0.026641415,-0.009660354,Divestiture,some
+717,-0.14005566,-0.04314255,Dividend,shared
+718,-0.14005566,-0.04314255,Dividend (2+ times),some
+719,-0.14005566,-0.04314255,Dividend (3+ times),some
+720,0.032257065,-0.29799986,Dockers,one_company
+721,-0.019199047,-0.0074274726,Document Cloud,one_company
+722,0.039717205,-0.14044787,Dojo,one_company
+723,-0.0631513,-0.16869412,Dojo / Dojo3,one_company
+724,0.09844024,-0.049975477,DomOS,one_company
+725,0.042083804,0.1774567,Domestic,some
+727,-0.11983927,-0.02720639,Doomsday,one_company
+728,-0.0043547815,-0.0062535605,DoorDash,some
+729,-0.0043547815,-0.0062535605,DoorDash (5+ times),one_company
+731,-0.09788181,-0.14814284,DraftKings,one_company
+733,-0.0136081865,0.008299056,Dream,one_company
+734,-0.106353395,-0.26240632,DreamDrive,one_company
+735,-0.12094748,0.02653699,Dress for Less,one_company
+736,-0.165322,0.04135314,Drive to Survive,one_company
+737,-0.16838358,-0.03931677,DriveTime,one_company
+738,-0.26565564,-0.009073484,Driver Incentives,one_company
+739,-0.20596072,0.17724687,Driver incentives,one_company
+740,0.16845404,-0.13976815,Drone,some
+741,0.021434683,-0.08719769,Dry Dock,some
+743,0.18287608,-0.08060329,Ducros,one_company
+744,0.32825923,0.034016274,Dunkin,some
+745,0.3825348,0.05509203,Duo,one_company
+746,0.17383227,-0.13306391,Duralast,one_company
+747,0.23753408,-0.013198621,Dutton Ranch,one_company
+748,-0.037947778,0.17466567,Dynamics,one_company
+749,-0.022884615,0.013770354,E-Commerce,some
+750,0.0116911745,-0.03836286,E-commerce,some
+751,-0.1399207,-0.047156535,E-commerce / Ecommerce,some
+754,0.031046294,0.2625114,EPA,one_company
+755,-0.055788346,0.068787254,EPIC Center,one_company
+756,-0.17363663,0.19363502,EPS,one_company
+757,-0.2262799,0.19314323,EPS Growth,one_company
+758,-0.10152163,0.12077465,EPS surprise,some
+759,0.006171736,-0.036368385,EPYC,one_company
+760,-0.09751646,-0.0030004233,ES6,one_company
+761,-0.10526955,-0.0049973233,ES8,one_company
+762,-0.16799209,0.037981573,ESG,some
+763,-0.25249678,0.22513902,ESG / Environmental Social Governance,one_company
+764,-0.1126997,0.14026001,ESMO,some
+765,-0.23825508,0.052377596,ESPN,some
+767,-0.09762443,0.052090686,ET5,one_company
+768,-0.15477914,0.124018215,ETF Inflow,one_company
+769,-0.14817736,0.28133172,ETF inflow,one_company
+770,-0.20725735,0.31213337,EU / European Union,some
+772,-0.12246759,0.10815151,EV / Electric,some
+773,-0.1811292,-0.0003577089,EV / Electric Vehicle,some
+775,-0.19915932,0.21409443,Earnings surprise,one_company
+776,0.18130553,0.100413874,Echo Lake,one_company
+777,0.34299916,0.10322195,Eckrich,one_company
+778,-0.21293381,0.358581,Economic recovery,one_company
+779,0.11969642,0.06495344,Economy,some
+780,-0.083689876,0.02372228,Ecosystem,some
+781,-0.2299597,0.1520548,Efficiency,some
+782,0.085590385,0.028060475,Egg,some
+783,0.09393468,-0.053585246,Eggland's Best,one_company
+785,0.20214191,0.020656282,Einstein,one_company
+786,0.19641215,0.12055235,El Salvador,one_company
+788,-0.21820755,0.16409254,Election,some
+790,-0.028676791,-0.12611452,Electric Vibe,one_company
+791,-0.15296006,0.06031542,Electric vehicle / EV,one_company
+792,-0.15296006,0.06031542,Electric vehicle / EV (3+ times),one_company
+793,-0.13717748,0.11584079,Electricity,one_company
+794,-0.20215127,-0.19484758,Electro-Optic / Electro Optic,one_company
+795,0.10388024,-0.11200327,Electrolyte,one_company
+799,0.17014256,0.05789453,Elite,one_company
+800,0.16169944,-0.042754583,Elon / Musk,some
+801,0.16169944,-0.042754583,Elon/Musk,one_company
+802,-0.106563225,-0.17114025,Embedded,one_company
+804,-0.03789524,0.008781733,Emergency Pizza,one_company
+805,0.007450968,0.2127616,Emerging Country,one_company
+806,0.053581372,-0.015036899,Emission,one_company
+807,0.34269553,-0.027354723,Emmy,one_company
+809,0.14028552,-0.04908537,Emplifi,one_company
+810,-0.02016384,0.20909545,Energy,some
+813,-0.1885382,-0.08036523,Engagement,some
+814,-0.054318078,-0.13558502,Enterprise,some
+815,-0.08933778,-0.1799238,Enterprise AI,one_company
+816,-0.14548984,-0.11768228,Enterprise Intelligence,one_company
+818,0.09858218,0.13348037,Eosinophilic,one_company
+819,0.09700762,-0.088391826,Epic,one_company
+822,0.15731665,-0.11542508,Epic Friend,one_company
+823,-0.032951564,-0.12396711,Epic Universe,one_company
+824,-0.051712304,-0.12772086,Epitaxy,one_company
+825,0.15745665,0.19084744,Epstein,one_company
+826,0.38744506,0.13870028,Erica,one_company
+827,0.23282175,0.036722884,Especial,one_company
+828,-0.085432604,0.0729748,Essential,one_company
+829,0.1428188,-0.09539755,EssilorLuxottica,one_company
+830,-0.10775849,0.055050824,Ethereum / ETH,one_company
+831,-0.036621727,-0.038305707,Ethernet,one_company
+832,0.35664374,0.044040993,Etsy,one_company
+833,0.15270208,0.024254235,Eucalyptus,one_company
+834,-0.030759983,0.31874615,Europe,some
+835,-0.15805307,0.32449698,Europe / EU,one_company
+836,-0.14843994,0.31612074,Europe / European,some
+837,-0.20001039,0.19433285,European Commission,one_company
+838,-0.3046773,0.26235098,European Payments Council / EPC,one_company
+840,-0.1555399,-0.3047152,Excavator,one_company
+842,-0.22647695,0.06592855,Execution,one_company
+843,-0.23147598,-0.029353255,Expansion,some
+845,-0.047353223,0.038647164,Expert,one_company
+846,-0.07985487,0.13020964,Export,one_company
+848,-0.29389536,0.18148196,Export Restriction / Export Control,one_company
+849,-0.15158442,0.22467002,Export restriction,some
+850,-0.11466518,-0.03341605,Express,one_company
+851,0.021540342,-0.05543563,Express Lane,some
+852,-0.13194269,-0.016659107,ExpressPay,one_company
+853,-0.12239005,-0.048270404,F-150 Lightning,one_company
+854,-0.083521016,0.05851213,F-35,some
+855,-0.07608582,-0.023214757,F-47,one_company
+856,-0.15262449,0.22242248,F1,one_company
+858,-0.11272693,0.16493094,FCC,one_company
+859,-0.21220478,0.17802224,FCC / Federal Communications Commission,one_company
+860,-0.06452333,0.1479299,FDA,some
+861,-0.12724952,0.16936702,FICO,some
+863,-0.2328307,-0.007289408,FSD / Full Self Driving,one_company
+865,0.0050452407,0.033749312,Fairlife,one_company
+866,0.0050452407,0.033749312,Fairlife (3+ times),one_company
+867,0.28191876,0.08598102,Fairwater,one_company
+868,0.12191905,-0.00080926716,Falcon,one_company
+869,-0.023082837,-0.072338544,Falcon Flex,one_company
+870,-0.07747541,-0.00026606617,Family Center,one_company
+871,-0.07748796,-0.10798623,Family Link,one_company
+872,0.003204735,-0.057410147,Family Meal,one_company
+873,-0.12537967,-0.007754541,Family Plan,one_company
+874,0.12105261,0.11781187,Farm / Farmer,one_company
+875,-0.089568794,-0.029478887,Fashion Show,one_company
+876,-0.0762977,-0.103520006,Fast Break,one_company
+877,-0.13000603,-0.056390803,Feature,one_company
+878,-0.047564123,-0.072997004,FedRAMP,some
+879,-0.072572455,0.31871998,Federal,some
+880,0.10140623,0.12204426,Feed,one_company
+881,-0.010970499,0.09067259,Female,one_company
+882,-0.057577122,-0.1620672,Fertilizer,one_company
+883,0.08816835,0.0099800555,Fiat,one_company
+884,-0.026379295,-0.04301521,Fiber,one_company
+888,0.13835925,0.023847632,Figma,one_company
+889,-0.053413093,-0.120143645,Fintech,some
+891,0.040945582,-0.051945988,Firefly Bio,one_company
+894,-0.19127968,-0.20423278,Firmware,one_company
+895,0.12698397,-0.011797359,Fiserv,some
+896,-0.083616175,0.07160957,Fitness,one_company
+897,0.11473195,-0.033913203,Flagship,one_company
+898,0.06215106,-0.011213444,Flagship Suite,one_company
+899,-0.10377383,-0.27328652,Flashcard,one_company
+902,0.04512639,0.093424626,Fleet,one_company
+904,0.2228182,0.044848062,Flex,one_company
+905,-0.14020522,-0.17093372,Flex Credit,one_company
+906,-0.17291051,-0.24109809,FlexFactor,one_company
+907,0.09566753,0.32908747,Florida,one_company
+908,-0.039864406,-0.14723505,Flywheel,one_company
+909,-0.22083887,0.010277929,Fold / Folding / Foldable,one_company
+911,-0.09382918,0.119551,Food Safety,one_company
+912,-0.11278945,0.12878706,Food Service,one_company
+913,-0.05661619,0.058113016,Food for Tomorrow,one_company
+914,0.022693489,-0.03410612,Foodpanda,one_company
+915,-0.054912668,-0.04410763,Foot Locker,some
+917,-0.21317874,0.17856947,Foreign Exchange / FX,one_company
+918,-0.16260873,0.1177534,Formula 1 / F1,some
+919,0.10821903,-0.096369535,Forrester,one_company
+920,0.03142062,-0.041563563,Fortinet,one_company
+921,0.15230152,-0.04391481,Fortnite,one_company
+922,0.01672777,-0.07130127,Fossil,one_company
+923,0.26672024,0.071855605,Foundayo,one_company
+925,0.030129243,-0.09511809,Foundry,some
+927,0.018447094,-0.12224254,Fragrance,some
+928,0.14065096,0.00025812024,Franchise / Franchisee,one_company
+929,0.13789514,-0.10281512,Frank's RedHot,one_company
+930,0.015930887,-0.075313605,Frappuccino,one_company
+931,-0.052769143,0.00021263119,Fraud,some
+932,-0.0627618,0.104670204,Fraud / Theft,one_company
+933,-0.20341146,-0.010804374,Free Trial,one_company
+934,-0.23202293,0.23457816,Free cash flow,one_company
+935,-0.20354304,0.09134957,FreeNow / Free Now,one_company
+936,-0.12754638,-0.089124724,FreeWheel / Free Wheel,one_company
+937,-0.109516405,0.031067247,Freight,some
+938,0.044305407,0.10103713,FreshAI,one_company
+939,-0.1212835,0.04776769,Friday Night Baseball,one_company
+940,0.15809017,-0.022069605,Frontier,some
+941,0.3017004,-0.020310562,Frosty,one_company
+942,-0.005219713,-0.03360623,Fuel,some
+944,-0.04245943,-0.10796301,Fulfillment network,one_company
+945,-0.24050778,0.021384414,Full Self-Driving / FSD,one_company
+947,-0.22530082,0.15523337,Fundraising guidance,one_company
+949,-0.09148206,-0.017990652,GLP-1,some
+950,-0.15198818,0.004888106,GLP-1 / GLP,some
+951,-0.13480183,0.019995589,GLP-1 / GLP 1,one_company
+952,0.015926965,-0.10115814,GLP-1 / Ozempic,some
+953,-0.032870926,-0.021464013,GM / General Motors,one_company
+955,-0.11239476,0.11580545,GPU,some
+956,-0.23977998,0.18360516,GPU Shortage,one_company
+957,-0.11382489,0.3043308,GPU shortage,one_company
+958,0.13349791,0.13659284,GROUND,one_company
+959,-0.17459327,0.18098885,GTA+ / GTA plus,one_company
+962,0.06715665,-0.08458338,Galaxy Digital,one_company
+963,0.2977266,0.11387175,Galen,one_company
+964,-0.021815332,-0.05606392,Game,some
+965,-0.107372925,-0.0043166727,Game / Gaming,some
+966,-0.080043554,-0.046303995,Game Pass,one_company
+967,0.0063299993,-0.16212252,GameStop,one_company
+968,-0.06584915,-0.021025186,Gaming,some
+970,-0.0426652,0.15803878,Gas / Gasoline / Fuel,one_company
+971,0.0864299,0.08874594,Gasoline,one_company
+973,0.34765097,0.00510096,Gatik,one_company
+974,0.061224967,-0.15935594,GeForce,one_company
+975,0.30390817,0.053891584,Geely,one_company
+976,0.25785118,-0.0023838691,Gemini,some
+977,0.25785118,-0.0023838691,Gemini (3+ times),one_company
+978,0.14787179,-0.16005917,Gemini 3,one_company
+979,-0.16529611,-0.093649015,Gen AI / Generative AI,some
+981,0.07702484,-0.07296311,Gen Z,one_company
+982,-0.15398222,-0.10293345,Gen-AI / Gen AI / Generative AI,one_company
+983,-0.15716085,-0.13024135,Gen-AI / Generative AI,one_company
+985,-0.12526795,-0.022961486,Gene Therapy,one_company
+987,-0.09257365,-0.016988639,General Merchandise,one_company
+988,-0.14456818,-0.13684525,Generative AI,one_company
+989,-0.19232035,-0.076361656,Generative AI / Gen AI,some
+990,-0.18049231,-0.12852454,Generative AI / Gen AI / Gen-AI,some
+991,-0.18136147,-0.11110487,Generative AI / Gen-AI / Gen AI,one_company
+994,-0.04917746,0.25709248,Geopolitical,some
+995,0.11817169,0.32103378,Georgia,one_company
+996,0.03058561,0.13722947,Geothermal,one_company
+997,0.06210641,0.3068183,Germany,one_company
+998,0.08173234,-0.064637765,Giant Eagle,one_company
+999,0.026895422,-0.10925004,Gigacast / Gigacasting,one_company
+1000,0.105389684,-0.0028791085,Gigafactory,one_company
+1001,0.374033,0.04153435,Gigawatt,one_company
+1002,0.41510653,-0.0094464775,Gigi Perez,one_company
+1003,0.1691323,-0.118149176,GitHub,one_company
+1004,0.1691323,-0.118149176,GitHub (3+ times),one_company
+1005,0.2789464,0.03451524,Glance,one_company
+1006,-0.078662924,-0.12393835,Glasses,some
+1007,0.038337737,-0.1616074,Glazed Salmon,one_company
+1008,-0.0929665,0.25418705,Global trade,one_company
+1009,0.052090272,0.07761316,Glowzone,one_company
+1010,0.0070279823,-0.25757253,GoBox,one_company
+1012,0.0018513296,-4.226528e-05,Going Going Gone,one_company
+1013,0.07176908,0.037260246,Gold Bar,one_company
+1015,0.07942352,-0.020173928,Golden Dome,some
+1017,0.3854531,0.035048634,Goldin,one_company
+1018,0.07037451,-0.032645695,Golf Galaxy,one_company
+1019,0.37547582,0.06347886,Gondola,one_company
+1020,-0.090235665,-0.031998765,Good Part,one_company
+1021,0.16039625,-0.2827335,Google,some
+1022,0.16039625,-0.2827335,Google (3+ times),some
+1024,0.10039324,-0.15321952,Google / Gemini,one_company
+1025,-0.089452,-0.31293052,Google / YouTube,one_company
+1026,-0.014148277,-0.24387698,Google AI Pro,one_company
+1028,-0.04917928,-0.10270244,Google Maps,one_company
+1029,0.19458058,0.032932326,Goonhilly Earth Station,one_company
+1031,0.27546665,-0.008959545,Gotham,one_company
+1032,0.009075414,-0.16185573,Gotham Platform,one_company
+1033,0.12371447,-0.19835708,GovTech,one_company
+1034,-0.1218604,0.08345711,Governance Plus,one_company
+1035,-0.12208107,0.28666246,Government,some
+1036,-0.1878957,0.1402795,Government Contract,one_company
+1037,-0.14767459,0.11929621,Government contract,one_company
+1038,0.20209266,-0.16581547,GrabMart,one_company
+1039,-0.25556543,0.16187632,Graduate / Undergraduate,one_company
+1040,-0.0058878884,-0.050376553,Grands / Croissants,one_company
+1041,0.10798848,-0.020322949,Graphic,one_company
+1042,0.17514853,-0.11057094,Graviton,one_company
+1045,0.00087384786,-0.011624394,Gravity SUV,one_company
+1046,0.109675914,-0.15263394,Green Apron (3+ times),one_company
+1047,-0.048646316,-0.103421256,Green Dot Assist,one_company
+1048,0.38569987,0.03792333,Grinch,one_company
+1049,0.05002711,-0.19059475,Grocery,some
+1050,-0.0067222146,-0.15545487,Grocery delivery,one_company
+1051,0.3043428,-0.03478279,Grogu,one_company
+1052,0.20728631,-0.040091205,Grogu / Baby Yoda,one_company
+1053,0.32287556,-0.047717206,Grok,some
+1054,0.32287556,-0.047717206,Grok (3+ times),one_company
+1055,0.04963464,-0.18014276,Grok 5,one_company
+1056,0.027651042,-0.17727214,Grok4,one_company
+1057,-0.104194686,0.13853994,Gross bookings,one_company
+1058,-0.20990038,0.24086899,Gross margin,some
+1059,-0.19659945,0.21590963,Growth,some
+1060,-0.12024978,0.022716641,Guaranteed Fit,one_company
+1061,0.099866316,0.044771362,Guidance,some
+1064,0.0034635826,-0.026228342,H100,one_company
+1065,-0.021158503,0.0980773,H20,one_company
+1066,-0.0014739659,-0.038042378,H200,one_company
+1070,0.056371767,-0.003394217,HBO,one_company
+1071,0.020713523,0.048868053,HPC,some
+1072,-0.24376453,-0.14181784,HPC / High-Performance Computing,one_company
+1073,0.041120164,0.047830258,HPS,one_company
+1075,-0.045098506,0.042858813,HPS acquisition,one_company
+1076,0.32513577,0.026457012,Habanero,one_company
+1077,0.14163515,-0.083193384,Hack / Hacker,one_company
+1078,0.45984516,0.037528753,Hadean,one_company
+1079,0.42244333,0.05945941,Hadrian,one_company
+1080,-0.07171449,-0.24011707,Hailable,one_company
+1081,0.37585357,-0.087644204,Hailey Bieber,one_company
+1082,0.41124156,0.0068770237,Hailo,one_company
+1083,0.023280699,-0.17230386,Halda Therapeutics,one_company
+1086,0.09485431,-0.08595105,Happy Meal,one_company
+1087,-0.19204643,-0.19400689,Hardware,one_company
+1090,-0.16725144,0.06149251,Head & Shoulders / Head and Shoulders,one_company
+1091,-0.10566276,0.2784639,Headcount,some
+1092,-0.012812185,-0.14468984,Headless 360,one_company
+1093,0.015378141,-0.027983269,Headwind,shared
+1094,-0.10142372,0.16926931,Health,one_company
+1095,-0.0785483,0.14365138,Health and wellness,one_company
+1096,-0.073786676,0.005482135,Healthcare,some
+1097,-0.07215463,-0.0659365,Healthcare AI,one_company
+1098,0.0100530675,-0.043880492,Healthy,one_company
+1099,0.28420293,0.0054563824,Hedge,one_company
+1101,0.38458127,0.09012275,Helios,some
+1105,-0.07735075,-0.08470321,Hellmann's / Hellmann,one_company
+1106,0.18596321,-0.13788092,Hermes,one_company
+1107,0.46703246,0.09912941,Hernia,one_company
+1111,0.072518036,0.06554447,High Noon,one_company
+1112,0.018727316,0.052795213,Highway,one_company
+1113,0.35284844,0.103641815,Hike,some
+1114,0.18097916,-0.015635073,Hike / Hiked,some
+1115,0.32024807,-0.05760631,Hippo,one_company
+1116,0.14198923,0.11221118,Hiring,some
+1117,0.02400494,0.28493991,Hiring freeze,one_company
+1118,0.46314198,0.08713576,Hoka,one_company
+1119,-0.12360026,0.06162776,Holdings,one_company
+1120,0.14834046,0.080869555,Holiday,shared
+1121,0.09992625,0.26891077,Holland America,one_company
+1122,0.1122933,0.12336032,Hollywood,one_company
+1123,0.107767746,0.01731623,Home,one_company
+1124,-0.023633793,-0.046954826,Home / MyHome,one_company
+1125,-0.048719507,0.013142319,Home Depot,one_company
+1126,-0.08660456,-0.04002165,Home Sharing,one_company
+1127,-0.12482996,-0.11893091,HomeCare+,one_company
+1129,0.031374045,-0.083565466,Homeowner,one_company
+1130,0.09799862,-0.022684146,Honey Chicken,one_company
+1132,0.07467767,0.0719328,Honor,one_company
+1133,-0.06411813,0.14413828,Honor / Honors,one_company
+1134,0.27559006,-0.07792024,Hopper,some
+1135,0.36688375,0.009582393,Horchata,one_company
+1136,0.040357247,-0.042658493,Horizon Worlds,one_company
+1137,0.116565526,0.035856213,Hormuz / Iran,one_company
+1138,0.23434348,-0.06836563,Horse,one_company
+1139,-0.08604391,0.15698725,Hospitality,some
+1141,-0.00080965366,-0.01364012,Hot Box,one_company
+1142,0.096297815,-0.0020560152,Hot Dog,some
+1143,0.16665061,0.015938317,Hot Honey,some
+1144,0.011188798,-0.0693916,Hot Sauce,one_company
+1145,0.053935245,-0.049719516,Hour,one_company
+1146,-0.042180356,0.02245108,House of Sport,one_company
+1147,0.19519782,0.077741146,Howdy,one_company
+1149,0.06039036,0.050333858,Hudson River Trading,one_company
+1150,0.35627753,0.053417142,Hulu,one_company
+1152,0.027166534,-0.05067259,Human,one_company
+1154,-0.18739203,-0.007946641,Humanization,some
+1155,0.046487078,-0.1852784,Humanoid,one_company
+1157,0.23942018,-0.055747442,Hummer,one_company
+1158,0.22624841,-0.012668147,Hungry Howie’s,one_company
+1159,0.20818251,0.14225565,Hurricane,some
+1162,-0.12512657,-0.19036639,Hybrid Bonding,one_company
+1167,0.030062366,-0.0608432,Hyperion,one_company
+1168,0.07103175,-0.21881706,Hypersail,one_company
+1169,0.03456124,-0.31895775,Hyperscaler,shared
+1170,0.1622648,-0.2541074,Hyperwallet,one_company
+1171,0.13481015,0.07252543,Hyphen,one_company
+1172,-0.073380545,0.099785596,ICE,one_company
+1173,-0.050975136,0.02370478,ICE / Border,some
+1174,-0.27229092,0.16367863,ICE / Immigration and Customs Enforcement,one_company
+1176,-0.096447505,0.1489779,IEEPA,some
+1178,-0.12888785,-0.09305553,IMAX,one_company
+1179,-0.17647883,0.052624956,IP / Intellectual property,one_company
+1180,-0.06448505,0.09638008,IPO,some
+1185,-0.20441715,0.098285116,ISS / International Space Station,one_company
+1187,0.10036391,0.07294764,Iceberg,one_company
+1188,0.10937535,0.2493375,Iceland,one_company
+1189,0.16325994,0.19609731,Idaho,some
+1192,0.16011325,0.011686191,Imfinzi / Durvalumab,one_company
+1193,-0.21813706,-0.054461785,Incentive,one_company
+1195,0.113603,0.2651086,India,some
+1196,0.113603,0.2651086,India (2+ times),one_company
+1198,0.056649823,0.2752874,India / Indian,some
+1199,0.029703239,-0.014552984,Indium Phosphide,some
+1200,0.12138954,0.25851917,Indonesia,one_company
+1201,-0.14216784,0.070455685,Industry Ventures,one_company
+1202,-0.12383981,-0.07343448,Inference,some
+1203,-0.18473531,-0.05367261,Inference / Inferencing,one_company
+1204,-0.21227951,0.30373406,Inflation,shared
+1205,-0.22442484,0.2639017,Inflation / Inflationary,some
+1206,-0.30243596,0.20781478,Inflation Reduction Act,one_company
+1207,-0.33074763,0.2648857,Inflation Reduction Act / IRA,some
+1208,0.17983899,-0.018510096,Influencer,some
+1209,-0.011698137,0.086719945,Informatica,one_company
+1210,0.2632129,0.07020117,Inluriyo,one_company
+1211,0.09083714,-0.07775649,Innolight,one_company
+1212,-0.1437854,-0.19101149,Innovation,some
+1213,-0.062359005,-0.3089959,Innovator,one_company
+1215,-0.26214945,0.17214504,Input Cost,one_company
+1218,-0.029781982,-0.2273496,Instacart,some
+1219,-0.04062653,-0.17659521,Instagram,one_company
+1220,-0.18743639,0.16249493,Institution / Institutional,one_company
+1223,-0.08419356,0.20980237,Insurance,some
+1224,-0.09811912,-0.07398114,Integration,one_company
+1225,-0.055479936,-0.1693915,Intel,some
+1226,-0.10652569,-0.22207074,Intel Foundry,one_company
+1227,-0.18056202,0.08389844,Intelligence,one_company
+1228,-0.02839408,-0.14229684,Intelligent cloud,one_company
+1229,-0.27815163,0.2481447,Interest Rate,some
+1232,-0.07819954,0.32318807,International,shared
+1233,-0.07819954,0.32318807,International (3+ times),one_company
+1234,-0.19860318,0.33133972,International / Internationally,some
+1235,-0.22177482,0.2328556,International Visitation,one_company
+1236,-0.10494579,0.12031208,International e-commerce,one_company
+1237,-0.102718115,0.3175385,International/Migration,one_company
+1239,-0.037955683,-0.14552629,Intuit,one_company
+1240,-0.21144222,-0.23445404,Intuit Assist,one_company
+1241,-0.10009664,-0.14743581,Intuit Enterprise Suite,one_company
+1242,-0.02940628,0.10530773,Inventory,shared
+1244,-0.02940628,0.10530773,Inventory (3+ times),one_company
+1245,-0.13885494,0.097804666,Inventory management,one_company
+1246,-0.36219376,0.053539675,Investment,one_company
+1247,-0.3189882,0.1347341,Investment Grade,some
+1248,-0.096579,-0.030477582,Investor,one_company
+1249,-0.227494,0.06543195,Investor Day,some
+1250,0.16746987,0.08492568,Inyo,one_company
+1251,0.10855703,0.16592655,Ion (3+ times),one_company
+1253,0.08254695,0.20233274,Iran,shared
+1254,0.11196447,0.048443377,Iran / Hormuz,one_company
+1255,0.0508024,0.19327128,Iran / Iranian,one_company
+1256,-0.027517516,0.2625155,Iran / Middle East,shared
+1259,0.16708164,-0.0520844,Ironwood,one_company
+1262,0.09921618,0.2348319,Israel,some
+1263,-0.043321416,0.1880349,Israel / Israeli,one_company
+1265,0.09630087,-0.15231144,JD.com,one_company
+1266,-0.118797876,0.16832998,JP Morgan Payment,one_company
+1267,0.36344814,0.07105986,Jake Paul,one_company
+1268,0.0540862,0.25785214,Japan,some
+1270,0.32936698,0.099980384,Java,one_company
+1271,0.21509406,-0.0023313463,Jaypirca,one_company
+1273,0.19453037,-0.10765313,Jericho 4,one_company
+1274,0.09743033,-0.15629596,JetBlue,one_company
+1276,0.374641,0.027278155,Joby,one_company
+1277,0.3326015,0.16147703,Joe Jordan,one_company
+1279,0.31023252,0.24339509,Jordan,some
+1282,0.124394074,-0.12756,KPop Demon Hunters,one_company
+1283,0.32403955,0.05695323,Kalshi,some
+1286,0.3603278,0.040929656,Kiewit,some
+1288,0.16606562,0.062931076,Kill,one_company
+1289,0.40798903,0.09253922,Kimi,one_company
+1290,0.40093958,0.019334417,Kimmel,one_company
+1292,0.31812435,0.12211189,Kirkland,one_company
+1293,0.29283702,-0.052169036,Kiwoom,one_company
+1294,0.4004652,0.055487804,Klarna,some
+1295,0.26173484,0.0038409522,Knorr,one_company
+1296,0.031693444,0.27520496,Korea / Korean,one_company
+1297,0.15738028,0.21328036,Korean,one_company
+1298,0.3687287,0.033089153,Kraken,one_company
+1300,0.3646869,0.017512148,Kroger,some
+1303,-0.13625346,0.07951806,LIFO,one_company
+1306,-0.061671227,0.073650725,LPO,one_company
+1307,0.10730462,0.029817354,LaGuardia,one_company
+1308,-0.2355719,-0.032907166,Lab Testing,one_company
+1309,-0.011781648,0.32199723,Labor,some
+1311,-0.14038125,0.29563165,Labor Market,one_company
+1312,-0.1587518,0.37116247,Labor costs,one_company
+1313,-0.15733522,0.1678283,Land Bank / Land Banking,one_company
+1314,-0.17170681,0.22085753,Last-mile / Last mile,one_company
+1315,0.28326386,0.02680589,Laundry,one_company
+1316,0.32962915,0.0010114927,Lavazza,one_company
+1317,0.29781237,0.08663263,Layer,one_company
+1318,0.34248918,0.031000614,Layoff,some
+1319,-0.08152599,0.22451188,Layoff / Headcount,one_company
+1320,-0.15251425,0.037363835,Layoff / Job Cuts,some
+1321,-0.15852398,0.035243366,Layoff / Laid Off / Job Cuts,one_company
+1322,-0.11054223,0.08325182,Leader / Leadership,one_company
+1324,-0.067279875,0.16812205,Leisure,one_company
+1325,0.1883399,-0.08448893,Lemon Pepper,one_company
+1326,0.22288385,0.030040355,Lens,one_company
+1327,0.123702295,-0.0071922964,Lethal,one_company
+1328,0.13237226,-0.013952097,Lettuce,one_company
+1329,0.08285829,-0.10440258,Leverage,some
+1334,-0.2370469,-0.025608188,License / Licensed,one_company
+1335,-0.12483522,-0.06512561,LifePath Paycheck,one_company
+1336,-0.14011455,-0.086069696,Lightning,one_company
+1338,0.29839003,0.07056109,LillyDirect,one_company
+1340,-0.18064298,-0.2554356,LinkedIn,some
+1343,0.028501239,-0.11859043,Liquid Crystal,one_company
+1344,-0.047567412,-0.11014362,Liquid Glass,one_company
+1346,-0.15825619,-0.048378013,Litigation,some
+1347,0.33697522,-0.05686007,LivSmart,one_company
+1348,-0.03881236,-0.045954704,Live,one_company
+1349,-0.15806861,0.037852477,Live Event,one_company
+1351,-0.15790644,-0.05244587,Live Sports,one_company
+1352,-0.30764824,-0.049803957,Live Stream / Live Streaming,one_company
+1353,-0.15869984,-0.06910297,Live-stream / Livestream / Live stream,one_company
+1354,0.3537957,0.14127669,Llama,one_company
+1355,-0.06289924,0.1454947,Loan Growth,one_company
+1356,0.0027041102,0.26045164,Loan Loss,one_company
+1357,-0.00717243,0.31172353,Local,one_company
+1358,0.009286642,0.2864879,Local Commerce,one_company
+1359,-0.0027642436,0.10864002,Location,one_company
+1360,-0.12257488,0.12275849,Logistics,one_company
+1361,-0.22285777,0.11588682,Logistics / Logistical,one_company
+1362,0.052976124,-0.14544025,Logo,one_company
+1363,0.09831639,0.31445223,London,one_company
+1365,-0.21247342,-0.0778781,LongRange Capital,one_company
+1366,-0.10678949,-0.02160172,Longevity,one_company
+1368,-0.056974452,-0.008620654,Loose Prep,one_company
+1370,-0.06661847,-0.07056077,Lounge,one_company
+1371,-0.32375455,0.28952575,Low-Income / Lower-Income,one_company
+1372,0.16246222,0.058437444,Lowe’s,one_company
+1373,0.12071594,-0.09822792,Loyalty,shared
+1374,-0.12941824,-0.03333996,Loyalty Program,one_company
+1375,0.3456403,0.09370661,Luce,one_company
+1376,0.32455552,0.06741126,Lucid,one_company
+1377,0.029942095,0.07086359,Lucid Air deliveries,one_company
+1379,0.073617935,-0.050512914,Luckin Coffee,one_company
+1380,0.24390455,0.049542855,Lumber,some
+1382,0.070796125,-0.032678187,Lunar,one_company
+1383,-0.08497501,-0.16416657,Luxe / Luxe Value Menu,one_company
+1384,-0.02116521,-0.12192692,Luxury,some
+1385,-0.12710033,-0.12415382,Luxury EV,one_company
+1386,0.32663637,-0.020495722,Lyft,one_company
+1387,0.14484172,0.08116281,Lyric,one_company
+1388,-0.2262635,0.1483464,M&A,some
+1389,-0.26814735,0.03878429,M&A / Acquisition,one_company
+1390,-0.112265795,0.0057369345,M&A / Merger,some
+1392,-0.02578862,0.00822013,M3,one_company
+1393,-0.0017602593,-0.17381835,M365,one_company
+1394,-0.08556706,-0.2753565,M365 / Microsoft 365,one_company
+1395,-0.04324574,0.18097584,MAI,one_company
+1396,0.065274954,0.06537513,MCP,some
+1398,-0.09816864,0.13663156,MI300,one_company
+1399,-0.092941426,-0.04528925,MI300X,one_company
+1400,-0.09029583,0.0065294607,MI450 / MI455X,one_company
+1401,-0.13675442,0.116995305,MLB,some
+1402,-0.044866327,-0.0010635275,MRO Holdings,one_company
+1405,0.25793737,0.035361312,Mac,one_company
+1406,-0.027432417,-0.2084316,Mac Studio,one_company
+1407,-0.0730443,-0.094424225,MacBook,one_company
+1408,-0.03150258,-0.05546195,Mach-E,one_company
+1409,-0.24310437,-0.12950842,Machine Learning,some
+1410,-0.22671065,-0.19723466,Machine Translation,one_company
+1411,0.35936528,0.005924449,Maestro,one_company
+1412,0.32766438,0.055498715,Mafia,one_company
+1414,0.3875136,0.11000283,Maia,one_company
+1415,0.18693891,-0.24360368,Mailchimp,one_company
+1416,0.3992567,-0.05734548,Maille,one_company
+1420,-0.18715276,0.030233057,Managed Services,one_company
+1421,-0.21245584,-0.023686782,Manufacturing,some
+1422,0.1366482,0.17976189,Maple Street,one_company
+1424,0.31923628,0.04695483,Marcus,one_company
+1425,0.22847085,0.042725205,Margin,some
+1427,-0.009891114,0.023574324,Margin expansion,one_company
+1428,-0.0028148065,0.1793218,Margin pressure,one_company
+1429,0.35598028,0.065028965,Marimo,one_company
+1430,-0.14798155,0.06684045,Market Share,some
+1431,-0.21901311,0.10519999,Market share,some
+1432,-0.2158561,0.031094018,Marketing,some
+1433,-0.14641619,0.03977221,Marketplace,some
+1434,-0.19172136,0.15349394,Marketplace / Market Place,one_company
+1436,0.21733247,-0.14167325,Marmite,one_company
+1437,0.17297871,0.06347452,Mars,some
+1438,0.17297871,0.06347452,Mars (3+ times),one_company
+1440,0.25816607,0.093039945,Martin Lake,one_company
+1442,0.05285026,-0.006712037,Mason Campus,one_company
+1443,0.23199385,-0.071086146,Matcha,one_company
+1444,0.3492317,0.100645095,Maven,one_company
+1445,0.38055307,0.053150434,Maverick,one_company
+1446,-0.09926714,-0.04230146,MaxCare / Max Care,one_company
+1447,-0.08527258,0.11043237,May / Mobility,one_company
+1449,0.36964393,0.05673128,Mazda,one_company
+1450,0.3397597,-0.006361263,McCafé,one_company
+1451,0.3431589,-0.01703315,McChicken,one_company
+1452,0.3672135,0.012880953,McCrispy,one_company
+1453,0.14319134,-0.094170235,McCrispy Chicken,one_company
+1454,0.12592682,0.0033700098,McDonald's,one_company
+1455,0.36857748,0.072886154,McLaren,one_company
+1456,0.24830306,0.04483695,McRib,one_company
+1457,0.08480536,-0.004190316,McValue (3+ times),one_company
+1458,-0.12403838,0.00045296736,Meals for Two,one_company
+1459,0.04820046,-0.24488649,Mediacom,one_company
+1462,-0.12301293,0.24866065,Medicare,some
+1464,-0.1644164,0.25160968,Medicare / Medicaid,some
+1466,0.023716876,-0.17996112,Mega-Hub / Mega Hub,one_company
+1467,0.12881613,-0.24935028,Megapack,one_company
+1468,0.038833026,-0.30151528,Megapack 3,one_company
+1470,0.20004484,-0.16361706,Mellanox,one_company
+1471,-0.23423776,-0.013904637,Membership,some
+1472,0.2636091,-0.015234546,Meme,one_company
+1473,0.07741819,0.04052635,Meme Stock,one_company
+1474,0.016187515,-0.11690931,Memecoin,one_company
+1475,-0.21800426,-0.13227881,Memories Storage,one_company
+1476,-0.059403446,-0.022712678,Memory,one_company
+1477,-0.059403446,-0.022712678,Memory (3+ times),one_company
+1478,0.072066836,-0.09123097,Memory / Chip,one_company
+1479,-0.06698698,-0.08309835,Memory / HBM,one_company
+1482,0.27448368,-0.008218057,Menu,one_company
+1484,-0.03299014,-0.15116468,Merchandise,one_company
+1486,0.03857738,-0.121109635,Mercuryo,one_company
+1487,0.16882607,-0.07159063,Merge / Merger,some
+1490,0.2881657,0.07630437,Merrill,one_company
+1491,-0.07924104,-0.11804841,Message,one_company
+1492,-0.18485257,-0.10480879,Message / Messaging,one_company
+1493,0.16814475,-0.062474973,Meta,shared
+1495,0.025170114,-0.100528814,Meta AI,one_company
+1496,0.14574806,-0.07958429,Metaverse,one_company
+1499,0.08452868,0.36068693,Mexico,some
+1500,0.17001112,-0.008889936,Mi Campo,one_company
+1501,0.06599445,-0.010042861,MiCAR,one_company
+1502,0.14560099,0.30994782,Miami,one_company
+1503,0.017976705,0.15551507,Miami / Blue Ribbon,one_company
+1505,-0.12953158,-0.12173341,Microdose / Microdosing,one_company
+1506,-0.032989226,-0.25219777,Microsoft,shared
+1507,-0.032989226,-0.25219777,Microsoft (2+ times),one_company
+1509,-0.028994452,-0.19942749,Microsoft / Azure,one_company
+1510,-0.0039816126,0.29067153,Middle East,some
+1511,-0.046208784,0.27762318,Middle East / Iran,one_company
+1512,-0.06459966,0.2683018,Middle Market,some
+1513,0.3469494,0.16198897,Milan,one_company
+1514,-0.1392965,0.19649582,Military,one_company
+1516,-0.12949224,0.15645301,Millennial,some
+1518,0.020490099,-0.017258914,MiniMed,one_company
+1519,-0.07251776,0.14017962,Minions,one_company
+1520,0.10289341,0.31137395,Minnesota / Minneapolis,one_company
+1522,0.041863583,-0.01544887,Missile,one_company
+1523,0.13828391,0.34342468,Missouri,one_company
+1524,0.3225934,0.039541475,Mistral,some
+1526,0.4071391,0.15364455,Moana,one_company
+1527,0.2712408,-0.0062438576,Moana 2,one_company
+1528,0.2806473,-0.01146423,Mobile,some
+1529,0.30590397,-0.03435631,Mobileye,some
+1530,-0.07488178,-0.23579055,Modem,one_company
+1531,-0.22051105,-0.009748049,Moderation,one_company
+1534,-0.21762879,-0.017329695,Modernization,one_company
+1535,-0.019624826,-0.28560853,Moltex,some
+1538,-0.10177182,-0.08429472,Momentum,some
+1540,-0.097793266,-0.12501979,Monetization,some
+1541,0.062437855,0.031167617,Monopoly,one_company
+1542,0.2184909,0.12320173,Moon,some
+1543,0.16027436,0.117531165,Moon Base,one_company
+1544,0.17585845,-0.076628946,Moonshot,one_company
+1545,0.35771787,0.093935095,Morfius,one_company
+1546,0.2801435,-0.03309763,Morpheus,one_company
+1547,-0.030540902,-0.068485536,Mortgage,one_company
+1548,0.1521373,-0.016402846,Moss Landing,one_company
+1550,0.05511061,-0.0506033,Move-Up Buyer,one_company
+1551,0.19854262,-0.15964207,MoviePass,one_company
+1552,0.22475138,-0.19152847,MuleSoft,one_company
+1553,-0.087468654,-0.2173679,Multi-Rail,one_company
+1554,-0.17449796,-0.18665487,Multi-Rail / Hyper Rail,one_company
+1555,0.09309671,-0.08755865,Multicloud,one_company
+1557,0.19234857,0.08688092,Muse,one_company
+1558,0.19234857,0.08688092,Muse (3+ times),one_company
+1559,0.0014878409,0.092601344,Music,one_company
+1560,0.18301672,-0.0208714,Mustang,one_company
+1561,0.029132348,0.07926429,My Note,one_company
+1563,0.25496507,-0.109922156,Mythos,some
+1564,-0.012508991,0.15897992,N2,one_company
+1567,0.08399525,0.16097774,NASA,some
+1568,0.0038769655,0.19675694,NATO,some
+1569,-0.05324603,-0.046059042,NBC,one_company
+1570,-0.18914774,-0.050264068,NBC / NBCUniversal,one_company
+1573,-0.1041249,0.15718004,NFL,some
+1574,-0.1329471,0.23426382,NFL / NBA,one_company
+1575,-0.18725556,0.13902634,NFL Deal,one_company
+1576,-0.08258791,-0.06064254,NFL Network / RedZone,one_company
+1579,-0.16673616,0.21418002,NHS / National Health Service,one_company
+1581,-0.21772307,0.19178462,NII / Net Interest Income,one_company
+1582,0.00945775,0.18484303,NIO,one_company
+1583,-0.09551699,0.16075674,NIO Day,one_company
+1585,-0.03786184,0.12131859,NVIDIA,some
+1586,-0.05551551,-0.21705084,NVLink,one_company
+1587,-0.01157295,0.26627746,NYC / New York,one_company
+1588,0.38336843,0.097745955,Nano Banana,one_company
+1589,0.18817705,0.22329591,Nashville,one_company
+1590,0.17102075,-0.061644074,Nathan’s Famous,one_company
+1592,0.33391255,0.03757011,Navan,one_company
+1593,0.35078406,0.019909207,Nebius,some
+1595,0.18715224,-0.026438503,Neocloud,one_company
+1596,0.20201796,-0.1326007,Neoscaler,one_company
+1600,-0.1723538,-0.11897303,Net Promoter,one_company
+1601,-0.06936726,0.30367064,Net inflow,one_company
+1602,0.0054353294,-0.28598386,Netflix,some
+1603,-0.0648204,-0.016497334,Network,one_company
+1604,-0.17072213,-0.14166674,Networking,one_company
+1606,0.14667118,0.024161754,New Glenn,one_company
+1607,0.13605365,0.3352785,New Orleans,one_company
+1608,-0.14453205,-0.18933499,New Product,one_company
+1609,0.088074856,0.29208088,New York,some
+1610,0.11562755,0.30910861,New York City,one_company
+1611,0.102675594,0.29722992,New Zealand,one_company
+1612,0.11400904,0.08805722,Newark,one_company
+1615,0.33396417,-0.03673049,Nielsen,one_company
+1617,0.33140087,0.0928407,Nike,some
+1618,0.057002075,-0.1577552,Nike Factory,some
+1619,-0.112572774,-0.2772036,Nintendo Switch,one_company
+1620,0.109382,-0.121212915,Nipocalimab / Lupus,one_company
+1621,0.3955419,0.0609994,Nissan,one_company
+1624,-0.012181124,-0.13286167,Non Dairy,one_company
+1625,0.047085922,-0.0992896,Nonstop / Non-Stop,some
+1626,0.09815165,-0.017481146,Nordstrom,one_company
+1627,0.10518648,0.25480247,Norfolk / Virginia,one_company
+1629,0.06320644,0.3133911,North America,one_company
+1632,0.032952968,0.3117113,Northeast,some
+1633,0.37614915,0.10178505,Norvan,one_company
+1635,0.15511757,-0.07035567,Novelis (3+ times),one_company
+1636,0.16630742,-0.059236433,Novo Nordisk,one_company
+1637,-0.039534554,0.067726314,Nuclear,some
+1640,0.31961095,0.07137161,Nvidia,shared
+1641,0.31961095,0.07137161,Nvidia (3+ times),one_company
+1642,0.31961095,0.07137161,Nvidia (5+ times),one_company
+1643,-0.080998436,0.051236805,ON Running,one_company
+1644,-0.15837938,0.108162194,OTA / Over-the-air,one_company
+1645,0.14895105,0.1919642,Oak Hill,one_company
+1646,0.38066357,0.08665515,Oakley,one_company
+1647,0.2009153,0.26764098,Oakville,one_company
+1648,-0.028255306,-0.06819557,Oatmilk / Oat Milk,one_company
+1649,0.19609477,-0.08426908,Ocado,one_company
+1651,-0.24878414,0.065300554,Off-Price,one_company
+1652,-0.10483628,-0.04559385,Offline,one_company
+1653,0.106922135,0.30188197,Ohio,some
+1655,0.04309681,0.17444849,Oil,shared
+1656,0.04309681,0.17444849,Oil ,one_company
+1657,-0.0385358,0.17816289,Oil / Gas / Gasoline,some
+1658,0.11802401,0.27031225,Oklahoma City,one_company
+1659,0.029765949,-0.053608414,Old Spice,one_company
+1661,-0.2154661,0.134635,Olympic / Olympics,some
+1662,-0.19115554,0.15196809,Olympics,one_company
+1663,0.29730564,-0.053279527,Omnichannel,some
+1665,0.12684107,-0.092551574,Omniverse,one_company
+1666,0.19073033,-0.011093286,Omvoh,one_company
+1667,-0.3130728,0.023244783,On-Time / On Time,one_company
+1669,-0.14841694,-0.16370502,Onboarding,one_company
+1671,-0.075700395,-0.0123625025,One Piece,some
+1672,-0.2785797,0.15578002,OnePay / One Pay,one_company
+1673,-0.023193099,-0.063387744,Oneworld,one_company
+1674,-0.33910203,0.14630887,Online Payment,one_company
+1676,-0.10480963,0.03424912,Open Source,some
+1678,-0.097813234,0.038360473,Open the House,one_company
+1679,-0.12940143,0.040529873,OpenAI,shared
+1680,-0.12940143,0.040529873,OpenAI (3+ times),one_company
+1681,-0.099189594,-0.1252239,OpenAI / ChatGPT,shared
+1682,-0.23935354,-0.010532819,OpenAI / Open AI,some
+1683,-0.06430788,0.06568229,OpenAI / Sora,one_company
+1684,-0.14009687,-0.06884709,OpenAI deal,one_company
+1685,-0.042536408,-0.08785179,OpenAi,one_company
+1688,-0.10269274,-0.02347953,Operating Margin,some
+1690,-0.26573238,0.22392733,Operating margin,some
+1691,0.09169928,0.037722044,Opium,one_company
+1692,0.0013304628,-0.16695258,Optic,one_company
+1694,-0.21949832,-0.11420925,Optical Circuit Switch,one_company
+1695,0.0016939929,-0.11481236,Optimus,one_company
+1696,0.16011274,-0.16267945,Oracle,some
+1698,0.0879955,0.031428978,Oral (3+ times),one_company
+1699,0.15097228,0.008119748,Orbis,one_company
+1700,0.11387102,-0.045517072,Orbit,some
+1702,-0.036020875,-0.07350832,Organic,one_company
+1703,-0.07011923,-0.0011470253,Original content,one_company
+1704,0.040376082,-0.0064661736,Orioles,one_company
+1705,0.07578873,-0.08779001,Orion,some
+1706,0.4218619,0.072198465,Oryon,one_company
+1707,0.049818415,-0.049551383,Oscar,one_company
+1708,0.29590437,0.03627933,Ottava,one_company
+1709,0.3864959,0.10640006,Otto,one_company
+1710,-0.1858281,0.048368044,Outage,some
+1711,-0.14024362,0.1625432,Outbreak / Illness,one_company
+1712,-0.25588018,0.068626955,Outlook,one_company
+1714,0.05770628,-0.14902711,Oversupply,one_company
+1715,0.15367512,-0.067621306,Own Brand,one_company
+1717,-0.15993354,0.047196664,PAC-3 / PAC 3,one_company
+1718,-0.20642167,-0.15516496,PC / Personal Computer,some
+1720,-0.16264066,-0.04250079,PDT / Pattern Day Trader,one_company
+1722,0.056031562,0.1209241,Pacifico,one_company
+1723,-0.1764733,-0.17543894,Packaging,one_company
+1724,0.15391824,-0.11931426,Packaway,one_company
+1726,0.32377374,0.010924636,Palantir,some
+1729,0.0455703,0.096015014,Pandemic,one_company
+1730,0.30207306,0.08859638,Panther Lake,one_company
+1731,0.02933212,0.20402992,Panther Lake / 18A,one_company
+1732,0.17202502,-0.10759592,PantherTrade,one_company
+1733,-0.062079336,-0.047835216,Parametric,one_company
+1734,0.11696361,0.09271848,Paramount,one_company
+1735,0.19944334,0.22939381,Park,one_company
+1736,0.35656756,-0.092279896,Parmesan,one_company
+1737,0.018744024,-0.21522915,Partner,one_company
+1738,0.05910676,-0.06518564,Partner ecosystem,one_company
+1739,-0.18004374,-0.19364989,Partnership,some
+1740,0.17446242,-0.14871949,Passkey,one_company
+1741,-0.16131076,-0.046274792,Password,one_company
+1742,-0.21514243,-0.08520861,Password sharing / Password-sharing,one_company
+1743,0.005932499,-0.02845871,Pasturebird / Pasture Bird,one_company
+1744,-0.1322875,-0.022928925,Patent (2+ times),one_company
+1748,-0.19542399,0.08316378,Payback,one_company
+1749,0.039965328,0.027343117,Payroll Loan,one_company
+1750,-0.070215926,0.047018476,Peak Driving,one_company
+1751,0.0061171725,-0.016225291,Peanuts / Snoopy,one_company
+1752,0.34940338,0.10380555,Pearland,one_company
+1753,0.135183,-0.06887332,Peloton,one_company
+1755,0.11156265,0.31325972,Pennsylvania,some
+1756,0.12050058,-0.090189144,Peppermint,one_company
+1757,0.19309008,-0.11702451,PepsiCo,one_company
+1758,0.037877426,-0.06154124,Peptide,one_company
+1759,-0.085367166,-0.11301672,Percepta,one_company
+1760,-0.20559159,0.027440533,Performance Fee,one_company
+1761,-0.2603564,0.23597884,Performance fee,one_company
+1762,-0.10886888,0.12547801,Perimenopause / Menopause,one_company
+1763,0.1602521,0.10338429,Permian,one_company
+1765,-0.06930983,-0.107701756,Perp / Perpetual,some
+1766,-0.11502013,-0.08926459,Perpetual / Perp,one_company
+1767,-0.077757776,-0.05691389,Perplexity,some
+1768,-0.21451336,-0.20348662,Personal Computing,one_company
+1769,-0.2956705,-0.09162313,Personalization,some
+1770,-0.3387347,0.0011378094,Personalized / Personalization,one_company
+1771,0.10303989,0.30303726,Peru / Peruvian,one_company
+1773,-0.02512949,0.14835203,Pet Insurance,one_company
+1775,0.005901956,-0.19604802,Pharmaceutical,one_company
+1776,-0.05788359,-0.071011424,Pharmaceutical / Pharma,one_company
+1777,0.030520543,-0.076744586,Pharmacy,some
+1779,0.10327587,-0.04900052,Phi,one_company
+1780,0.05529609,0.093041465,Philippine Airlines,one_company
+1781,-0.15577865,-0.17440787,Photonic Fabric,one_company
+1782,-0.020397894,0.06403342,Physical,one_company
+1783,-0.14931172,-0.046419345,Physical AI,some
+1785,-0.048182778,-0.16088179,Physical Retailer,one_company
+1786,-0.09562108,-0.06139592,Physical Store,one_company
+1788,0.3093596,-0.06381969,Pibb,one_company
+1789,0.32797602,-0.042737976,Pickle,some
+1790,0.12328239,-0.19321376,Pickleball,one_company
+1791,0.2983891,0.033761013,Pinduoduo,one_company
+1792,0.09943822,0.06479577,Pinterest,one_company
+1794,0.054159034,-0.1379244,Pipeline,some
+1795,0.26866522,0.0016258801,Pita Chips,one_company
+1796,0.012729133,-0.24021053,Pixel,one_company
+1797,0.030667165,-0.18052143,Platform,one_company
+1798,0.03583388,-0.08559729,Platinum,one_company
+1799,0.03583388,-0.08559729,Platinum (3+ times),one_company
+1800,-0.10386948,-0.131504,PlayStation 5,one_company
+1803,0.06250031,-0.16147864,Pluto TV,one_company
+1804,0.09976226,-0.18731152,Podcast,some
+1805,-0.20423841,0.12970388,Point of View,one_company
+1806,0.3750634,-0.04781218,Pokemon,one_company
+1807,0.07754132,-0.11541714,Polariton,one_company
+1808,0.04340653,-0.009585606,Polymarket,some
+1809,0.2997899,-0.13118123,Pomegranate,one_company
+1810,0.1479161,-0.13211522,Popcorn,one_company
+1812,-0.085008785,-0.041937012,Portfolio,some
+1816,-0.15692273,-0.076327294,PowerEdge / Power Edge,one_company
+1817,0.09165612,-0.1019093,PowerLu,some
+1818,-0.20417356,-0.07883403,PowerScale,one_company
+1819,-0.1017963,-0.10394172,Powertrain,one_company
+1820,-0.010012943,-0.09913887,Powerwall,one_company
+1821,-0.14442389,0.03744057,Pre Order,one_company
+1822,0.061171725,-0.14261955,Prebiotic,some
+1825,-0.29222006,-0.102029376,Precision Upgrade,one_company
+1827,-0.069591485,-0.046848785,Prediction,one_company
+1828,-0.14244251,0.030565623,Prediction Market,some
+1829,0.025471492,0.017298363,Prediction Market / Kalshi,one_company
+1830,-0.14882553,-0.07647956,Preferred,one_company
+1831,0.19207427,-0.069846004,Premier,one_company
+1832,0.010517719,-0.08796477,Premium (3+ times),one_company
+1833,-0.040092565,0.07228187,Premium Reserve,one_company
+1834,-0.10948107,-0.18091697,Premium format,one_company
+1836,-0.12349644,-0.07670347,Prepared Foods (3+ times),one_company
+1837,-0.27630705,0.14296547,Prepayment,one_company
+1838,-0.07945241,-0.06411686,Prescription,one_company
+1839,0.05785676,0.14932826,President,one_company
+1840,0.2074709,0.1367884,Price,one_company
+1841,-0.23292866,0.1023752,Price Change,one_company
+1842,-0.31574208,0.15890703,Price Change / Price Point,one_company
+1843,-0.15220979,0.20260116,Price elasticity,one_company
+1844,0.12460566,-0.10691588,PriceRunner,one_company
+1845,-0.22110727,0.023636917,Pricing,some
+1846,-0.20148948,-0.012774084,Pricing power,one_company
+1847,-0.08384414,0.08881561,Prime Day,one_company
+1848,-0.06765807,-0.11450188,Prime Video,one_company
+1849,0.24151476,0.0017811507,Princess,one_company
+1851,0.34861863,-0.10362377,Pritzker,one_company
+1852,-0.22951292,-0.07077204,Privacy,some
+1853,0.1898086,0.07032061,Private Brand,one_company
+1854,-0.05635483,-0.070303604,Private Cloud AI,one_company
+1855,-0.141514,-0.20012376,Private Cloud Compute,one_company
+1856,-0.17106965,0.0153681245,Private Credit,some
+1857,-0.17396903,0.14089683,Private Equity,one_company
+1858,-0.06534256,-0.13419054,Private Label,some
+1859,-0.062969655,0.1891922,Private Market,some
+1860,-0.12882683,0.15327987,Private market,one_company
+1861,-0.24279353,0.09496468,Pro Tax,one_company
+1862,-0.22491491,0.019745156,Procedure,one_company
+1863,-0.11053139,-0.16678676,Produce,some
+1864,-0.012174981,0.0913772,Production,one_company
+1865,-0.33761716,0.15190315,Production Tax Credit / PTC,one_company
+1866,-0.10343452,0.13442329,Professional,one_company
+1867,-0.3602241,0.09993574,Profit / Profitability,one_company
+1868,-0.2561552,0.094748944,Profit faster than sales,one_company
+1869,-0.28335434,0.13279875,Profitability,some
+1870,-0.21328467,0.14189795,Profitable,some
+1871,0.07809502,-0.103691384,Progresso,one_company
+1873,0.089575104,0.09246181,Project Fresh,one_company
+1874,0.10477157,0.1959053,Project Hawaii,one_company
+1875,0.12451068,-0.06348875,Project Kuiper,one_company
+1876,0.09369201,-0.15580794,Prolec (3+ times),one_company
+1877,0.12658162,-0.036585543,Prolia (2+ times),one_company
+1878,-0.22458407,-0.12473674,Promotion,some
+1879,0.13787723,-0.15736747,Propel,one_company
+1880,-0.18473709,-0.23518407,Protect AI,one_company
+1881,0.05321015,0.075644836,Protein,some
+1882,0.0058336556,0.1744479,Protest,one_company
+1884,-0.04579404,0.10411221,Public Land,one_company
+1885,-0.25888044,0.15969035,Public Sector,one_company
+1888,-0.1371603,0.0042050993,PulseSelect,one_company
+1890,0.053594872,-0.051019367,Pumpkin Spice,one_company
+1891,-0.15305316,0.14698197,Q3,one_company
+1894,-0.15581045,0.07854754,QNX,one_company
+1895,-0.0164036,-0.16387796,QRadar,one_company
+1898,-0.24840477,0.038049247,Qualification,one_company
+1899,-0.04348979,-0.16786537,Quantum,some
+1902,0.20874411,0.0038063116,Queso,one_company
+1903,-0.04858574,-0.059276186,Quest 3,one_company
+1904,-0.23838441,-0.22146259,QuickBooks Advanced,one_company
+1905,-0.2185377,-0.13387422,QuickBooks Online,one_company
+1906,-0.30916974,0.10959011,R&D / Research and Development,one_company
+1907,-0.16597417,0.10237695,REAL ID,one_company
+1908,-0.22057676,0.1358634,REI,one_company
+1910,-0.111604914,0.09816955,RLS,one_company
+1911,-0.20707877,0.21931794,ROCm,one_company
+1912,-0.31572476,0.10773522,RPO /  Remaining Performance Obligation,one_company
+1913,-0.20744947,-0.021139398,RTX 5080,one_company
+1914,-0.17604448,-0.16471891,RTX Pro 6000,one_company
+1915,0.18473545,-0.13734844,Railbird,one_company
+1916,0.29026753,0.11749637,Ranch,one_company
+1917,0.2369827,0.08196443,Ranger,one_company
+1918,0.12744597,-0.05202264,Rare Beauty,one_company
+1919,-0.0042616967,0.008359877,Rare Find,one_company
+1920,-0.290967,0.18227759,Rate Cap / 10% Cap,some
+1921,-0.21908575,0.10854122,Rate Cut,some
+1922,-0.31426898,0.11844108,Rate Cut / Cut Rate,some
+1923,-0.3329653,0.1407342,Rate Cut / Cut Rates,one_company
+1924,0.37771547,-0.027433714,Ray-Ban,one_company
+1925,0.121942535,-0.031141305,Reacher,one_company
+1926,-0.01759092,0.077283375,Real Estate,some
+1927,-0.17439517,-0.021321328,Reality,one_company
+1928,-0.1635341,-0.005863512,Reasoning,one_company
+1930,0.038305774,-0.13284802,Rebrand,one_company
+1931,-0.15772912,-0.08233662,Recall,some
+1932,-0.23407358,-0.038780663,Recall / Recalled,some
+1933,-0.20782645,0.09759412,Recession,shared
+1934,-0.19448663,0.14262922,Reconditioning (3+ times),one_company
+1935,-0.0073982403,0.083651096,Record,some
+1936,-0.20540726,0.09223679,Record AUM,one_company
+1937,-0.3015086,0.070198834,Record Revenue,one_company
+1938,-0.2849112,-0.13085961,Recycle / Recyclable,one_company
+1939,0.14782047,0.008163195,Red Bull,some
+1941,0.10466237,0.08193896,Red Dead,one_company
+1943,0.035229225,0.019601334,Red Eye,one_company
+1945,0.13649279,-0.024265015,Reddit,some
+1946,0.16694951,-0.045417868,Reddit Max,one_company
+1947,-0.030934803,-0.12377025,Reddit Pro,one_company
+1948,-0.030934803,-0.12377025,Reddit Pro (3+ times),one_company
+1949,0.15475231,0.029189248,Redwood,one_company
+1950,0.037096754,-0.059973817,Reels,one_company
+1951,0.037096754,-0.059973817,Reels (3+ times),one_company
+1952,-0.13562095,-0.05375892,Refinancing,one_company
+1953,-0.09036057,0.07419719,Refund,some
+1954,-0.20302175,0.18805555,Regulation,some
+1955,-0.1633876,0.048751432,Regulation / Regulator,one_company
+1956,-0.20944664,0.0765468,Regulation / Regulator / Regulatory,some
+1957,-0.26509577,0.11400438,Regulation / Regulatory,some
+1958,-0.1807113,0.18719319,Regulation / regulator / regulatory,one_company
+1959,-0.14982557,0.026739445,Regulator / Regulation,one_company
+1960,-0.17052266,0.023145977,Regulator / Regulation / Regulatory,some
+1961,-0.15333325,0.015854634,Regulator / Regulatory / Regulation,some
+1962,-0.15174302,0.08525046,Regulatory / regulation / regulator,one_company
+1963,-0.16323365,0.10116431,Regulatory / regulator / regulation,one_company
+1964,-0.21380638,0.14852455,Regulatory reform,one_company
+1966,-0.37541655,0.14776447,Reimbursement,one_company
+1967,-0.14413682,-0.07755321,Reinsurance,one_company
+1968,-0.23534039,-0.04175129,Reinvention,one_company
+1969,0.18455401,0.09743121,Relax Row,one_company
+1971,0.09517006,-0.20410556,Remodel,one_company
+1973,-0.18793169,0.04575051,Renew / Renewed / Renewal,one_company
+1974,-0.028261773,0.022792764,Renewal,some
+1975,-0.23983528,0.14071585,Renewal Rate,one_company
+1976,0.066782236,0.023464642,Rent,one_company
+1978,0.2720269,0.053567976,Rental,one_company
+1979,-0.11383009,-0.11793323,Repair,one_company
+1980,-0.21691939,0.09108618,Repayment,one_company
+1981,-0.24443237,0.06261213,Repurchase,some
+1982,-0.26933372,0.04636016,Repurchase / Buyback,one_company
+1983,-0.35499215,0.073082596,Repurchase / Repurchased,one_company
+1985,-0.17368302,0.09313321,Reservation backlog,one_company
+1986,-0.0801294,-0.021115927,Resign,one_company
+1988,-0.24102035,0.058499865,Restructuring,some
+1989,-0.30148044,0.12627046,Restructuring / Reorganization,one_company
+1990,0.1950709,-0.0072434563,Resy,one_company
+1991,-0.16563481,-0.12543523,Retail Media,some
+1992,-0.006699332,0.040932253,Retail footprint,one_company
+1993,0.057167478,-0.02637919,Retail investor,some
+1994,-0.18788391,0.1332252,Retail profit,one_company
+1995,-0.12240924,0.039969012,Retail sentiment,one_company
+1996,-0.16520038,-0.0032074861,Retail trend,one_company
+1997,0.03542173,-0.18223464,Retailer,some
+1998,-0.29834527,0.06747493,Retain / Retention,some
+1999,-0.23738515,0.028932035,Retention,some
+2000,-0.3001459,0.05896704,Retention / Retain,some
+2001,-0.30693173,0.079013884,Retirement,some
+2002,-0.30693173,0.079013884,Retirement (3+ times),one_company
+2003,0.051106926,-0.04591872,Retro,one_company
+2004,-0.08821459,-0.16074571,Reusable,one_company
+2006,-0.29425162,0.0757339,Revenue,some
+2007,-0.34189972,0.13503994,Revenue Guidance,one_company
+2008,-0.2708269,0.23000489,Revenue growth,one_company
+2009,-0.293801,0.18088701,Revenue guidance,one_company
+2010,-0.32072198,0.1356623,Revenue per user / RPU,one_company
+2011,-0.31529891,0.12170297,Revenue target,one_company
+2012,-0.030350577,0.20035717,Revolution,one_company
+2013,-0.18938509,-0.024681082,Reward,some
+2016,-0.19917512,0.14441614,Ride-sharing recovery,one_company
+2017,-0.023706827,-0.18475117,RidePilot,one_company
+2019,-0.078443535,-0.06229524,Road Trip,one_company
+2020,0.09004481,-0.12318398,Roadster,one_company
+2021,0.27994204,-0.021151945,Robinhood Chain,one_company
+2022,-0.18579692,-0.16256344,Robot / Robotic / Robotics,some
+2023,-0.022157954,-0.24281639,Robotaxi,some
+2024,-0.038944587,-0.20554653,Robotic,some
+2025,-0.20884304,-0.18085682,Robotic / Robotics,some
+2026,-0.079597495,-0.10232345,Robotics,some
+2027,0.13980687,0.007961823,Roku Channel,one_company
+2028,0.22128695,0.22648826,Roku City,one_company
+2029,-0.14760074,-0.07370775,Rollback / Roll Back,one_company
+2030,0.29430082,0.18045908,Ron,one_company
+2031,0.37553716,0.115548536,Rosella,one_company
+2032,0.1509167,0.1522426,Rotterdam,one_company
+2033,-0.06875753,-0.11695335,Round Trip,one_company
+2034,0.18705545,-0.12994698,Roundel,one_company
+2035,-0.22616899,0.007945387,Roundtrip / Round Trip,one_company
+2038,0.2811518,0.027039258,Rufus,one_company
+2039,0.08070262,-0.007058969,Runway,one_company
+2040,0.15802842,0.06139367,Rural,one_company
+2042,0.014173463,-0.17506863,RxPass,one_company
+2044,0.3262838,-0.04573697,Rybrevant,one_company
+2045,0.23282357,0.07359911,S'more,one_company
+2046,0.12509418,0.16817522,SAM,one_company
+2047,-0.20845082,0.15322524,SAP,one_company
+2049,-0.17065662,0.14632711,SCREEN,one_company
+2050,-0.2215401,0.11925011,SEC / Securities and Exchange Commission,one_company
+2053,0.14211747,0.104733005,SENZ,one_company
+2054,-0.28051656,0.0999501,SGNL / Signal,one_company
+2055,0.15673098,0.020807944,SIG / Susquehanna,one_company
+2056,-0.14025714,-0.040634412,SKIMS / NikeSKIMS,one_company
+2057,-0.15665233,0.1452943,SMR,one_company
+2058,-0.22989476,-0.10755134,SMR / Small Modular Reactor,one_company
+2059,-0.14329895,0.11634396,SNAP,one_company
+2060,-0.22356963,0.040565416,SNAP / Food Stamp,some
+2061,-0.1984154,0.10611775,SNKRS app,one_company
+2062,-0.2228235,-0.010311059,SPLX,one_company
+2063,-0.057974774,-0.094510704,STARLUX,one_company
+2064,-0.08108547,0.025468903,SaaS momentum,one_company
+2065,0.25881848,-0.0401916,Sabalenka,one_company
+2066,0.31900322,0.053294532,Sabrina,some
+2067,-0.025094192,0.08355494,Safety,some
+2068,-0.09865826,-0.14567056,Safety Monitor,one_company
+2070,0.104026645,0.030623851,Salary,one_company
+2071,0.13211086,-0.034987587,Salmon,one_company
+2072,0.15143588,0.08696654,Sam's Club,one_company
+2073,-0.10826148,0.07948069,Same Day,one_company
+2074,-0.08989161,-0.024564847,Same Restaurant / Same Store,one_company
+2075,0.0042361775,-0.014909659,Same Store,some
+2076,-0.07547771,-0.013960058,Same Store Sales,one_company
+2078,-0.062095374,0.069587395,Same-store sales / Same store sales,one_company
+2079,0.34149802,0.01883732,Samsung,some
+2080,0.15706229,-0.021903053,Sapphire,one_company
+2081,-0.0742784,-0.087818146,Satellite,some
+2082,0.40356848,0.06564089,Satya/Nadella,one_company
+2083,0.123469085,-0.035485342,Saucy / Sauce,one_company
+2084,0.09622702,0.26192838,Saudi,one_company
+2085,0.0763194,0.2389996,Saudi Arabia,some
+2086,-0.20628712,0.19178723,Saudi Public Investment Fund / PIF,one_company
+2087,-0.12864652,0.003823691,Scale Across,one_company
+2089,-0.043272424,-0.16855086,Scout,one_company
+2090,0.0053219628,-0.25350422,Scribe,one_company
+2091,-0.20190421,-0.105287336,Search Advertising,one_company
+2092,-0.2414141,-0.031323873,Search Advertising / Search Ad,one_company
+2093,0.2723655,0.031503957,Sebastian,one_company
+2094,-0.1275048,0.21278748,Section 122,one_company
+2095,-0.1445248,-0.12273441,Secure AI Alliance,one_company
+2096,-0.34245,-0.0059665153,Securitize / Securitized,one_company
+2097,-0.13616434,0.11233415,Security,some
+2098,-0.20946491,-0.061933883,Security / Cybersecurity,one_company
+2100,-0.019300885,-0.013926649,Seed Oil,one_company
+2101,-0.070069864,0.093112916,Selection,one_company
+2102,-0.041077707,-0.06857919,Self Clearing,one_company
+2103,-0.092180006,-0.124325365,Self Driving,some
+2104,-0.11173746,-0.21385661,Self-Checkout,one_company
+2105,-0.1057985,0.02509249,Self-distribution (3+ times),one_company
+2106,-0.11106807,0.06873475,Semantic,one_company
+2107,0.013606995,-0.06779102,Semi,one_company
+2108,-0.1628556,-0.22747934,Semi Truck / Semi-truck,one_company
+2112,0.18773614,-0.16289115,Server,one_company
+2113,-0.15314057,0.095657706,Service,some
+2114,-0.07381667,-0.1843329,Service Agent,one_company
+2115,-0.21946737,0.038834993,ServiceNow,one_company
+2116,-0.16478303,0.1820193,Services,one_company
+2117,0.004844879,0.009468826,Settlement,one_company
+2118,-0.03151001,0.24675384,Severance,some
+2119,0.23880672,0.051813506,Shadow,one_company
+2120,0.30860016,-0.050399914,Shai / Gilgeous-Alexander,one_company
+2121,0.44074726,0.07435206,Shapiro,one_company
+2122,0.020716332,-0.12546177,Share,one_company
+2123,-0.19148864,-0.0816271,Share Purchase,one_company
+2124,-0.25009432,0.045636903,Share Repurchase,some
+2125,-0.2874714,0.009394979,Share Repurchase / Buyback,one_company
+2126,-0.16739643,0.027204672,Share buybacks,one_company
+2127,-0.2710579,-0.017505106,Share repurchase / Share buy-back / Share Buyback,one_company
+2128,0.38187817,0.16221792,Sherman,some
+2130,-0.07967486,0.022223044,Shop Pay,one_company
+2132,0.022235433,-0.18494286,Shopify,some
+2133,-0.11031182,-0.01006306,Shopify Capital,one_company
+2134,-0.11031182,-0.01006306,Shopify Capital ,one_company
+2135,-0.004462895,-0.22750169,Shoppable,one_company
+2138,-0.15015249,0.10662267,Short interest,one_company
+2139,-0.08484879,-0.2328446,ShowZero,some
+2140,0.103773594,-0.15108286,Shrimp,one_company
+2142,-0.042583678,-0.013323419,Shutdown,one_company
+2143,-0.12796304,0.049485844,Shutdown / Shut Down,shared
+2144,0.2139076,-0.033108473,Siemens,one_company
+2145,0.21722852,0.09580678,Sierra,some
+2147,-0.1889283,-0.0814437,Signature,one_company
+2148,0.25492597,-0.13042203,Sikorsky,one_company
+2149,0.09497763,0.0735133,Silicon,some
+2150,-0.13293329,-0.16344054,Silicon Photonics,one_company
+2153,0.16623953,-0.1426108,Simplera,one_company
+2154,0.11088431,0.012714261,Sineng Electric,one_company
+2155,0.14169967,0.3202224,Singapore,one_company
+2157,-0.10917993,0.069022454,Singles Day,one_company
+2158,0.13471815,0.09796339,Sioux Falls,one_company
+2159,0.34192133,0.12387809,Siri,one_company
+2160,-0.19091442,0.046450134,Six-Seater / Six-Seat,one_company
+2162,-0.017906506,0.040301032,Ski School,one_company
+2164,-0.14822482,-0.1752297,Skims / NikeSKIMS,some
+2165,0.2838204,0.026938895,Skip,one_company
+2166,-0.095846064,-0.07036318,Skunk Works,one_company
+2167,0.030809805,-0.29058266,Skyscraper,one_company
+2168,0.035451032,-0.21995093,Slackbot,one_company
+2169,0.2596738,-0.0073159244,Slate,some
+2170,0.10139178,0.0790087,Sleep apnea,one_company
+2171,0.17271397,-0.0629391,Slop,one_company
+2172,-0.02418443,-0.07559036,Slop / AI Slop,one_company
+2173,-0.12529117,0.15960951,Small Business,one_company
+2174,-0.10326733,-0.2209763,Smart Factory,one_company
+2175,-0.11287583,-0.21872738,Smart Glasses,one_company
+2176,-0.04621969,-0.233432,Smart Kitchen (3+ times),one_company
+2177,-0.10875186,-0.120430574,Smart Queue / SmartQ,one_company
+2178,0.09156266,-0.057874955,SmartEquine,some
+2180,0.23269653,-0.009492013,Smartly,one_company
+2181,-0.04136006,-0.24780756,Smartphone,some
+2183,0.20336173,0.045413636,Smith,some
+2184,-0.034452207,-0.15091139,Snack Wrap,one_company
+2185,0.003716136,-0.25063944,Snapshot,one_company
+2186,0.2656514,-0.06810468,Sneaker,one_company
+2187,0.07473914,-0.058805805,Snowflake,some
+2188,-0.08795415,-0.042084128,Snowflake Intelligence,one_company
+2189,0.043378506,0.055595975,Snowmaking,one_company
+2190,-0.014157774,-0.14164355,Snowpack,one_company
+2191,-0.16320448,-0.07460399,Soccer / Football,one_company
+2192,-0.15910348,0.010618565,Soccer / World Cup,one_company
+2193,-0.0885605,0.21996962,Social,one_company
+2194,-0.0885605,0.21996962,Social (3+ times),one_company
+2195,-0.16803718,-0.012977222,Social Media,one_company
+2196,-0.15305378,0.15618016,Social Security,one_company
+2198,0.13670531,0.001937151,Solar,some
+2200,0.050111953,-0.07062418,Solidigm,some
+2201,0.2925222,0.059040032,Song,one_company
+2202,0.39799854,0.046690274,Songon,one_company
+2203,0.2530808,0.08879292,Sonic,one_company
+2205,-0.09206225,0.3392228,Southeast Asia / SEA,one_company
+2206,0.06839219,0.3358419,Southwest,one_company
+2208,0.031348545,0.19761316,Southwest Airlines,one_company
+2209,-0.08204225,-0.03571915,Sovereign,some
+2210,-0.09523326,-0.06879195,Sovereign AI,one_company
+2211,-0.069124416,-0.0038055154,Sovereign Cloud,one_company
+2212,0.036724195,0.08436367,Space,one_company
+2213,-0.021129202,0.024088705,Space Force,some
+2214,-0.025200984,-0.034578755,Space NK,one_company
+2215,-0.03158207,-0.14007947,SpaceX,some
+2217,-0.053403042,-0.016929984,SpaceX / xAI,one_company
+2218,-0.03037994,-0.14931494,Spaceship,one_company
+2219,0.058702257,-0.15745336,Spacex,one_company
+2220,0.08338126,0.33423147,Spain,one_company
+2221,0.025937513,0.19686958,Spanish,one_company
+2222,0.1566611,-0.10131639,Spark,one_company
+2223,0.27469307,-0.008883799,Sparky,one_company
+2224,-0.22371465,-0.11528051,Speaking Adventure,one_company
+2225,0.14963405,-0.023553312,Spec Home,one_company
+2227,-0.20584118,0.01821547,Specialty (3+ times),one_company
+2228,-0.08433692,-0.1055242,Spectacles,one_company
+2229,-0.16017887,0.019861456,Spectrum,one_company
+2230,-0.16017887,0.019861456,Spectrum (3+ times),one_company
+2231,-0.04492061,-0.12859392,Speedee Lab,one_company
+2232,-0.22349977,0.17954896,Spending,one_company
+2233,-0.29230267,0.14380807,Spending Trend,one_company
+2234,-0.30272678,0.12366067,SpendingPulse,one_company
+2236,0.34518552,0.038354825,Sperry,one_company
+2237,-0.07383907,-0.10026519,Sphere-9,one_company
+2238,0.0044880346,0.022777578,Spice,one_company
+2239,0.35952044,-0.027807325,Spicy,one_company
+2240,0.13116816,-0.080817744,Spicy Chicken,one_company
+2241,-0.018881574,-0.1312097,SpiderRock / Spider Rock,one_company
+2243,-0.27685025,-0.28874403,Sponsored Products,one_company
+2244,0.01723693,-0.074546106,Sport,one_company
+2245,-0.12508544,-0.003950507,Sport Bra / Sports Bra,one_company
+2246,-0.11707445,0.03572364,Sport and Culture,one_company
+2247,-0.1269247,0.08944537,Sports,one_company
+2248,-0.06083311,-0.06800358,Spotify,one_company
+2250,-0.11861685,-0.10166913,SquareX,one_company
+2251,-0.097844556,0.013301685,Squeeze / Squeezed,one_company
+2252,-0.04693915,-0.09774922,Squid Game,one_company
+2253,0.026344808,-0.27240467,Stablecoin,some
+2254,-0.11573495,-0.25434107,Stablecoin / Stable Coin,one_company
+2255,-0.11573495,-0.25434107,Stablecoin / Stable Coin (3+ times),one_company
+2257,0.07309658,0.042077083,Stadium,one_company
+2258,-0.24289244,0.02102775,Stake / Staking,one_company
+2259,-0.15512455,0.009569718,Staking,one_company
+2260,-0.23977837,0.024806548,Staking / Stake,one_company
+2262,0.02448255,-0.01946216,Star Wars,one_company
+2263,0.045173507,-0.05703815,Starbase,one_company
+2264,0.23629318,-0.046625268,Starbucks,one_company
+2265,0.14521849,0.06904485,Stargate,some
+2266,-0.007280843,-0.30865288,Starliner,one_company
+2267,0.0088974945,-0.18794167,Starlink,some
+2268,0.0088974945,-0.18794167,Starlink (3+ times),some
+2269,0.13251342,-0.13917372,Starmind,one_company
+2270,0.2922551,-0.007911058,Starry,one_company
+2271,0.2082406,-0.021972895,Starshield,one_company
+2272,-0.14059345,-0.1741843,Starship,one_company
+2273,0.1074378,-0.015644873,Stash,some
+2275,0.26662862,-0.0938701,Stellantis,one_company
+2276,-0.13946208,-0.045300752,Stimulus,one_company
+2278,0.033826005,-0.00033247285,Stockperks,one_company
+2279,-0.11962603,-0.11368014,Storage,some
+2280,-0.14317535,0.060668953,Store Opening,some
+2281,0.18672854,0.12998067,Storm,one_company
+2283,-0.11963956,-0.1865587,Stranger Thing,some
+2284,-0.08762312,-0.12501124,Stranger Things,one_company
+2285,-0.21002892,-0.0027212854,Streaming,some
+2286,-0.19823909,0.06579541,Streamline / Streamlining,one_company
+2287,0.013320724,-0.045096945,Strike,one_company
+2288,-0.01610789,-0.12838645,Stripe,one_company
+2289,-0.23210861,-0.054877046,Stuffed Crust,one_company
+2291,-0.056386046,-0.08569745,Subscriber,some
+2292,-0.20022124,0.07218747,Subscriber growth,one_company
+2293,-0.26670367,-0.22718313,Subscription,some
+2294,0.17311502,0.030407285,Subsea,one_company
+2295,0.2705816,-0.00047210697,Subsidy,some
+2296,-0.103162915,0.020430792,Subsidy / Subsidized,one_company
+2297,-0.14744645,-0.048815325,Succession,one_company
+2298,0.11665571,-0.06692064,Sunbrew,one_company
+2299,0.070587955,-0.23101212,Sunflyer,some
+2301,-0.06276956,-0.021242445,Super App,one_company
+2302,-0.022048766,0.038157105,Super Bowl,some
+2303,0.056499146,-0.061755404,Super Cruise,one_company
+2304,0.10004978,-0.1278198,Super Puff,one_company
+2305,0.1416468,-0.11284433,SuperGraph,one_company
+2306,0.1278899,-0.112346604,Superbank,one_company
+2307,0.01667991,-0.123507336,Supercalifragilisticexpialidocious,one_company
+2308,-0.16038191,-0.20495135,Supercharger / Super Charger,one_company
+2309,-0.17876701,-0.21827286,Supercharger / Super Charger / Super-charger,one_company
+2310,-0.2750509,-0.16090818,Supercomputing / Super Computing,one_company
+2311,0.002719474,0.09832138,Supplement,some
+2312,0.022920016,-0.1045212,Supply Chain,shared
+2314,-0.10391068,-0.061172646,Supply chain,some
+2315,-0.12617414,0.13306215,Supreme Court,one_company
+2316,0.11899759,0.14276275,Surface,one_company
+2319,-0.16458702,-0.032819305,Sustainability,some
+2320,-0.13328013,-0.05110708,Sustainable,some
+2321,-0.20423691,0.012266701,Sustained Performance,one_company
+2323,0.100314066,0.30083346,Sweden,some
+2324,0.11241044,-0.07357982,Sweet Potato,one_company
+2325,-0.084080815,-0.13750261,Switch 2,one_company
+2326,-0.040854182,-0.08878562,Synergy,some
+2327,-0.024897201,-0.06617769,Synthetic Color,one_company
+2328,0.19259273,0.07013895,Syracuse,one_company
+2330,-0.30158547,0.008980186,System of Action,one_company
+2332,-0.052961305,-0.24714348,T-Mobile,one_company
+2337,0.207782,0.025115363,TITAN,one_company
+2339,-0.06627414,-0.10804529,TNT Express,one_company
+2340,-0.0813146,-0.1614986,TSA PreCheck,one_company
+2342,-0.08767688,-0.005190596,TSMC,some
+2343,-0.06921299,0.084298335,TSMC/Taiwan Semiconductor Manufacturing Company,one_company
+2344,0.062005,0.020568967,Tableau,one_company
+2345,0.17058656,-0.039445817,Taco Bell,one_company
+2347,0.0067005833,-0.17253481,Tailwind,shared
+2348,0.14804885,0.2172654,Taiwan,some
+2349,0.32437673,-0.060467895,Tajín,one_company
+2350,-0.2813027,0.15095833,Take Rate,one_company
+2351,-0.05856861,-0.12868181,Takeout,one_company
+2352,-0.14707512,0.029630858,Talent,one_company
+2353,0.29735568,0.00720229,Tally,one_company
+2354,0.19475915,0.22368449,Tampa Bay,one_company
+2356,-0.015931698,0.021999411,Target,some
+2357,-0.12742832,-0.15266776,Target Plus,one_company
+2358,0.05588299,0.12766516,Tariff,shared
+2362,0.31344414,0.026074974,Tatum,one_company
+2363,0.25935593,-0.06366208,Tavneos,one_company
+2365,-0.2715343,0.23292753,Tax Refund,one_company
+2366,0.1336774,0.07358312,Taylor Farms,one_company
+2367,-0.024912428,0.06309049,Taylor Swift,some
+2369,-0.20427294,-0.08410561,Teams,one_company
+2371,-0.18523516,-0.07166425,Technology,some
+2372,0.353457,-0.007820338,Tecvayli,one_company
+2373,-0.06808743,-0.18410689,Telepresence,one_company
+2374,0.17843637,-0.04928443,Tender,one_company
+2376,0.3324225,0.061779343,Tenna,one_company
+2377,0.12843896,0.32333416,Tennessee,some
+2378,0.1651232,-0.07712248,Terafab,one_company
+2379,0.30374807,-0.025018588,Teralynx,one_company
+2381,0.2740808,-0.01533451,Tesla,some
+2382,-0.0340528,-0.15156995,Testnet,one_company
+2383,-0.065483004,-0.08195965,Testosterone,one_company
+2384,0.08936833,0.390914,Texas,some
+2385,0.09317565,0.26434103,Thailand,one_company
+2387,-0.1222662,-0.17259285,The Studio,one_company
+2388,-0.13438946,0.044429507,Theater attendance,one_company
+2389,0.08337812,-0.17175901,Thermadite,one_company
+2390,-0.14225706,0.12824468,Thermal Management,one_company
+2392,-0.059839264,0.17574134,Third Party,one_company
+2393,0.041860417,0.047183447,Third Party Seller,one_company
+2394,-0.09810096,-0.04408872,Third Party Sellers,one_company
+2395,-0.085050255,-0.15159619,Third-Party Sellers,one_company
+2396,-0.2445046,-0.010965496,Thread / Threads,one_company
+2397,-0.21485707,-0.1365537,Threads,one_company
+2398,0.07353717,-0.095032945,Thrift,one_company
+2399,-0.14846732,0.053707987,Thursday Night Football,one_company
+2400,0.25243318,-0.17696217,Ticker,one_company
+2401,0.14469083,-0.20474887,Ticket,one_company
+2402,-0.119910106,-0.069759086,Ticket price,one_company
+2403,0.1677478,-0.0048813233,Tier,one_company
+2404,0.14243607,-0.12904763,TikTok,some
+2405,-0.1356349,-0.058985442,TikTok / Short Form,one_company
+2406,0.034107495,0.2669782,Times Square,one_company
+2407,0.058966476,0.12421374,Titan Deployment,one_company
+2408,0.04755626,-0.03483001,Titan deployment,one_company
+2409,-0.26703414,0.056298643,Title / Registration,one_company
+2410,-0.14760365,-0.02913101,Toast IQ,one_company
+2411,0.16795608,-0.07431712,Token,some
+2412,-0.13156673,-0.039561316,Token / Tokenized,one_company
+2413,-0.16111818,-0.12765646,Tokenization,some
+2414,-0.22352988,-0.029678486,Tokenized / Tokenization,some
+2416,0.33339393,0.028959777,Tolkien,one_company
+2418,0.1166842,-0.2378417,Tomahawk 6,one_company
+2419,-0.025576413,-0.13790451,Toothpaste,one_company
+2420,-0.07690466,0.034583602,Top of Mind,one_company
+2423,0.1988945,-0.022343602,Tornado,one_company
+2424,0.16213623,-0.10134588,Totino,some
+2425,0.046622634,-0.17973875,Toy Story 5,one_company
+2426,-0.040703647,0.15241168,Trade,one_company
+2427,-0.14753075,-0.0070614573,Trade Desk,one_company
+2428,-0.078789234,0.1592052,Trade war,one_company
+2429,-0.07701239,0.0021503232,Trading,some
+2430,-0.051844567,0.047972124,Trading Volume,some
+2431,-0.04179362,0.10035741,Trading volume,one_company
+2432,0.036851898,0.07400842,Traffic,some
+2433,0.107907966,-0.15774731,Trainium,some
+2434,-0.26869327,0.10133684,Transaction Growth,one_company
+2436,-0.101054564,0.1477051,Travel,one_company
+2438,-0.107982054,0.2909027,Treasury,some
+2440,-0.10593805,-0.17716411,Trillion,some
+2441,-0.15025634,-0.12534314,TripleTen / Triple Ten,one_company
+2442,0.17616014,0.10191486,Triton,one_company
+2443,-0.07978566,-0.16959108,Truck,some
+2444,0.051215686,0.07802759,Trufill,one_company
+2445,0.050649956,-0.11690207,Trump,shared
+2446,-0.06742558,0.0662325,Trump / Administration,some
+2447,0.05615549,0.038374476,Trump / President,one_company
+2448,-0.07533505,-0.16890317,TurboTax Live,one_company
+2450,0.30079055,0.011314588,Tutor,one_company
+2452,-0.14566879,0.15633395,UFC,one_company
+2453,-0.08197628,0.35332042,UK / United Kingdom,some
+2454,-0.119194135,0.3203556,USDA,one_company
+2456,-0.25395167,0.05674829,USMCA,one_company
+2459,0.22617364,0.05353117,Uber,some
+2461,0.03430026,-0.1206681,Uber Copter,one_company
+2462,0.022550315,0.03762996,Uber Eats,one_company
+2463,0.11095349,-0.007916577,Uber Explore,one_company
+2464,0.13710792,0.2983031,Ukraine,some
+2465,-0.12115215,-0.1703665,Ultra 3 / Ultra Series 3,one_company
+2466,-0.17386296,0.023879694,Uncertainty,some
+2469,-0.025576837,-0.19933608,Unilever,one_company
+2470,-0.040482294,0.22331569,Union,some
+2471,-0.22608072,0.12189975,Union / Unionize / Unionized,one_company
+2472,-0.021105457,0.3501255,United,one_company
+2473,-0.07085329,0.352375,United States / Americas,one_company
+2474,-0.18145806,-0.016508495,Unlock / Lock Up,one_company
+2475,-0.075329326,-0.0996814,Unmodified,one_company
+2476,-0.17699726,0.038797088,Unprofitable,one_company
+2477,-0.1480214,-0.04619719,Unrestricted Power,some
+2478,-0.18519387,-0.10667901,Upgrade,one_company
+2479,-0.23530859,-0.2423391,Upgrade Cycle,one_company
+2480,-0.16739225,0.19906312,Upper Income,one_company
+2481,-0.36128402,0.09615569,Uprate / Up Rate,one_company
+2482,-0.055779338,-0.15977061,Used Car,one_company
+2484,-0.03689388,-0.17325553,VMware,one_company
+2485,-0.21482873,-0.11662077,VR / Virtual Reality,some
+2486,-0.123394385,-0.04932655,VR / Virtual reality,one_company
+2487,-0.077213824,-0.15138839,Vaccine,one_company
+2488,0.23354031,-0.032529652,Valentine,one_company
+2489,-0.14312115,0.021034349,Valuation,one_company
+2490,-0.044524368,0.13303602,Valuation concern,some
+2491,-0.13523574,0.086704955,Value,one_company
+2492,0.071793534,-0.0948627,Vega (5+ times),one_company
+2494,0.15226427,0.3093922,Venezuela,some
+2496,0.13403894,0.16414163,Venice,one_company
+2497,-0.09402935,0.15005945,Venture Fund,one_company
+2498,0.2538373,-0.03451739,Ventyx,one_company
+2499,0.06603041,-0.059947193,Venus Aerospace,one_company
+2500,0.38706467,0.06768437,Vera Rubin,one_company
+2501,0.21220368,-0.13039264,Verizon,one_company
+2502,-0.011769471,-0.09015912,Vertical Brand,one_company
+2503,-0.14368156,-0.03649011,Vertical Video / Vert,one_company
+2505,0.28652218,0.024876034,Vial,one_company
+2506,0.22945942,-0.15139264,Vibe,some
+2507,0.12182213,0.1676053,Vice City,one_company
+2508,0.3156171,0.21585187,Victoria,one_company
+2509,-0.10916587,-0.053848833,Video,one_company
+2510,0.052117642,0.27500853,Vietnam / India,one_company
+2511,-0.18135989,-0.1828948,Vintage / Archive,one_company
+2512,0.20478445,0.24469334,Virginia,one_company
+2513,-0.078215264,-0.09776896,Virtual,one_company
+2514,-0.019624002,-0.11078025,Vision,one_company
+2515,-0.061905995,-0.19817835,Vision Pro,one_company
+2516,0.10614636,-0.13025762,Vitacost,one_company
+2517,0.034836404,0.06973563,Vitamin,some
+2518,0.24752131,-0.068259254,Vodafone,one_company
+2519,-0.24513975,-0.01383212,Voice Ordering,one_company
+2520,-0.11480005,0.21999347,Volatility,some
+2521,0.12137684,-0.075850666,Volkswagen (3+ times),one_company
+2522,0.038420606,0.19103071,Volume,one_company
+2525,-0.09518896,0.10240203,WNBA,one_company
+2526,-0.110527605,0.12872626,WWDC,one_company
+2527,0.0068292134,0.106985226,WWE,some
+2528,0.32841966,0.05755227,Waabi,one_company
+2530,0.014364745,-0.106200926,Wafer Scale Engine,one_company
+2531,-0.18114519,0.23308852,Wage Inflation,one_company
+2532,0.22507732,-0.080244035,Walmart,some
+2533,0.016107874,-0.031282943,Warehouse,one_company
+2534,0.059114642,-0.1876792,Warner Bros,one_company
+2535,0.0143106375,-0.04299944,Warner Bros. / Warner Brothers,some
+2536,-0.21338317,-0.021132432,Warp Speed,one_company
+2537,-0.07064314,0.1283156,Warp factor,one_company
+2538,-0.21338317,-0.021132432,Warp Speed,one_company
+2540,0.42933524,-0.0112937,Warranty,one_company
+2541,-0.0760784,0.01858981,Warrior culture,one_company
+2542,-0.10107125,-0.049889255,Waterproof,one_company
+2544,-0.123146534,-0.28980625,WaveLogic,one_company
+2545,0.33114582,0.0072660414,Waymo,some
+2546,-0.07077361,-0.05777865,WeRide,one_company
+2547,-0.11980229,0.05629605,Wealth,one_company
+2549,-0.1619981,-0.16104388,Wearable,some
+2550,-0.2293823,-0.027169224,Wearables,one_company
+2551,-0.03032096,0.07001531,Weather,shared
+2552,0.0046841055,-0.10973035,Web3,one_company
+2554,0.31329614,-0.032425974,Wegovy,one_company
+2555,0.14754266,0.011079367,Wellesley Farms,one_company
+2556,-0.023123916,0.056461535,Wellness Bowl (2+ times),one_company
+2557,0.28647915,0.13244328,Wembanyama,one_company
+2558,0.017663425,0.072142094,WhatsApp,one_company
+2565,0.11459033,0.046010286,Wicked,one_company
+2566,-0.011338064,-0.07756998,Wide-Body,one_company
+2568,0.22186811,0.024924519,Widget,one_company
+2569,0.16792047,0.08970882,Wilderness,some
+2571,0.18339184,-0.10781832,Wimbledon,one_company
+2572,-0.22651473,-0.2181004,Windows,one_company
+2573,-0.19348417,-0.16117162,Windows 10,one_company
+2574,-0.186328,-0.2077006,Windows 11,one_company
+2575,0.012584886,-0.034845296,Wine,one_company
+2576,-0.06305019,-0.02268256,Wing Pass,one_company
+2577,5.1379204e-05,-0.04258295,Wingstop,one_company
+2579,-0.082158655,-0.20183635,Wirecutter,one_company
+2580,0.34917313,0.094733894,Wiz,some
+2581,0.0977512,-0.07548703,Woke,one_company
+2582,-0.17697886,0.045726903,Women Preference,one_company
+2583,0.1513757,-0.08526125,Wordle,one_company
+2584,-0.11294402,-0.10313816,Workspace,one_company
+2585,-0.12748662,-0.017412404,Workstation,one_company
+2586,0.05510012,-0.04384487,Workvivo,one_company
+2587,-0.053505413,0.13300405,World Bank,one_company
+2588,-0.15544598,0.121689826,World Cup,shared
+2589,-0.030157184,-0.16835317,Worldpac,one_company
+2590,-0.012799775,-0.114903435,Wrapped,one_company
+2591,-0.103276305,-0.31845433,XM Cyber,one_company
+2593,-0.14889713,-0.049115933,XSIAM,one_company
+2594,-0.05356123,-0.051266972,Xbox,one_company
+2595,-0.19259778,-0.06518174,Xbox / X-BOX,one_company
+2596,0.0688172,-0.09900601,Xconn,one_company
+2597,0.22225787,-0.06699668,Xeon,one_company
+2598,0.15280943,-0.14991155,Xilinx,one_company
+2600,-0.015196001,0.17256823,Yield,some
+2601,-0.1035475,-0.31451714,YouTube,some
+2602,-0.09766191,-0.21566415,YouTube Premium,one_company
+2603,-0.1666471,-0.25852415,YouTube Shorts,one_company
+2604,-0.15017158,-0.30498207,YouTube TV,one_company
+2605,-0.030900858,-0.28008795,YourBio,one_company
+2606,-0.015718881,-0.0496414,Youtube Shorts,one_company
+2607,0.20076531,0.23289293,Yum China,one_company
+2609,0.34887242,0.09726533,Zalando,one_company
+2610,0.26424956,0.08066155,Zava,one_company
+2611,0.30379596,0.044397555,Zebra,one_company
+2613,0.37045485,0.05538585,Zelle,one_company
+2614,0.29221594,-0.004340941,Zengo,one_company
+2615,-0.09450866,-0.18416288,Zero Copy,one_company
+2616,0.24757305,-0.051930208,Zero Hash,one_company
+2618,0.29102007,0.047544166,Zeus,one_company
+2619,0.34096944,-0.010509352,Zoho,one_company
+2620,0.14925618,-0.11911222,Zoom Doc,one_company
+2621,-0.04397338,-0.28826568,Zoom Phone,one_company
+2622,0.07622487,-0.022742942,Zootopia,one_company
+2623,0.24442296,-0.14630842,Zoox,one_company
+2624,0.036116738,-0.23133983,Zoox / Robotaxi,one_company
+2626,0.26226038,0.06773877,Zurich,one_company
+2627,0.28694385,0.029035917,Zynga,one_company
+2628,-0.11926075,0.3036768,debt,one_company
+2631,0.058243364,-0.08747183,eToro Club,one_company
+2633,-0.1403152,0.15391313,healthcare,one_company
+2634,0.023074493,-0.028822493,iCloud,one_company
+2635,-0.17863366,-0.1003363,iGaming,one_company
+2636,-0.053999387,-0.29788506,iPad,one_company
+2637,-0.08738174,-0.29365098,iPhone,some
+2638,-0.11776482,-0.260001,iPhone 18,one_company
+2639,-0.14242783,0.06738063,more with Less,one_company
+2640,-0.028498212,0.10105719,xAI,some

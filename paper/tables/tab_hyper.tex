@@ -1,0 +1,18 @@
+\begin{tabular}{@{}lp{0.74\linewidth}@{}}
+\toprule
+Setting & Value \\
+\midrule
+Context & the firm's two previous calls, up to 64 passages each (256 tokens), typed by call and section \\
+Word query & ``What can you tell us about \emph{word}?'' (128 tokens) \\
+Encoders & frozen; mean-pooled, unit-length embeddings \\
+Head & projection to 256, scaled dot-product attention from the word to the passages, 7 similarity statistics, MLP 256--256 (GELU, dropout 0.1) \\
+Output & negative binomial count of mentions; P(said at least the contract's threshold) \\
+Loss & negative binomial log likelihood (count capped at 50) + binary cross-entropy \\
+Word-history features & said last call, log count last call, share said in the last 4 and 8 calls, said in any of the last 8, analysts said it last call, share of all calls in the past 30 days that said it, count threshold, length of history \\
+Optimisation & AdamW, weight decay 0.01, 32 calls per batch, up to 8 epochs, early stopping after 2 \\
+Learning rate & chosen from \{0.001, 0.0003\} by validation loss with seed 0, then used for every seed \\
+Seeds & 3 per run (protocol); 10 for the main runs of the four 2023 encoders \\
+Intervals & 1,000 cluster-bootstrap draws (calls; Kalshi events), percentile 95\% \\
+Kalshi fee & 0.07 $\times$ price $\times$ (1 $-$ price) per contract (taker) \\
+\bottomrule
+\end{tabular}

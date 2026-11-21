@@ -1,0 +1,52 @@
+{
+ "Q_LEN": 128,
+ "P_LEN": 256,
+ "MAX_PASSAGES_PER_CALL": 64,
+ "CONTEXT_CALLS": [
+  "prev1",
+  "prev2"
+ ],
+ "HORIZONS": [
+  168,
+  96,
+  72,
+  48,
+  24,
+  12,
+  6,
+  3,
+  2,
+  1
+ ],
+ "MAIN_HORIZON": 1,
+ "SEEDS": [
+  0,
+  1,
+  2
+ ],
+ "LR_GRID": [
+  0.001,
+  0.0003
+ ],
+ "EPOCHS": 8,
+ "PATIENCE": 2,
+ "BATCH_CALLS": 32,
+ "HIDDEN": 256,
+ "PROJ": 256,
+ "DROPOUT": 0.1,
+ "WEIGHT_DECAY": 0.01,
+ "COUNT_CAP": 50,
+ "FEE": 0.07,
+ "FEATS": [
+  "said_last",
+  "log_count_last",
+  "share_last4",
+  "share_last8",
+  "any_last8",
+  "analyst_said_last",
+  "season_30d",
+  "count_threshold",
+  "history_len"
+ ],
+ "N_BOOT": 1000
+}
